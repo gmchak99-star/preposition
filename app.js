@@ -343,6 +343,7 @@
     $('pTitle').textContent = pageTitle(p) + ' · ' + MODE_NAME[st.mode];
     $('pTitle').setAttribute('href', '#' + p.key);
     $('pCount').textContent = (st.u + 1) + ' / ' + st.units.length + ' · 반복 ' + (st.played + 1) + '/' + repLabel();
+    $('mKo').setAttribute('aria-pressed', st.mode === 'ko' ? 'true' : 'false'); $('mEn').setAttribute('aria-pressed', st.mode === 'en' ? 'true' : 'false');
     $('pText').textContent = un.en;
     setPKo(un);
     $('bPlay').textContent = playing ? '⏸' : '▶';
@@ -562,6 +563,15 @@
   $('bJPrev').onclick = function () { jumpGroup(-1); };
   $('bJNext').onclick = function () { jumpGroup(1); };
   $('rUnit').onclick = function () { st.repUnit = st.repUnit === 'g' ? 's' : 'g'; LS.set('pv_repunit', st.repUnit); st.played = 0; updateUI(); };
+  function switchMode(m) {
+    if (!st.key || m === st.mode) return;
+    var cur = st.units[st.u], was = !audio.paused, nu = buildUnits(st.key, m), idx = 0;
+    if (!nu.length) { toast('이 모드의 음성이 없어요.'); return; }
+    for (var k = 0; k < nu.length; k++) { if (nu[k].i >= cur.i) { idx = k; break; } idx = k; }
+    audio.removeAttribute('src'); load(st.key, m, idx, was); renderPvBox();
+  }
+  $('mKo').onclick = function () { switchMode('ko'); };
+  $('mEn').onclick = function () { switchMode('en'); };
   $('pKo').onclick = function () { LS.set('ep_showko', LS.get('ep_showko', '0') === '1' ? '0' : '1'); applyKo(); };
   $('gMinus').onclick = function () { setGap(st.gap - 1); };
   $('gPlus').onclick = function () { setGap(st.gap + 1); };
