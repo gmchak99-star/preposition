@@ -18,7 +18,7 @@
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   function em(s) { return esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>'); }
-  var MODE_NAME = { ko: '한국어+영어', en: '영어만' };
+  var MODE_NAME = { ko: '한국어+영어', en: '영어만', ex: '예문만' };
   var REPEATS = [1, 2, 3, 5, 10, 20, 30, 50, 100, 200, 300, 500];
   var SLEEPS = [0, 15, 30, 60, 90];
   function trainPanel(key) {
@@ -62,7 +62,7 @@
     if (!ids.length) return null;
     return ids.indexOf(st.voice) >= 0 ? st.voice : ids[0];
   }
-  function audioUrl(key, mode) { return isPv(key) ? 'audio/pv/' + key + '_' + mode + '_' + voiceId() + '.mp3' : 'audio/' + key + '_' + mode + '.mp3'; }
+  function audioUrl(key, mode) { if (mode === 'ex') mode = 'en'; return isPv(key) ? 'audio/pv/' + key + '_' + mode + '_' + voiceId() + '.mp3' : 'audio/' + key + '_' + mode + '.mp3'; }
   if (st.compact === null) st.compact = window.innerWidth < 760;
   var audio = new Audio();
   audio.preload = 'auto';
@@ -113,6 +113,7 @@
     h += '<div class="audiobar">' +
       '<button class="abtn" data-mode="ko" aria-label="한국어와 영어 음성 재생">▶ 한국어+영어 <small>한국어 → 영어</small></button>' +
       '<button class="abtn alt" data-mode="en" aria-label="영어만 음성 재생">▶ 영어만</button>' +
+      (p.pv ? '<button class="abtn alt" data-mode="ex" aria-label="영어 예문만 음성 재생">▶ 예문만</button>' : '') +
       '<button class="kotgl" id="koTgl" aria-pressed="false">한국번역</button></div>';
     h += iconRow(p.word);
     h += trainPanel(p.key);
@@ -148,7 +149,8 @@
 
   /* ---------- units / positions ---------- */
   function buildUnits(key, mode) {
-    var p = byKey[key], out = [];
+    var p = byKey[key], out = [], exOnly = (mode === 'ex' && p.pv);
+    if (mode === 'ex') mode = 'en';
     p.groups.forEach(function (g, gi) {
       g.rows.forEach(function (r) {
         var t = mode === 'ko' ? r.ko_t : r.en_t, pad = false;
@@ -156,6 +158,7 @@
           var v = voiceId(), tt = v && PVA.t[v] && PVA.t[v][key] && PVA.t[v][key][mode];
           t = tt ? tt[r.i] : null; pad = !!r.pad;
         }
+        if (exOnly && !pad) t = null;
         if (t) out.push({ grp: gi, i: r.i, s: t[0], e0: t[1], e: t[1] + (pad ? Math.min(st.gap, PVA.pad || 8) : 0), pad: pad, en: r.en, ko: r.ko });
       });
     });
@@ -260,6 +263,7 @@
   }
 
   function load(key, mode, startU, autoplay) {
+    if (mode === 'ex' && !isPv(key)) mode = 'en';
     var url = isPv(key) && !voiceId() ? '' : audioUrl(key, mode);
     var same = (st.key === key && st.mode === mode && audio.getAttribute('src') && st.src === url);
     st.key = key; st.mode = mode;
@@ -343,7 +347,7 @@
     $('pTitle').textContent = pageTitle(p) + ' · ' + MODE_NAME[st.mode];
     $('pTitle').setAttribute('href', '#' + p.key);
     $('pCount').textContent = (st.u + 1) + ' / ' + st.units.length + ' · 반복 ' + (st.played + 1) + '/' + repLabel();
-    $('mKo').setAttribute('aria-pressed', st.mode === 'ko' ? 'true' : 'false'); $('mEn').setAttribute('aria-pressed', st.mode === 'en' ? 'true' : 'false');
+    $('mKo').setAttribute('aria-pressed', st.mode === 'ko' ? 'true' : 'false'); $('mEn').setAttribute('aria-pressed', st.mode === 'en' ? 'true' : 'false'); $('mEx').setAttribute('aria-pressed', st.mode === 'ex' ? 'true' : 'false');
     $('pText').textContent = un.en;
     setPKo(un);
     $('bPlay').textContent = playing ? '⏸' : '▶';
@@ -358,7 +362,7 @@
   function renderPvBox() {
     var box = $('pvBox'); if (!box) return;
     var on = st.key && isPv(st.key);
-    box.hidden = !(on && st.mode === 'ko'); $('voiceBox').hidden = !on; $('rUnit').hidden = !on;
+    box.hidden = !(on && st.mode !== 'en'); $('mEx').hidden = !on; $('voiceBox').hidden = !on; $('rUnit').hidden = !on;
     if (!on) { st.repUnit = 's'; return; }
     st.repUnit = LS.get('pv_repunit', 's'); $('rUnit').textContent = st.repUnit === 'g' ? '구동사' : '문장'; $('rUnit').setAttribute('aria-pressed', st.repUnit === 'g' ? 'true' : 'false');
     $('gVal').textContent = st.gap + '초';
@@ -572,6 +576,7 @@
   }
   $('mKo').onclick = function () { switchMode('ko'); };
   $('mEn').onclick = function () { switchMode('en'); };
+  $('mEx').onclick = function () { switchMode('ex'); };
   $('pKo').onclick = function () { LS.set('ep_showko', LS.get('ep_showko', '0') === '1' ? '0' : '1'); applyKo(); };
   $('gMinus').onclick = function () { setGap(st.gap - 1); };
   $('gPlus').onclick = function () { setGap(st.gap + 1); };
