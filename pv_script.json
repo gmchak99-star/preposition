@@ -1,0 +1,8974 @@
+{
+ "d01": [
+  {
+   "i": 0,
+   "say_en": "get up",
+   "say_ko": "누워 있던 몸이 위로 올라선 상태가 됨, 일어나다",
+   "pad": false,
+   "entry": 1
+  },
+  {
+   "i": 1,
+   "say_en": "get. to become, to reach a place or state. up. higher, not lying down.",
+   "say_ko": "단어를 나눠 볼게. get. ~한 상태가 되다, 도달하다. up. 위로.",
+   "pad": false,
+   "entry": 1
+  },
+  {
+   "i": 2,
+   "say_en": "to get out of bed. to stand up from sitting or lying (also rise)",
+   "say_ko": "침대에서 몸을 일으키는 동작. 눈만 뜨는 건 wake up이야. 목적어 없이 씀",
+   "pad": false,
+   "entry": 1
+  },
+  {
+   "i": 3,
+   "say_en": "go to bed",
+   "say_ko": "반대말. 자러 가다.",
+   "pad": false,
+   "entry": 1
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. wake up, 눈을 뜸. get up, 침대에서 나옴",
+   "pad": false,
+   "entry": 1
+  },
+  {
+   "i": 5,
+   "say_en": "I get up at seven every morning.",
+   "say_ko": "나는 매일 아침 7시에 일어나.",
+   "pad": true,
+   "entry": 1
+  },
+  {
+   "i": 6,
+   "say_en": "It's late. Get up!",
+   "say_ko": "늦었어. 일어나!",
+   "pad": true,
+   "entry": 1
+  },
+  {
+   "i": 7,
+   "say_en": "wake up",
+   "say_ko": "깊은 잠 속의 의식이 위로 떠올라 눈을 뜸, 잠이 깨다",
+   "pad": false,
+   "entry": 2
+  },
+  {
+   "i": 8,
+   "say_en": "wake. to stop sleeping. up. higher, to the surface.",
+   "say_ko": "단어를 나눠 볼게. wake. 잠에서 깨다. up. 위로.",
+   "pad": false,
+   "entry": 2
+  },
+  {
+   "i": 9,
+   "say_en": "to stop sleeping",
+   "say_ko": "눈을 뜬 순간을 말해. 침대에서 일어나는 건 get up. 분리 가능: wake him up (남을 깨울 때)",
+   "pad": false,
+   "entry": 2
+  },
+  {
+   "i": 10,
+   "say_en": "fall asleep",
+   "say_ko": "반대말. 잠들다.",
+   "pad": false,
+   "entry": 2
+  },
+  {
+   "i": 11,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get up, 침대에서 몸을 일으킴",
+   "pad": false,
+   "entry": 2
+  },
+  {
+   "i": 12,
+   "say_en": "What time do you usually wake up?",
+   "say_ko": "보통 몇 시에 일어나?",
+   "pad": true,
+   "entry": 2
+  },
+  {
+   "i": 13,
+   "say_en": "Please wake me up at six.",
+   "say_ko": "6시에 나 좀 깨워 줘.",
+   "pad": true,
+   "entry": 2
+  },
+  {
+   "i": 14,
+   "say_en": "sit down",
+   "say_ko": "서 있던 몸을 아래로 내려 앉음, 앉다",
+   "pad": false,
+   "entry": 3
+  },
+  {
+   "i": 15,
+   "say_en": "sit. to rest on your bottom. down. lower, toward the seat.",
+   "say_ko": "단어를 나눠 볼게. sit. 앉다. down. 아래로.",
+   "pad": false,
+   "entry": 3
+  },
+  {
+   "i": 16,
+   "say_en": "to move from standing to sitting",
+   "say_ko": "그냥 앉아 있는 상태는 sit. 앉는 동작을 말할 때 sit down. 목적어 없이 씀",
+   "pad": false,
+   "entry": 3
+  },
+  {
+   "i": 17,
+   "say_en": "stand up",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 3
+  },
+  {
+   "i": 18,
+   "say_en": "Please sit down.",
+   "say_ko": "앉으세요.",
+   "pad": true,
+   "entry": 3
+  },
+  {
+   "i": 19,
+   "say_en": "Can I sit down here?",
+   "say_ko": "여기 앉아도 돼요?",
+   "pad": true,
+   "entry": 3
+  },
+  {
+   "i": 20,
+   "say_en": "stand up",
+   "say_ko": "앉아 있던 몸이 위로 올라서 두 발로 섬, 일어서다",
+   "pad": false,
+   "entry": 4
+  },
+  {
+   "i": 21,
+   "say_en": "stand. to be on your feet. up. higher.",
+   "say_ko": "단어를 나눠 볼게. stand. 서 있다. up. 위로.",
+   "pad": false,
+   "entry": 4
+  },
+  {
+   "i": 22,
+   "say_en": "to move from sitting to standing",
+   "say_ko": "조심: stand someone up = 약속을 어기고 안 나타나다(바람맞히다). 목적어 없이 씀",
+   "pad": false,
+   "entry": 4
+  },
+  {
+   "i": 23,
+   "say_en": "sit down",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 4
+  },
+  {
+   "i": 24,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get up, 침대·자리에서 일어남. stand up, 서는 동작",
+   "pad": false,
+   "entry": 4
+  },
+  {
+   "i": 25,
+   "say_en": "Everyone stood up when she came in.",
+   "say_ko": "그녀가 들어오자 모두 일어섰어.",
+   "pad": true,
+   "entry": 4
+  },
+  {
+   "i": 26,
+   "say_en": "He stood me up last night.",
+   "say_ko": "그가 어젯밤에 나를 바람맞혔어.",
+   "pad": true,
+   "entry": 4
+  },
+  {
+   "i": 27,
+   "say_en": "come in",
+   "say_ko": "말하는 사람이 있는 쪽 안으로 옴, 들어오다",
+   "pad": false,
+   "entry": 5
+  },
+  {
+   "i": 28,
+   "say_en": "come. to move toward the speaker. in. inside.",
+   "say_ko": "단어를 나눠 볼게. come. (말하는 사람 쪽으로) 오다. in. 안으로.",
+   "pad": false,
+   "entry": 5
+  },
+  {
+   "i": 29,
+   "say_en": "to enter a place where the speaker is",
+   "say_ko": "집주인이 손님에게 하는 말. 내가 들어가는 쪽이면 go in. 목적어 없이 씀",
+   "pad": false,
+   "entry": 5
+  },
+  {
+   "i": 30,
+   "say_en": "go out",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 5
+  },
+  {
+   "i": 31,
+   "say_en": "Come in! The door is open.",
+   "say_ko": "들어와! 문 열려 있어.",
+   "pad": true,
+   "entry": 5
+  },
+  {
+   "i": 32,
+   "say_en": "Please come in and sit down.",
+   "say_ko": "들어와서 앉으세요.",
+   "pad": true,
+   "entry": 5
+  },
+  {
+   "i": 33,
+   "say_en": "go out",
+   "say_ko": "집·건물 밖으로 나가 멀어짐, 외출하다, 나가서 놀다",
+   "pad": false,
+   "entry": 6
+  },
+  {
+   "i": 34,
+   "say_en": "go. to move away from here. out. outside.",
+   "say_ko": "단어를 나눠 볼게. go. (여기서 멀어지는 쪽으로) 가다. out. 밖으로.",
+   "pad": false,
+   "entry": 6
+  },
+  {
+   "i": 35,
+   "say_en": "to leave your home to do something fun (also leave)",
+   "say_ko": "밤에 놀러 나가거나, go out with 사람 = 사귀다라는 뜻도 있어. 목적어 없이 씀",
+   "pad": false,
+   "entry": 6
+  },
+  {
+   "i": 36,
+   "say_en": "stay in",
+   "say_ko": "반대말. 집에 있다.",
+   "pad": false,
+   "entry": 6
+  },
+  {
+   "i": 37,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. come out, 말하는 쪽으로 나옴",
+   "pad": false,
+   "entry": 6
+  },
+  {
+   "i": 38,
+   "say_en": "Do you want to go out tonight?",
+   "say_ko": "오늘 밤에 놀러 나갈래?",
+   "pad": true,
+   "entry": 6
+  },
+  {
+   "i": 39,
+   "say_en": "I don't go out much on weekdays.",
+   "say_ko": "나는 평일엔 별로 안 나가.",
+   "pad": true,
+   "entry": 6
+  },
+  {
+   "i": 40,
+   "say_en": "come back / go back",
+   "say_ko": "원래 있던 자리로 돌아옴, 돌아오다, 돌아가다",
+   "pad": false,
+   "entry": 7
+  },
+  {
+   "i": 41,
+   "say_en": "come / go. come = toward the speaker, go = away from the speaker. back. to where you were before.",
+   "say_ko": "단어를 나눠 볼게. come / go. 오다 / 가다. back. 원래 자리로.",
+   "pad": false,
+   "entry": 7
+  },
+  {
+   "i": 42,
+   "say_en": "to return to a place",
+   "say_ko": "come back = 지금 말하는 곳으로 돌아옴 / go back = 원래 있던 곳으로 돌아감. 집에 도착하면 get back. 목적어 없이 씀",
+   "pad": false,
+   "entry": 7
+  },
+  {
+   "i": 43,
+   "say_en": "go away",
+   "say_ko": "반대말. 떠나다.",
+   "pad": false,
+   "entry": 7
+  },
+  {
+   "i": 44,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get back, 도착함",
+   "pad": false,
+   "entry": 7
+  },
+  {
+   "i": 45,
+   "say_en": "I'll come back in ten minutes.",
+   "say_ko": "10분 뒤에 돌아올게.",
+   "pad": true,
+   "entry": 7
+  },
+  {
+   "i": 46,
+   "say_en": "She wants to go back to her hometown.",
+   "say_ko": "그녀는 고향으로 돌아가고 싶어 해.",
+   "pad": true,
+   "entry": 7
+  },
+  {
+   "i": 47,
+   "say_en": "turn on / turn off",
+   "say_ko": "스위치나 손잡이를 돌려 작동하게(on) 하거나 멈추게(off) 함, 켜다, 끄다",
+   "pad": false,
+   "entry": 8
+  },
+  {
+   "i": 48,
+   "say_en": "turn. to move in a circle. on. connected, working. off. not connected, stopped.",
+   "say_ko": "단어를 나눠 볼게. turn. 돌리다. on. 연결되어 작동 중. off. 끊어져 멈춤.",
+   "pad": false,
+   "entry": 8
+  },
+  {
+   "i": 49,
+   "say_en": "turn on, also to make a machine or light start working. turn off, also to make it stop",
+   "say_ko": "switch on/off도 같은 뜻. 사람에게 turn on이라고 하면 '갑자기 공격하다'나 성적 흥분 뜻이 될 수 있어 주의. 분리 가능: turn it on / turn it off",
+   "pad": false,
+   "entry": 8
+  },
+  {
+   "i": 50,
+   "say_en": "on ↔ off",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 8
+  },
+  {
+   "i": 51,
+   "say_en": "Turn on the light, please.",
+   "say_ko": "불 좀 켜 줘.",
+   "pad": true,
+   "entry": 8
+  },
+  {
+   "i": 52,
+   "say_en": "Don't forget to turn off the TV.",
+   "say_ko": "TV 끄는 거 잊지 마.",
+   "pad": true,
+   "entry": 8
+  },
+  {
+   "i": 53,
+   "say_en": "put on",
+   "say_ko": "물건을 몸 위에 올려놓음, (옷·모자·신발을) 입다, 쓰다, 신다, 바르다",
+   "pad": false,
+   "entry": 9
+  },
+  {
+   "i": 54,
+   "say_en": "put. to place something somewhere. on. touching the top of something.",
+   "say_ko": "단어를 나눠 볼게. put. 놓다. on. 표면 위에 붙어서.",
+   "pad": false,
+   "entry": 9
+  },
+  {
+   "i": 55,
+   "say_en": "to place clothes on your body in order to wear them",
+   "say_ko": "put on = 입는 동작 / wear = 입고 있는 상태. put on weight = 살이 찌다. 분리 가능: put it on",
+   "pad": false,
+   "entry": 9
+  },
+  {
+   "i": 56,
+   "say_en": "take off",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 9
+  },
+  {
+   "i": 57,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. wear, 입고 있는 상태",
+   "pad": false,
+   "entry": 9
+  },
+  {
+   "i": 58,
+   "say_en": "Put on a warm coat. It's cold outside.",
+   "say_ko": "따뜻한 코트 입어. 밖이 추워.",
+   "pad": true,
+   "entry": 9
+  },
+  {
+   "i": 59,
+   "say_en": "I put on three kilos this winter.",
+   "say_ko": "이번 겨울에 살이 3킬로 쪘어.",
+   "pad": true,
+   "entry": 9
+  },
+  {
+   "i": 60,
+   "say_en": "take off",
+   "say_ko": "붙어 있던 것을 잡아 떼어냄, (옷을) 벗다, (비행기가) 땅에서 떨어져 이륙하다",
+   "pad": false,
+   "entry": 10
+  },
+  {
+   "i": 61,
+   "say_en": "take. to get hold of and move something. off. away from, not touching.",
+   "say_ko": "단어를 나눠 볼게. take. 잡아서 가져가다. off. 붙어 있던 데서 떨어져.",
+   "pad": false,
+   "entry": 10
+  },
+  {
+   "i": 62,
+   "say_en": "to remove clothes from your body. (for a plane) to leave the ground",
+   "say_ko": "옷은 take off, 비행기는 take off ↔ touch down(착륙). 분리 가능: take it off (옷) / 비행기는 목적어 없음",
+   "pad": false,
+   "entry": 10
+  },
+  {
+   "i": 63,
+   "say_en": "put on",
+   "say_ko": "반대말. 옷) / touch down (비행기 착륙.",
+   "pad": false,
+   "entry": 10
+  },
+  {
+   "i": 64,
+   "say_en": "Please take off your shoes at the door.",
+   "say_ko": "현관에서 신발 벗어 주세요.",
+   "pad": true,
+   "entry": 10
+  },
+  {
+   "i": 65,
+   "say_en": "The plane takes off at nine.",
+   "say_ko": "비행기는 9시에 이륙해.",
+   "pad": true,
+   "entry": 10
+  }
+ ],
+ "d02": [
+  {
+   "i": 0,
+   "say_en": "look for",
+   "say_ko": "원하는 것을 얻으려고 눈으로 살핌, 찾다",
+   "pad": false,
+   "entry": 11
+  },
+  {
+   "i": 1,
+   "say_en": "look. to turn your eyes toward something. for. in order to get or find.",
+   "say_ko": "단어를 나눠 볼게. look. 눈을 돌려 보다. for. ~을 얻으려고.",
+   "pad": false,
+   "entry": 11
+  },
+  {
+   "i": 2,
+   "say_en": "to try to find something",
+   "say_ko": "look for = 찾는 중(과정) / find = 찾아냄(결과). 분리 불가: look for it",
+   "pad": false,
+   "entry": 11
+  },
+  {
+   "i": 3,
+   "say_en": "find",
+   "say_ko": "반대말. 찾아냄.",
+   "pad": false,
+   "entry": 11
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look up, 책·인터넷에서 정보 검색. look after, 돌보다",
+   "pad": false,
+   "entry": 11
+  },
+  {
+   "i": 5,
+   "say_en": "I'm looking for my keys.",
+   "say_ko": "나 열쇠 찾고 있어.",
+   "pad": true,
+   "entry": 11
+  },
+  {
+   "i": 6,
+   "say_en": "What are you looking for?",
+   "say_ko": "뭐 찾고 있어?",
+   "pad": true,
+   "entry": 11
+  },
+  {
+   "i": 7,
+   "say_en": "look up",
+   "say_ko": "모르는 걸 찾으려고 책이나 검색창을 향해 봄, (사전·인터넷에서) 찾아보다",
+   "pad": false,
+   "entry": 12
+  },
+  {
+   "i": 8,
+   "say_en": "look. to turn your eyes toward something. up. higher, to a book or a screen.",
+   "say_ko": "단어를 나눠 볼게. look. 눈을 돌려 보다. up. 위쪽(책장·검색창)으로.",
+   "pad": false,
+   "entry": 12
+  },
+  {
+   "i": 9,
+   "say_en": "to search for information in a book or online (also check)",
+   "say_ko": "단어·주소·번호처럼 '정보'를 찾을 때. 잃어버린 물건은 look for. 분리 가능: look it up",
+   "pad": false,
+   "entry": 12
+  },
+  {
+   "i": 10,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look for, 물건·사람 찾기. look up, 정보 검색",
+   "pad": false,
+   "entry": 12
+  },
+  {
+   "i": 11,
+   "say_en": "If you don't know the word, look it up.",
+   "say_ko": "그 단어를 모르면 찾아봐.",
+   "pad": true,
+   "entry": 12
+  },
+  {
+   "i": 12,
+   "say_en": "I'll look up the address.",
+   "say_ko": "내가 주소 찾아볼게.",
+   "pad": true,
+   "entry": 12
+  },
+  {
+   "i": 13,
+   "say_en": "find out",
+   "say_ko": "숨겨져 있던 사실을 밖으로 찾아냄, 알아내다, 알게 되다",
+   "pad": false,
+   "entry": 13
+  },
+  {
+   "i": 14,
+   "say_en": "find. to discover something. out. from hidden to visible.",
+   "say_ko": "단어를 나눠 볼게. find. 찾아내다. out. 숨겨진 데서 밖으로.",
+   "pad": false,
+   "entry": 13
+  },
+  {
+   "i": 15,
+   "say_en": "to learn a fact that you did not know (also discover)",
+   "say_ko": "찾아보는 과정은 look up, 그 결과로 알게 되는 건 find out. 분리 불가 (find out about it)",
+   "pad": false,
+   "entry": 13
+  },
+  {
+   "i": 16,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look up, 찾아봄. find out, 알게 됨",
+   "pad": false,
+   "entry": 13
+  },
+  {
+   "i": 17,
+   "say_en": "How did you find out about this place?",
+   "say_ko": "이 장소를 어떻게 알게 됐어?",
+   "pad": true,
+   "entry": 13
+  },
+  {
+   "i": 18,
+   "say_en": "I'll find out what time it starts.",
+   "say_ko": "몇 시에 시작하는지 알아볼게.",
+   "pad": true,
+   "entry": 13
+  },
+  {
+   "i": 19,
+   "say_en": "pick up",
+   "say_ko": "아래에 있던 것을 집어 올림, 집어 들다, 차로 태우러 가다, 어쩌다 배우다",
+   "pad": false,
+   "entry": 14
+  },
+  {
+   "i": 20,
+   "say_en": "pick. to choose and take with your fingers. up. from low to high.",
+   "say_ko": "단어를 나눠 볼게. pick. 집다. up. 아래에서 위로.",
+   "pad": false,
+   "entry": 14
+  },
+  {
+   "i": 21,
+   "say_en": "to lift something from a surface. to collect someone in a car",
+   "say_ko": "데리러 가다는 pick up, 내려 주는 건 drop off. 분리 가능: pick it up / pick him up",
+   "pad": false,
+   "entry": 14
+  },
+  {
+   "i": 22,
+   "say_en": "put down",
+   "say_ko": "반대말. 내려놓다) / drop off (내려 주다.",
+   "pad": false,
+   "entry": 14
+  },
+  {
+   "i": 23,
+   "say_en": "Can you pick me up at the airport?",
+   "say_ko": "공항에서 나 좀 태워 줄래?",
+   "pad": true,
+   "entry": 14
+  },
+  {
+   "i": 24,
+   "say_en": "He picked up the phone.",
+   "say_ko": "그는 전화기를 집어 들었어.",
+   "pad": true,
+   "entry": 14
+  },
+  {
+   "i": 25,
+   "say_en": "put down",
+   "say_ko": "손에 들고 있던 것을 아래에 내려놓음, 내려놓다, (사람을) 깎아내리다",
+   "pad": false,
+   "entry": 15
+  },
+  {
+   "i": 26,
+   "say_en": "put. to place something somewhere. down. lower, onto a surface.",
+   "say_ko": "단어를 나눠 볼게. put. 놓다. down. 아래로.",
+   "pad": false,
+   "entry": 15
+  },
+  {
+   "i": 27,
+   "say_en": "to place something you are holding onto a surface. to make someone feel less important",
+   "say_ko": "사람에게 쓰면 '깎아내리다'야. Don't put yourself down. 분리 가능: put it down",
+   "pad": false,
+   "entry": 15
+  },
+  {
+   "i": 28,
+   "say_en": "pick up",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 15
+  },
+  {
+   "i": 29,
+   "say_en": "Put down your phone and eat.",
+   "say_ko": "휴대폰 내려놓고 밥 먹어.",
+   "pad": true,
+   "entry": 15
+  },
+  {
+   "i": 30,
+   "say_en": "Good leaders never put others down.",
+   "say_ko": "좋은 리더는 남을 절대 깎아내리지 않아.",
+   "pad": true,
+   "entry": 15
+  },
+  {
+   "i": 31,
+   "say_en": "put away",
+   "say_ko": "쓰던 물건을 제자리 안쪽에 넣어 둠, 치우다",
+   "pad": false,
+   "entry": 16
+  },
+  {
+   "i": 32,
+   "say_en": "put. to place something somewhere. away. out of sight, to its place.",
+   "say_ko": "단어를 나눠 볼게. put. 놓다. away. 눈에 안 띄는 제자리로.",
+   "pad": false,
+   "entry": 16
+  },
+  {
+   "i": 33,
+   "say_en": "to put something in the place where it belongs",
+   "say_ko": "집안 정리할 때 가장 많이 쓰는 말이야. 분리 가능: put it away",
+   "pad": false,
+   "entry": 16
+  },
+  {
+   "i": 34,
+   "say_en": "take out",
+   "say_ko": "반대말. 꺼내다.",
+   "pad": false,
+   "entry": 16
+  },
+  {
+   "i": 35,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. clean up, 어질러진 곳을 말끔히 치움",
+   "pad": false,
+   "entry": 16
+  },
+  {
+   "i": 36,
+   "say_en": "Put away your toys after playing.",
+   "say_ko": "놀고 나면 장난감 치워.",
+   "pad": true,
+   "entry": 16
+  },
+  {
+   "i": 37,
+   "say_en": "She put the dishes away.",
+   "say_ko": "그녀가 그릇을 제자리에 넣었어.",
+   "pad": true,
+   "entry": 16
+  },
+  {
+   "i": 38,
+   "say_en": "throw away",
+   "say_ko": "필요 없는 것을 멀리 던져 버림, 버리다",
+   "pad": false,
+   "entry": 17
+  },
+  {
+   "i": 39,
+   "say_en": "throw. to send through the air with your hand. away. far from you.",
+   "say_ko": "단어를 나눠 볼게. throw. 던지다. away. 저 멀리.",
+   "pad": false,
+   "entry": 17
+  },
+  {
+   "i": 40,
+   "say_en": "to put something in the trash because you do not want it (also get rid of)",
+   "say_ko": "throw out도 거의 같은 뜻으로 써. 분리 가능: throw it away",
+   "pad": false,
+   "entry": 17
+  },
+  {
+   "i": 41,
+   "say_en": "keep",
+   "say_ko": "반대말. 간직하다.",
+   "pad": false,
+   "entry": 17
+  },
+  {
+   "i": 42,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get rid of, 처분하다(조금 넓은 뜻)",
+   "pad": false,
+   "entry": 17
+  },
+  {
+   "i": 43,
+   "say_en": "Don't throw away that receipt.",
+   "say_ko": "그 영수증 버리지 마.",
+   "pad": true,
+   "entry": 17
+  },
+  {
+   "i": 44,
+   "say_en": "I threw it away by mistake.",
+   "say_ko": "실수로 그걸 버렸어.",
+   "pad": true,
+   "entry": 17
+  },
+  {
+   "i": 45,
+   "say_en": "take out",
+   "say_ko": "안에 있던 것을 잡아 밖으로 꺼냄, 꺼내다, (쓰레기를) 내다 버리다",
+   "pad": false,
+   "entry": 18
+  },
+  {
+   "i": 46,
+   "say_en": "take. to get hold of and move something. out. from inside to outside.",
+   "say_ko": "단어를 나눠 볼게. take. 잡아서 가져가다. out. 안에서 밖으로.",
+   "pad": false,
+   "entry": 18
+  },
+  {
+   "i": 47,
+   "say_en": "to remove something from a place or container",
+   "say_ko": "take out the trash = 쓰레기를 밖에 내다 버리다. takeout 음식 = 포장 음식(미국식). 분리 가능: take it out",
+   "pad": false,
+   "entry": 18
+  },
+  {
+   "i": 48,
+   "say_en": "put away / put in",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 18
+  },
+  {
+   "i": 49,
+   "say_en": "Can you take out the trash?",
+   "say_ko": "쓰레기 좀 내다 버려 줄래?",
+   "pad": true,
+   "entry": 18
+  },
+  {
+   "i": 50,
+   "say_en": "She took a pen out of her bag.",
+   "say_ko": "그녀는 가방에서 펜을 꺼냈어.",
+   "pad": true,
+   "entry": 18
+  },
+  {
+   "i": 51,
+   "say_en": "come out",
+   "say_ko": "안에 있던 것이 말하는 쪽 밖으로 나옴, 나오다, (제품·영화가) 출시되다",
+   "pad": false,
+   "entry": 19
+  },
+  {
+   "i": 52,
+   "say_en": "come. to move toward the speaker. out. outside.",
+   "say_ko": "단어를 나눠 볼게. come. (말하는 쪽으로) 오다. out. 밖으로.",
+   "pad": false,
+   "entry": 19
+  },
+  {
+   "i": 53,
+   "say_en": "to move from inside to outside. to become available to the public",
+   "say_ko": "영화·책·제품이 '나오다'일 때도 쓰여. 목적어 없이 씀",
+   "pad": false,
+   "entry": 19
+  },
+  {
+   "i": 54,
+   "say_en": "go in / come in",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 19
+  },
+  {
+   "i": 55,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. take out, 내가 밖으로 꺼냄",
+   "pad": false,
+   "entry": 19
+  },
+  {
+   "i": 56,
+   "say_en": "Come out of your room. Dinner is ready!",
+   "say_ko": "방에서 나와. 저녁 다 됐어!",
+   "pad": true,
+   "entry": 19
+  },
+  {
+   "i": 57,
+   "say_en": "The new phone comes out in March.",
+   "say_ko": "새 폰은 3월에 출시돼.",
+   "pad": true,
+   "entry": 19
+  },
+  {
+   "i": 58,
+   "say_en": "hold on",
+   "say_ko": "떨어지지 않게 꽉 붙들고 버팀, 잠깐 기다리다, 꽉 잡다",
+   "pad": false,
+   "entry": 20
+  },
+  {
+   "i": 59,
+   "say_en": "hold. to keep something in your hand. on. fixed, not letting go.",
+   "say_ko": "단어를 나눠 볼게. hold. 쥐다. on. 떨어지지 않게 붙어서.",
+   "pad": false,
+   "entry": 20
+  },
+  {
+   "i": 60,
+   "say_en": "to wait for a short time. to hold something tightly",
+   "say_ko": "전화에서 '잠시만요'는 Hold on, please. 손잡이를 잡을 땐 hold on to ~. 분리 불가 (hold on to it = 꽉 잡다)",
+   "pad": false,
+   "entry": 20
+  },
+  {
+   "i": 61,
+   "say_en": "let go",
+   "say_ko": "반대말. 놓다.",
+   "pad": false,
+   "entry": 20
+  },
+  {
+   "i": 62,
+   "say_en": "Hold on, I'll be right back.",
+   "say_ko": "잠깐만, 금방 올게.",
+   "pad": true,
+   "entry": 20
+  },
+  {
+   "i": 63,
+   "say_en": "Hold on tight to the handrail!",
+   "say_ko": "손잡이 꽉 잡아!",
+   "pad": true,
+   "entry": 20
+  }
+ ],
+ "d03": [
+  {
+   "i": 0,
+   "say_en": "get in / get out (of)",
+   "say_ko": "몸을 움직여 좁은 공간 안으로(in) 들어가거나 밖으로(out) 나옴, 타다, 내리다",
+   "pad": false,
+   "entry": 21
+  },
+  {
+   "i": 1,
+   "say_en": "get. to move your body to a place. in. inside. out of. from inside to outside.",
+   "say_ko": "단어를 나눠 볼게. get. 몸을 움직여 가다. in. 안으로. out of. 안에서 밖으로.",
+   "pad": false,
+   "entry": 21
+  },
+  {
+   "i": 2,
+   "say_en": "get in, also to enter a car or a small space. get out, also to leave it",
+   "say_ko": "승용차·택시처럼 허리를 숙이고 타는 작은 탈것은 in/out. 분리 불가: get out of the car",
+   "pad": false,
+   "entry": 21
+  },
+  {
+   "i": 3,
+   "say_en": "in ↔ out",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 21
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get on/off, 버스·기차·비행기",
+   "pad": false,
+   "entry": 21
+  },
+  {
+   "i": 5,
+   "say_en": "Hurry up and get in the car!",
+   "say_ko": "서둘러서 차에 타!",
+   "pad": true,
+   "entry": 21
+  },
+  {
+   "i": 6,
+   "say_en": "She got out of the taxi.",
+   "say_ko": "그녀가 택시에서 내렸어.",
+   "pad": true,
+   "entry": 21
+  },
+  {
+   "i": 7,
+   "say_en": "get on / get off",
+   "say_ko": "큰 탈것의 바닥 위에 올라서거나(on) 내려옴(off), 타다, 내리다",
+   "pad": false,
+   "entry": 22
+  },
+  {
+   "i": 8,
+   "say_en": "get. to move your body to a place. on. on top of a surface. off. away from the surface.",
+   "say_ko": "단어를 나눠 볼게. get. 몸을 움직여 가다. on. 표면 위에 올라서서. off. 표면에서 떨어져.",
+   "pad": false,
+   "entry": 22
+  },
+  {
+   "i": 9,
+   "say_en": "get on, also to enter a bus, train, plane or bike. get off, also to leave it",
+   "say_ko": "서서 걸을 수 있는 큰 탈것은 on/off. 자전거·말도 on/off. 분리 불가: get off the bus",
+   "pad": false,
+   "entry": 22
+  },
+  {
+   "i": 10,
+   "say_en": "on ↔ off",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 22
+  },
+  {
+   "i": 11,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get in/out, 승용차·택시",
+   "pad": false,
+   "entry": 22
+  },
+  {
+   "i": 12,
+   "say_en": "Where do I get on the bus?",
+   "say_ko": "버스를 어디서 타요?",
+   "pad": true,
+   "entry": 22
+  },
+  {
+   "i": 13,
+   "say_en": "We need to get off at the next stop.",
+   "say_ko": "우리 다음 정거장에서 내려야 해.",
+   "pad": true,
+   "entry": 22
+  },
+  {
+   "i": 14,
+   "say_en": "drop off",
+   "say_ko": "차에서 사람이나 물건을 떼어 내려놓음, 내려 주다, 맡기고 가다",
+   "pad": false,
+   "entry": 23
+  },
+  {
+   "i": 15,
+   "say_en": "drop. to let something fall. off. away from, left behind.",
+   "say_ko": "단어를 나눠 볼게. drop. 떨어뜨리다. off. 떨어져 남겨진 채.",
+   "pad": false,
+   "entry": 23
+  },
+  {
+   "i": 16,
+   "say_en": "to take someone or something to a place and leave them there",
+   "say_ko": "drop off the kids = 아이를 학교에 내려 주다. 분리 가능: drop me off",
+   "pad": false,
+   "entry": 23
+  },
+  {
+   "i": 17,
+   "say_en": "pick up",
+   "say_ko": "반대말. 태우러 가다.",
+   "pad": false,
+   "entry": 23
+  },
+  {
+   "i": 18,
+   "say_en": "Can you drop me off at the station?",
+   "say_ko": "역에서 나 좀 내려 줄래?",
+   "pad": true,
+   "entry": 23
+  },
+  {
+   "i": 19,
+   "say_en": "I'll drop off the package on my way.",
+   "say_ko": "가는 길에 소포 맡겨 놓을게.",
+   "pad": true,
+   "entry": 23
+  },
+  {
+   "i": 20,
+   "say_en": "see off",
+   "say_ko": "떠나는 모습을 끝까지 지켜봄, 배웅하다",
+   "pad": false,
+   "entry": 24
+  },
+  {
+   "i": 21,
+   "say_en": "see. to look at. off. away, leaving.",
+   "say_ko": "단어를 나눠 볼게. see. 보다. off. 멀리 떠나는.",
+   "pad": false,
+   "entry": 24
+  },
+  {
+   "i": 22,
+   "say_en": "to go with someone to say goodbye when they leave",
+   "say_ko": "공항·역까지 나가서 하는 배웅이야. 분리 가능: see him off",
+   "pad": false,
+   "entry": 24
+  },
+  {
+   "i": 23,
+   "say_en": "pick up",
+   "say_ko": "반대말. 마중 나가다.",
+   "pad": false,
+   "entry": 24
+  },
+  {
+   "i": 24,
+   "say_en": "My parents came to see me off.",
+   "say_ko": "부모님이 나를 배웅하러 오셨어.",
+   "pad": true,
+   "entry": 24
+  },
+  {
+   "i": 25,
+   "say_en": "I'll see you off at the airport.",
+   "say_ko": "공항까지 배웅해 줄게.",
+   "pad": true,
+   "entry": 24
+  },
+  {
+   "i": 26,
+   "say_en": "check in / check out",
+   "say_ko": "신분을 확인받고 들어감(in), 계산하고 나옴(out), 체크인, 체크아웃",
+   "pad": false,
+   "entry": 25
+  },
+  {
+   "i": 27,
+   "say_en": "check. to make sure by looking. in. inside, registered. out. paid and left.",
+   "say_ko": "단어를 나눠 볼게. check. 확인하다. in. 명단 안으로 등록. out. 계산하고 밖으로.",
+   "pad": false,
+   "entry": 25
+  },
+  {
+   "i": 28,
+   "say_en": "check in, also to tell a hotel or airport that you have arrived. check out, also to pay and leave a hotel",
+   "say_ko": "공항에서 짐을 부치고 탑승 수속하는 것도 check in. 분리 불가",
+   "pad": false,
+   "entry": 25
+  },
+  {
+   "i": 29,
+   "say_en": "in ↔ out",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 25
+  },
+  {
+   "i": 30,
+   "say_en": "What time can we check in?",
+   "say_ko": "체크인 몇 시부터 돼요?",
+   "pad": true,
+   "entry": 25
+  },
+  {
+   "i": 31,
+   "say_en": "We check out at eleven.",
+   "say_ko": "우리는 11시에 체크아웃해.",
+   "pad": true,
+   "entry": 25
+  },
+  {
+   "i": 32,
+   "say_en": "move in / move out",
+   "say_ko": "살림을 새집 안으로(in) 옮기거나 헌집 밖으로(out) 옮김, 이사 들어오다, 나가다",
+   "pad": false,
+   "entry": 26
+  },
+  {
+   "i": 33,
+   "say_en": "move. to change place. in. inside. out. outside.",
+   "say_ko": "단어를 나눠 볼게. move. 옮기다. in. 안으로. out. 밖으로.",
+   "pad": false,
+   "entry": 26
+  },
+  {
+   "i": 34,
+   "say_en": "move in, also to start living in a new home. move out, also to stop living in a home",
+   "say_ko": "다른 도시로 이사 가는 건 move to + 장소. 분리 불가",
+   "pad": false,
+   "entry": 26
+  },
+  {
+   "i": 35,
+   "say_en": "in ↔ out",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 26
+  },
+  {
+   "i": 36,
+   "say_en": "My new neighbors moved in yesterday.",
+   "say_ko": "새 이웃이 어제 이사 왔어.",
+   "pad": true,
+   "entry": 26
+  },
+  {
+   "i": 37,
+   "say_en": "We have to move out by Friday.",
+   "say_ko": "우리 금요일까지 이사 나가야 해.",
+   "pad": true,
+   "entry": 26
+  },
+  {
+   "i": 38,
+   "say_en": "set off / set out",
+   "say_ko": "채비를 마치고 출발선에서 발을 뗌, (여행을) 출발하다",
+   "pad": false,
+   "entry": 27
+  },
+  {
+   "i": 39,
+   "say_en": "set. to put into a starting position. off / out. away from the starting line.",
+   "say_ko": "단어를 나눠 볼게. set. 출발 자세로 놓다. off / out. 출발선에서 떨어져 / 바깥으로.",
+   "pad": false,
+   "entry": 27
+  },
+  {
+   "i": 40,
+   "say_en": "to start a journey (also leave)",
+   "say_ko": "set off the alarm = 알람을 울리게 하다는 다른 뜻도 있어. 분리 불가",
+   "pad": false,
+   "entry": 27
+  },
+  {
+   "i": 41,
+   "say_en": "arrive",
+   "say_ko": "반대말. 도착하다.",
+   "pad": false,
+   "entry": 27
+  },
+  {
+   "i": 42,
+   "say_en": "We set off early to avoid traffic.",
+   "say_ko": "차 막히는 걸 피하려고 일찍 출발했어.",
+   "pad": true,
+   "entry": 27
+  },
+  {
+   "i": 43,
+   "say_en": "She set out for Busan at six.",
+   "say_ko": "그녀는 6시에 부산으로 출발했어.",
+   "pad": true,
+   "entry": 27
+  },
+  {
+   "i": 44,
+   "say_en": "head for / head to",
+   "say_ko": "머리와 몸의 방향을 목적지 쪽으로 돌려 감, ~로 향하다, ~로 가다",
+   "pad": false,
+   "entry": 28
+  },
+  {
+   "i": 45,
+   "say_en": "head. to go in a direction. for / to. toward a place.",
+   "say_ko": "단어를 나눠 볼게. head. ~쪽으로 향하다 (머리 방향). for / to. ~쪽을 향해.",
+   "pad": false,
+   "entry": 28
+  },
+  {
+   "i": 46,
+   "say_en": "to go toward a place",
+   "say_ko": "I'm going to head home.처럼 '이제 ~로 갈게'라는 일상 표현으로 많이 써. 분리 불가 (전치사 동사)",
+   "pad": false,
+   "entry": 28
+  },
+  {
+   "i": 47,
+   "say_en": "head back",
+   "say_ko": "반대말. 돌아가다.",
+   "pad": false,
+   "entry": 28
+  },
+  {
+   "i": 48,
+   "say_en": "I'm tired, so I'll head to bed.",
+   "say_ko": "피곤해서 이제 자러 갈게.",
+   "pad": true,
+   "entry": 28
+  },
+  {
+   "i": 49,
+   "say_en": "Let's head for the beach.",
+   "say_ko": "해변으로 가자.",
+   "pad": true,
+   "entry": 28
+  },
+  {
+   "i": 50,
+   "say_en": "hop on",
+   "say_ko": "가볍게 뛰어 탈것 위에 올라탐, (재빨리) 올라타다",
+   "pad": false,
+   "entry": 29
+  },
+  {
+   "i": 51,
+   "say_en": "hop. to jump lightly. on. on top of.",
+   "say_ko": "단어를 나눠 볼게. hop. 가볍게 뛰다. on. 위에.",
+   "pad": false,
+   "entry": 29
+  },
+  {
+   "i": 52,
+   "say_en": "to get on a bus, a bike, etc. quickly",
+   "say_ko": "회의·통화에 들어갈 때도 hop on a call이라고 해. 분리 불가",
+   "pad": false,
+   "entry": 29
+  },
+  {
+   "i": 53,
+   "say_en": "hop off",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 29
+  },
+  {
+   "i": 54,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get on, 일반적으로 타다",
+   "pad": false,
+   "entry": 29
+  },
+  {
+   "i": 55,
+   "say_en": "Hop on the bus. It's about to leave!",
+   "say_ko": "버스 빨리 타. 곧 출발해!",
+   "pad": true,
+   "entry": 29
+  },
+  {
+   "i": 56,
+   "say_en": "Can you hop on a call at three?",
+   "say_ko": "3시에 통화 가능해?",
+   "pad": true,
+   "entry": 29
+  },
+  {
+   "i": 57,
+   "say_en": "drop by",
+   "say_ko": "가는 길에 어떤 곳 옆에 툭 떨어졌다가 다시 감, 잠깐 들르다",
+   "pad": false,
+   "entry": 30
+  },
+  {
+   "i": 58,
+   "say_en": "drop. to fall, to visit quickly. by. next to, passing.",
+   "say_ko": "단어를 나눠 볼게. drop. 툭 떨어지다 (잠깐 들르다). by. ~옆을 지나며.",
+   "pad": false,
+   "entry": 30
+  },
+  {
+   "i": 59,
+   "say_en": "to visit someone or a place for a short time, without planning (also stop by, drop in)",
+   "say_ko": "미리 약속 없이 가볍게 들르는 느낌이야. 분리 불가: drop by his place",
+   "pad": false,
+   "entry": 30
+  },
+  {
+   "i": 60,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. come over, 약속하고 집에 놀러 옴. drop by, 잠깐 들름",
+   "pad": false,
+   "entry": 30
+  },
+  {
+   "i": 61,
+   "say_en": "I'll drop by your office on my way home.",
+   "say_ko": "집에 가는 길에 네 사무실에 잠깐 들를게.",
+   "pad": true,
+   "entry": 30
+  },
+  {
+   "i": 62,
+   "say_en": "Drop by anytime.",
+   "say_ko": "언제든 들러.",
+   "pad": true,
+   "entry": 30
+  }
+ ],
+ "d04": [
+  {
+   "i": 0,
+   "say_en": "get along (with)",
+   "say_ko": "같은 길 위를 보조를 맞춰 나란히 걷는 사이가 됨, 사이좋게 지내다",
+   "pad": false,
+   "entry": 31
+  },
+  {
+   "i": 1,
+   "say_en": "get. to become. along. in the same direction, side by side.",
+   "say_ko": "단어를 나눠 볼게. get. ~한 상태가 되다. along. 나란히 같은 길을.",
+   "pad": false,
+   "entry": 31
+  },
+  {
+   "i": 2,
+   "say_en": "to have a friendly relationship with someone",
+   "say_ko": "둘이 잘 맞는다는 뜻. 연인보다는 동료·친구·가족에게 많이 써. 분리 불가: get along with him",
+   "pad": false,
+   "entry": 31
+  },
+  {
+   "i": 3,
+   "say_en": "fall out with",
+   "say_ko": "반대말. 사이가 틀어지다.",
+   "pad": false,
+   "entry": 31
+  },
+  {
+   "i": 4,
+   "say_en": "Do you get along with your coworkers?",
+   "say_ko": "직장 동료들이랑 잘 지내?",
+   "pad": true,
+   "entry": 31
+  },
+  {
+   "i": 5,
+   "say_en": "We get along really well.",
+   "say_ko": "우리는 정말 잘 맞아.",
+   "pad": true,
+   "entry": 31
+  },
+  {
+   "i": 6,
+   "say_en": "hang out",
+   "say_ko": "집 밖에서 느긋하게 어슬렁거리며 시간을 보냄, 놀다, 어울리다",
+   "pad": false,
+   "entry": 32
+  },
+  {
+   "i": 7,
+   "say_en": "hang. to be loosely in a place. out. outside the home.",
+   "say_ko": "단어를 나눠 볼게. hang. 어슬렁거리다 (매달리다). out. 집 바깥에서.",
+   "pad": false,
+   "entry": 32
+  },
+  {
+   "i": 8,
+   "say_en": "to spend free time with friends or in a place",
+   "say_ko": "특별한 목적 없이 같이 시간 보내는 느낌. 분리 불가",
+   "pad": false,
+   "entry": 32
+  },
+  {
+   "i": 9,
+   "say_en": "stay home",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 32
+  },
+  {
+   "i": 10,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get together, 모임 약속",
+   "pad": false,
+   "entry": 32
+  },
+  {
+   "i": 11,
+   "say_en": "Where do you hang out with your friends?",
+   "say_ko": "친구들이랑 보통 어디서 놀아?",
+   "pad": true,
+   "entry": 32
+  },
+  {
+   "i": 12,
+   "say_en": "We just hung out at the café.",
+   "say_ko": "우린 그냥 카페에서 놀았어.",
+   "pad": true,
+   "entry": 32
+  },
+  {
+   "i": 13,
+   "say_en": "meet up (with)",
+   "say_ko": "약속한 지점까지 각자 가서 만남, (약속하고) 만나다",
+   "pad": false,
+   "entry": 33
+  },
+  {
+   "i": 14,
+   "say_en": "meet. to come together with someone. up. all the way to the point.",
+   "say_ko": "단어를 나눠 볼게. meet. 만나다. up. 약속 지점까지 딱.",
+   "pad": false,
+   "entry": 33
+  },
+  {
+   "i": 15,
+   "say_en": "to meet someone as you planned (also get together)",
+   "say_ko": "미리 시간·장소를 정한 만남이야. 분리 불가",
+   "pad": false,
+   "entry": 33
+  },
+  {
+   "i": 16,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. run into, 우연히 마주침. meet up, 약속하고 만남",
+   "pad": false,
+   "entry": 33
+  },
+  {
+   "i": 17,
+   "say_en": "Let's meet up at seven.",
+   "say_ko": "7시에 만나자.",
+   "pad": true,
+   "entry": 33
+  },
+  {
+   "i": 18,
+   "say_en": "I'm meeting up with Jisoo tonight.",
+   "say_ko": "오늘 밤에 지수 만나.",
+   "pad": true,
+   "entry": 33
+  },
+  {
+   "i": 19,
+   "say_en": "get together",
+   "say_ko": "흩어져 있던 사람들이 한자리로 모임, 모이다, 만나서 놀다",
+   "pad": false,
+   "entry": 34
+  },
+  {
+   "i": 20,
+   "say_en": "get. to become, to go. together. with each other, in one place.",
+   "say_ko": "단어를 나눠 볼게. get. 되다, 가다. together. 함께 한자리에.",
+   "pad": false,
+   "entry": 34
+  },
+  {
+   "i": 21,
+   "say_en": "to meet with other people for fun or a plan",
+   "say_ko": "명사 get-together = 가벼운 모임. 분리 불가",
+   "pad": false,
+   "entry": 34
+  },
+  {
+   "i": 22,
+   "say_en": "break up",
+   "say_ko": "반대말. 헤어지다, 해산.",
+   "pad": false,
+   "entry": 34
+  },
+  {
+   "i": 23,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. meet up, 약속 지점에서 합류",
+   "pad": false,
+   "entry": 34
+  },
+  {
+   "i": 24,
+   "say_en": "Let's get together for coffee sometime.",
+   "say_ko": "언제 커피 한잔하러 모이자.",
+   "pad": true,
+   "entry": 34
+  },
+  {
+   "i": 25,
+   "say_en": "Our family gets together every Christmas.",
+   "say_ko": "우리 가족은 크리스마스마다 모여.",
+   "pad": true,
+   "entry": 34
+  },
+  {
+   "i": 26,
+   "say_en": "show up",
+   "say_ko": "안 보이던 사람이 눈앞에 모습을 드러냄, 나타나다, 오다",
+   "pad": false,
+   "entry": 35
+  },
+  {
+   "i": 27,
+   "say_en": "show. to let people see. up. into view.",
+   "say_ko": "단어를 나눠 볼게. show. 보여주다. up. 눈앞으로 떠올라.",
+   "pad": false,
+   "entry": 35
+  },
+  {
+   "i": 28,
+   "say_en": "to arrive at a place, especially when people are waiting (also turn up)",
+   "say_ko": "기다리게 하고 나타날 때 많이 써. 안 나타나는 사람은 no-show. 분리 불가",
+   "pad": false,
+   "entry": 35
+  },
+  {
+   "i": 29,
+   "say_en": "no-show",
+   "say_ko": "반대말. 안 나타남.",
+   "pad": false,
+   "entry": 35
+  },
+  {
+   "i": 30,
+   "say_en": "He finally showed up thirty minutes late.",
+   "say_ko": "그는 결국 30분 늦게 나타났어.",
+   "pad": true,
+   "entry": 35
+  },
+  {
+   "i": 31,
+   "say_en": "Did she show up?",
+   "say_ko": "그 사람 왔어?",
+   "pad": true,
+   "entry": 35
+  },
+  {
+   "i": 32,
+   "say_en": "come over",
+   "say_ko": "거리를 건너 내가 있는 곳으로 놀러 옴, (집에) 놀러 오다",
+   "pad": false,
+   "entry": 36
+  },
+  {
+   "i": 33,
+   "say_en": "come. to move toward the speaker. over. across a distance.",
+   "say_ko": "단어를 나눠 볼게. come. (말하는 쪽으로) 오다. over. 거리를 건너서.",
+   "pad": false,
+   "entry": 36
+  },
+  {
+   "i": 34,
+   "say_en": "to visit someone's home",
+   "say_ko": "집에 초대할 때 가장 자연스러워. 분리 불가",
+   "pad": false,
+   "entry": 36
+  },
+  {
+   "i": 35,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. drop by, 약속 없이 잠깐 들름. come over, 놀러 옴",
+   "pad": false,
+   "entry": 36
+  },
+  {
+   "i": 36,
+   "say_en": "Why don't you come over tonight?",
+   "say_ko": "오늘 밤에 우리 집에 놀러 올래?",
+   "pad": true,
+   "entry": 36
+  },
+  {
+   "i": 37,
+   "say_en": "Can I come over after work?",
+   "say_ko": "퇴근하고 놀러 가도 돼?",
+   "pad": true,
+   "entry": 36
+  },
+  {
+   "i": 38,
+   "say_en": "run into",
+   "say_ko": "달리다가 상대 앞으로 쿵 들어감, 우연히 마주치다",
+   "pad": false,
+   "entry": 37
+  },
+  {
+   "i": 39,
+   "say_en": "run. to move fast on foot. into. to the inside of.",
+   "say_ko": "단어를 나눠 볼게. run. 달리다. into. ~의 안쪽으로.",
+   "pad": false,
+   "entry": 37
+  },
+  {
+   "i": 40,
+   "say_en": "to meet someone by chance (also bump into)",
+   "say_ko": "약속 없이 우연히 만났을 때. 분리 불가: run into him",
+   "pad": false,
+   "entry": 37
+  },
+  {
+   "i": 41,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. meet up, 약속하고 만남. run into, 우연히 만남",
+   "pad": false,
+   "entry": 37
+  },
+  {
+   "i": 42,
+   "say_en": "I ran into an old friend yesterday.",
+   "say_ko": "어제 옛 친구를 우연히 마주쳤어.",
+   "pad": true,
+   "entry": 37
+  },
+  {
+   "i": 43,
+   "say_en": "You'll never guess who I ran into.",
+   "say_ko": "내가 누굴 만났게.",
+   "pad": true,
+   "entry": 37
+  },
+  {
+   "i": 44,
+   "say_en": "catch up (with)",
+   "say_ko": "앞선 사람을 쫓아가 같은 선상까지 따라잡음, 따라잡다, 밀린 얘기를 나누다",
+   "pad": false,
+   "entry": 38
+  },
+  {
+   "i": 45,
+   "say_en": "catch. to reach and grab. up. to the same level.",
+   "say_ko": "단어를 나눠 볼게. catch. 잡다. up. 같은 선까지.",
+   "pad": false,
+   "entry": 38
+  },
+  {
+   "i": 46,
+   "say_en": "to learn what has happened to someone since you last talked. to reach someone who is ahead",
+   "say_ko": "오랜만에 만나서 'Let's catch up!'은 밀린 얘기 하자는 말이야. 분리 불가: catch up with him",
+   "pad": false,
+   "entry": 38
+  },
+  {
+   "i": 47,
+   "say_en": "fall behind",
+   "say_ko": "반대말. 뒤처지다.",
+   "pad": false,
+   "entry": 38
+  },
+  {
+   "i": 48,
+   "say_en": "Let's grab a drink and catch up.",
+   "say_ko": "한잔하면서 밀린 얘기 하자.",
+   "pad": true,
+   "entry": 38
+  },
+  {
+   "i": 49,
+   "say_en": "I need to catch up with my homework.",
+   "say_ko": "밀린 숙제를 따라잡아야 해.",
+   "pad": true,
+   "entry": 38
+  },
+  {
+   "i": 50,
+   "say_en": "break up (with)",
+   "say_ko": "하나였던 사이가 조각조각 갈라짐, 헤어지다",
+   "pad": false,
+   "entry": 39
+  },
+  {
+   "i": 51,
+   "say_en": "break. to split into pieces. up. completely, into pieces.",
+   "say_ko": "단어를 나눠 볼게. break. 깨지다. up. 산산조각으로.",
+   "pad": false,
+   "entry": 39
+  },
+  {
+   "i": 52,
+   "say_en": "to end a relationship",
+   "say_ko": "연인 관계를 끝낼 때 써. 친구는 보통 fall out. 분리 불가: break up with him",
+   "pad": false,
+   "entry": 39
+  },
+  {
+   "i": 53,
+   "say_en": "get together",
+   "say_ko": "반대말. 사귀다) / make up (화해하다.",
+   "pad": false,
+   "entry": 39
+  },
+  {
+   "i": 54,
+   "say_en": "They broke up after three years.",
+   "say_ko": "그들은 3년 만에 헤어졌어.",
+   "pad": true,
+   "entry": 39
+  },
+  {
+   "i": 55,
+   "say_en": "I broke up with him last month.",
+   "say_ko": "나 지난달에 그 사람이랑 헤어졌어.",
+   "pad": true,
+   "entry": 39
+  },
+  {
+   "i": 56,
+   "say_en": "make up",
+   "say_ko": "없는 것을 만들어 채움, 지어내다, 싸운 뒤 사이를 다시 메워 화해하다",
+   "pad": false,
+   "entry": 40
+  },
+  {
+   "i": 57,
+   "say_en": "make. to create. up. filled in, complete.",
+   "say_ko": "단어를 나눠 볼게. make. 만들다. up. 빈틈이 채워져 완성.",
+   "pad": false,
+   "entry": 40
+  },
+  {
+   "i": 58,
+   "say_en": "to invent a story. to become friends again after a fight",
+   "say_ko": "make up a story = 거짓말·이야기를 지어내다 / They made up = 화해했다. 분리 가능: make it up",
+   "pad": false,
+   "entry": 40
+  },
+  {
+   "i": 59,
+   "say_en": "fall out",
+   "say_ko": "반대말. 틀어지다.",
+   "pad": false,
+   "entry": 40
+  },
+  {
+   "i": 60,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. make up for, 만회하다",
+   "pad": false,
+   "entry": 40
+  },
+  {
+   "i": 61,
+   "say_en": "Did you make up that story, or is it true?",
+   "say_ko": "그 얘기 지어낸 거야, 진짜야?",
+   "pad": true,
+   "entry": 40
+  },
+  {
+   "i": 62,
+   "say_en": "They had a fight, but they made up.",
+   "say_ko": "그들은 싸웠지만 화해했어.",
+   "pad": true,
+   "entry": 40
+  }
+ ],
+ "d05": [
+  {
+   "i": 0,
+   "say_en": "look after",
+   "say_ko": "뒤를 따라다니며 잘못되지 않게 지켜봄, 돌보다",
+   "pad": false,
+   "entry": 41
+  },
+  {
+   "i": 1,
+   "say_en": "look. to turn your eyes toward something. after. behind, following.",
+   "say_ko": "단어를 나눠 볼게. look. 보다. after. 뒤를 따라다니며.",
+   "pad": false,
+   "entry": 41
+  },
+  {
+   "i": 2,
+   "say_en": "to take care of someone or something (also take care of)",
+   "say_ko": "look for(찾다)와 헷갈리지 마. 아이·반려동물·아픈 사람에게 많이 써. 분리 불가: look after him",
+   "pad": false,
+   "entry": 41
+  },
+  {
+   "i": 3,
+   "say_en": "neglect",
+   "say_ko": "반대말. 돌보지 않다.",
+   "pad": false,
+   "entry": 41
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look for, 찾다. look after, 돌보다",
+   "pad": false,
+   "entry": 41
+  },
+  {
+   "i": 5,
+   "say_en": "Can you look after my dog this weekend?",
+   "say_ko": "이번 주말에 우리 강아지 좀 돌봐줄래?",
+   "pad": true,
+   "entry": 41
+  },
+  {
+   "i": 6,
+   "say_en": "She looks after her grandmother.",
+   "say_ko": "그녀는 할머니를 돌봐.",
+   "pad": true,
+   "entry": 41
+  },
+  {
+   "i": 7,
+   "say_en": "take care of",
+   "say_ko": "신경 쓰는 일을 내가 맡음, 돌보다, 처리하다",
+   "pad": false,
+   "entry": 42
+  },
+  {
+   "i": 8,
+   "say_en": "take. to accept and hold. care. attention and worry for something. of. about, for.",
+   "say_ko": "단어를 나눠 볼게. take. 맡다. care. 돌봄, 신경 쓰는 마음. of. ~에 대해.",
+   "pad": false,
+   "entry": 42
+  },
+  {
+   "i": 9,
+   "say_en": "to look after someone. to deal with a task",
+   "say_ko": "Take care! = 몸조심해(헤어질 때 인사). 일 처리에도 쓰여: I'll take care of it. 분리 불가",
+   "pad": false,
+   "entry": 42
+  },
+  {
+   "i": 10,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look after, 사람·동물 돌봄. take care of, 돌봄 + 일 처리",
+   "pad": false,
+   "entry": 42
+  },
+  {
+   "i": 11,
+   "say_en": "I'll take care of dinner tonight.",
+   "say_ko": "오늘 저녁은 내가 맡을게.",
+   "pad": true,
+   "entry": 42
+  },
+  {
+   "i": 12,
+   "say_en": "Take care of yourself!",
+   "say_ko": "몸조심해!",
+   "pad": true,
+   "entry": 42
+  },
+  {
+   "i": 13,
+   "say_en": "cheer up",
+   "say_ko": "바닥에 처진 기분을 위로 띄워 올림, 기운 내다, 기운 나게 하다",
+   "pad": false,
+   "entry": 43
+  },
+  {
+   "i": 14,
+   "say_en": "cheer. to give happiness or courage. up. higher.",
+   "say_ko": "단어를 나눠 볼게. cheer. 기운을 주다. up. 위로.",
+   "pad": false,
+   "entry": 43
+  },
+  {
+   "i": 15,
+   "say_en": "to become happier or to make someone happier",
+   "say_ko": "Cheer up!은 '기운 내!'라고 말할 때 가장 많이 써. 분리 가능: cheer him up",
+   "pad": false,
+   "entry": 43
+  },
+  {
+   "i": 16,
+   "say_en": "bring down",
+   "say_ko": "반대말. 기분을 가라앉히다.",
+   "pad": false,
+   "entry": 43
+  },
+  {
+   "i": 17,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. cheer on, 경기 중 응원",
+   "pad": false,
+   "entry": 43
+  },
+  {
+   "i": 18,
+   "say_en": "Cheer up! Tomorrow will be better.",
+   "say_ko": "기운 내! 내일은 더 나을 거야.",
+   "pad": true,
+   "entry": 43
+  },
+  {
+   "i": 19,
+   "say_en": "Your visit really cheered her up.",
+   "say_ko": "네가 와서 그녀가 기운을 많이 냈어.",
+   "pad": true,
+   "entry": 43
+  },
+  {
+   "i": 20,
+   "say_en": "calm down",
+   "say_ko": "치솟던 흥분이 아래로 가라앉아 고요해짐, 진정하다",
+   "pad": false,
+   "entry": 44
+  },
+  {
+   "i": 21,
+   "say_en": "calm. quiet and peaceful. down. lower, going down.",
+   "say_ko": "단어를 나눠 볼게. calm. 고요한. down. 아래로 가라앉아.",
+   "pad": false,
+   "entry": 44
+  },
+  {
+   "i": 22,
+   "say_en": "to become less angry, excited, or nervous",
+   "say_ko": "화나거나 놀란 사람에게 쓰는 말. 편하게 쉬라는 chill out과는 달라. 분리 가능: calm him down",
+   "pad": false,
+   "entry": 44
+  },
+  {
+   "i": 23,
+   "say_en": "freak out",
+   "say_ko": "반대말. 패닉에 빠지다.",
+   "pad": false,
+   "entry": 44
+  },
+  {
+   "i": 24,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. chill out, 편하게 힘 빼고 쉬다",
+   "pad": false,
+   "entry": 44
+  },
+  {
+   "i": 25,
+   "say_en": "Calm down and tell me what happened.",
+   "say_ko": "진정하고 무슨 일인지 말해 봐.",
+   "pad": true,
+   "entry": 44
+  },
+  {
+   "i": 26,
+   "say_en": "It took an hour to calm him down.",
+   "say_ko": "그를 진정시키는 데 한 시간 걸렸어.",
+   "pad": true,
+   "entry": 44
+  },
+  {
+   "i": 27,
+   "say_en": "chill out",
+   "say_ko": "열기를 밖으로 빼서 식힘, 느긋하게 쉬다, 진정하다 (구어체)",
+   "pad": false,
+   "entry": 45
+  },
+  {
+   "i": 28,
+   "say_en": "chill. to make cool. out. heat going out.",
+   "say_ko": "단어를 나눠 볼게. chill. 식히다. out. 열기가 밖으로 빠져.",
+   "pad": false,
+   "entry": 45
+  },
+  {
+   "i": 29,
+   "say_en": "to relax and stop worrying (informal)",
+   "say_ko": "친구끼리 편하게 쓰는 말이야. 격식 있는 자리에는 calm down. 분리 불가",
+   "pad": false,
+   "entry": 45
+  },
+  {
+   "i": 30,
+   "say_en": "freak out",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 45
+  },
+  {
+   "i": 31,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. calm down, 화·흥분을 가라앉힘. chill out, 힘 빼고 쉼",
+   "pad": false,
+   "entry": 45
+  },
+  {
+   "i": 32,
+   "say_en": "Just chill out. It's only a game.",
+   "say_ko": "진정해. 그냥 게임이잖아.",
+   "pad": true,
+   "entry": 45
+  },
+  {
+   "i": 33,
+   "say_en": "Let's chill out at home this weekend.",
+   "say_ko": "이번 주말엔 집에서 느긋하게 쉬자.",
+   "pad": true,
+   "entry": 45
+  },
+  {
+   "i": 34,
+   "say_en": "give up",
+   "say_ko": "쥐고 있던 것을 완전히 내어줌, 포기하다, (습관을) 끊다",
+   "pad": false,
+   "entry": 46
+  },
+  {
+   "i": 35,
+   "say_en": "give. to hand something to someone. up. completely.",
+   "say_ko": "단어를 나눠 볼게. give. 주다. up. 완전히.",
+   "pad": false,
+   "entry": 46
+  },
+  {
+   "i": 36,
+   "say_en": "to stop trying. to stop doing something regularly",
+   "say_ko": "give up smoking처럼 습관을 끊을 때도 써. 뒤에는 -ing. 분리 가능: give it up",
+   "pad": false,
+   "entry": 46
+  },
+  {
+   "i": 37,
+   "say_en": "keep going / carry on",
+   "say_ko": "반대말. 계속하다.",
+   "pad": false,
+   "entry": 46
+  },
+  {
+   "i": 38,
+   "say_en": "Learning English is hard, but don't give up.",
+   "say_ko": "영어 배우는 게 힘들어도 포기하지 마.",
+   "pad": true,
+   "entry": 46
+  },
+  {
+   "i": 39,
+   "say_en": "I gave up coffee last year.",
+   "say_ko": "작년에 커피를 끊었어.",
+   "pad": true,
+   "entry": 46
+  },
+  {
+   "i": 40,
+   "say_en": "let down",
+   "say_ko": "기대로 띄운 마음을 받쳐 주지 않고 떨어뜨림, 실망시키다",
+   "pad": false,
+   "entry": 47
+  },
+  {
+   "i": 41,
+   "say_en": "let. to allow something to happen. down. lower, falling.",
+   "say_ko": "단어를 나눠 볼게. let. 내버려 두다. down. 아래로.",
+   "pad": false,
+   "entry": 47
+  },
+  {
+   "i": 42,
+   "say_en": "to make someone feel disappointed by not doing what you promised",
+   "say_ko": "믿고 있던 사람을 저버린 느낌이야. 분리 가능: let me down",
+   "pad": false,
+   "entry": 47
+  },
+  {
+   "i": 43,
+   "say_en": "count on",
+   "say_ko": "반대말. 믿고 의지하다.",
+   "pad": false,
+   "entry": 47
+  },
+  {
+   "i": 44,
+   "say_en": "I promise I won't let you down.",
+   "say_ko": "실망시키지 않겠다고 약속할게.",
+   "pad": true,
+   "entry": 47
+  },
+  {
+   "i": 45,
+   "say_en": "He let his team down.",
+   "say_ko": "그는 팀을 실망시켰어.",
+   "pad": true,
+   "entry": 47
+  },
+  {
+   "i": 46,
+   "say_en": "look forward to",
+   "say_ko": "목을 빼고 앞쪽 미래를 바라봄, 기대하다, 고대하다",
+   "pad": false,
+   "entry": 48
+  },
+  {
+   "i": 47,
+   "say_en": "look. to turn your eyes toward something. forward. toward the front, the future. to. toward.",
+   "say_ko": "단어를 나눠 볼게. look. 보다. forward. 앞쪽, 미래를. to. ~을 향해.",
+   "pad": false,
+   "entry": 48
+  },
+  {
+   "i": 48,
+   "say_en": "to feel happy about something that will happen",
+   "say_ko": "함정: to 뒤에 동사원형 안 돼. look forward to seeing you (O) / to see (X). 분리 불가 (to 뒤에는 명사나 -ing)",
+   "pad": false,
+   "entry": 48
+  },
+  {
+   "i": 49,
+   "say_en": "dread",
+   "say_ko": "반대말. 두려워하다.",
+   "pad": false,
+   "entry": 48
+  },
+  {
+   "i": 50,
+   "say_en": "I'm really looking forward to our trip.",
+   "say_ko": "우리 여행이 정말 기대돼.",
+   "pad": true,
+   "entry": 48
+  },
+  {
+   "i": 51,
+   "say_en": "I look forward to hearing from you.",
+   "say_ko": "연락 기다리겠습니다.",
+   "pad": true,
+   "entry": 48
+  },
+  {
+   "i": 52,
+   "say_en": "cheer on",
+   "say_ko": "계속 힘내라고 앞으로 밀어 줌, 응원하다",
+   "pad": false,
+   "entry": 49
+  },
+  {
+   "i": 53,
+   "say_en": "cheer. to shout to encourage. on. continuing, going forward.",
+   "say_ko": "단어를 나눠 볼게. cheer. 응원하다. on. 계속 앞으로.",
+   "pad": false,
+   "entry": 49
+  },
+  {
+   "i": 54,
+   "say_en": "to shout to encourage someone who is competing",
+   "say_ko": "경기·도전하는 사람 옆에서 하는 응원이야. 분리 가능: cheer him on",
+   "pad": false,
+   "entry": 49
+  },
+  {
+   "i": 55,
+   "say_en": "boo",
+   "say_ko": "반대말. 야유하다.",
+   "pad": false,
+   "entry": 49
+  },
+  {
+   "i": 56,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. cheer up, 기운 내게 함",
+   "pad": false,
+   "entry": 49
+  },
+  {
+   "i": 57,
+   "say_en": "Hundreds of fans came to cheer him on.",
+   "say_ko": "수백 명의 팬이 그를 응원하러 왔어.",
+   "pad": true,
+   "entry": 49
+  },
+  {
+   "i": 58,
+   "say_en": "We cheered our team on.",
+   "say_ko": "우리는 우리 팀을 응원했어.",
+   "pad": true,
+   "entry": 49
+  },
+  {
+   "i": 59,
+   "say_en": "open up",
+   "say_ko": "굳게 닫혔던 문을 활짝 엶, 마음을 열고 털어놓다, (가게가) 문을 열다",
+   "pad": false,
+   "entry": 50
+  },
+  {
+   "i": 60,
+   "say_en": "open. to move something so that it is not closed. up. completely.",
+   "say_ko": "단어를 나눠 볼게. open. 열다. up. 활짝.",
+   "pad": false,
+   "entry": 50
+  },
+  {
+   "i": 61,
+   "say_en": "to start to talk about your feelings. (for a shop) to start business for the day",
+   "say_ko": "open up to someone = 속마음을 털어놓다. 분리 불가: open up to him",
+   "pad": false,
+   "entry": 50
+  },
+  {
+   "i": 62,
+   "say_en": "bottle up",
+   "say_ko": "반대말. 감정을 눌러 담다.",
+   "pad": false,
+   "entry": 50
+  },
+  {
+   "i": 63,
+   "say_en": "It takes time for him to open up.",
+   "say_ko": "그는 마음을 여는 데 시간이 걸려.",
+   "pad": true,
+   "entry": 50
+  },
+  {
+   "i": 64,
+   "say_en": "She opened up to me about her job.",
+   "say_ko": "그녀는 직장 얘기를 나에게 털어놨어.",
+   "pad": true,
+   "entry": 50
+  }
+ ],
+ "d06": [
+  {
+   "i": 0,
+   "say_en": "figure out",
+   "say_ko": "안개 속 윤곽을 밖으로 또렷이 끌어냄, 알아내다, 이해하다",
+   "pad": false,
+   "entry": 51
+  },
+  {
+   "i": 1,
+   "say_en": "figure. a shape or outline. out. from hidden to clear.",
+   "say_ko": "단어를 나눠 볼게. figure. 모양, 윤곽. out. 안에서 밖으로 드러나게.",
+   "pad": false,
+   "entry": 51
+  },
+  {
+   "i": 2,
+   "say_en": "to understand something or find the answer after thinking about it (also work out, solve)",
+   "say_ko": "머리로 생각해서 답을 찾아낼 때 써. 분리 가능: figure it out",
+   "pad": false,
+   "entry": 51
+  },
+  {
+   "i": 3,
+   "say_en": "give up",
+   "say_ko": "반대말. 포기하다.",
+   "pad": false,
+   "entry": 51
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. find out, 정보를 알게 됨. figure out, 생각해서 답을 찾아냄",
+   "pad": false,
+   "entry": 51
+  },
+  {
+   "i": 5,
+   "say_en": "Let's figure out how to solve this problem.",
+   "say_ko": "이 문제를 어떻게 풀지 알아보자.",
+   "pad": true,
+   "entry": 51
+  },
+  {
+   "i": 6,
+   "say_en": "I can't figure out why it doesn't work.",
+   "say_ko": "왜 안 되는지 모르겠어.",
+   "pad": true,
+   "entry": 51
+  },
+  {
+   "i": 7,
+   "say_en": "work out",
+   "say_ko": "애를 써서 문제를 풀어냄, 땀을 빼며 몸을 움직임, 해결하다, 운동하다, (일이) 잘 풀리다",
+   "pad": false,
+   "entry": 52
+  },
+  {
+   "i": 8,
+   "say_en": "work. to do something with effort. out. from inside to the outside.",
+   "say_ko": "단어를 나눠 볼게. work. 애써서 하다, 움직이다. out. 밖으로 끄집어내어.",
+   "pad": false,
+   "entry": 52
+  },
+  {
+   "i": 9,
+   "say_en": "to find a solution. to exercise. to end well",
+   "say_ko": "운동하다는 목적어 없이 I work out. 일이 잘 풀렸을 땐 It worked out. 분리 가능: work it out",
+   "pad": false,
+   "entry": 52
+  },
+  {
+   "i": 10,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. figure out, 머리로 알아냄. work out, 방법을 짜서 해결, 운동",
+   "pad": false,
+   "entry": 52
+  },
+  {
+   "i": 11,
+   "say_en": "I work out at the gym four times a week.",
+   "say_ko": "나는 일주일에 네 번 헬스장에서 운동해.",
+   "pad": true,
+   "entry": 52
+  },
+  {
+   "i": 12,
+   "say_en": "We worked out a plan.",
+   "say_ko": "우리는 계획을 짰어.",
+   "pad": true,
+   "entry": 52
+  },
+  {
+   "i": 13,
+   "say_en": "sort out",
+   "say_ko": "뒤섞인 것을 종류별로 꺼내 정리함, 정리하다, (문제를) 해결하다",
+   "pad": false,
+   "entry": 53
+  },
+  {
+   "i": 14,
+   "say_en": "sort. to put things into groups. out. taken out and clearly separate.",
+   "say_ko": "단어를 나눠 볼게. sort. 분류하다. out. 밖으로 꺼내 따로.",
+   "pad": false,
+   "entry": 53
+  },
+  {
+   "i": 15,
+   "say_en": "to organize things, or to solve a problem so that everything is in order",
+   "say_ko": "꼬인 상황을 차근차근 풀 때도 써. 분리 가능: sort it out",
+   "pad": false,
+   "entry": 53
+  },
+  {
+   "i": 16,
+   "say_en": "mix up",
+   "say_ko": "반대말. 뒤섞다.",
+   "pad": false,
+   "entry": 53
+  },
+  {
+   "i": 17,
+   "say_en": "Give me a day to sort out these documents.",
+   "say_ko": "이 서류들 정리할 시간 하루만 줘.",
+   "pad": true,
+   "entry": 53
+  },
+  {
+   "i": 18,
+   "say_en": "We need to sort out this problem.",
+   "say_ko": "우리는 이 문제를 해결해야 해.",
+   "pad": true,
+   "entry": 53
+  },
+  {
+   "i": 19,
+   "say_en": "deal with",
+   "say_ko": "문제나 사람을 정면으로 마주 보고 처리함, 다루다, 처리하다",
+   "pad": false,
+   "entry": 54
+  },
+  {
+   "i": 20,
+   "say_en": "deal. to do business; to handle. with. together with, facing.",
+   "say_ko": "단어를 나눠 볼게. deal. 거래하다, 다루다. with. ~을 마주하고.",
+   "pad": false,
+   "entry": 54
+  },
+  {
+   "i": 21,
+   "say_en": "to take action to solve a problem or manage a person or situation (also handle)",
+   "say_ko": "사람·문제·감정 모두에 쓸 수 있는 아주 넓은 말이야. 분리 불가: deal with it",
+   "pad": false,
+   "entry": 54
+  },
+  {
+   "i": 22,
+   "say_en": "avoid / ignore",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 54
+  },
+  {
+   "i": 23,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. cope with, 힘든 상황을 견뎌 냄. deal with, 처리함",
+   "pad": false,
+   "entry": 54
+  },
+  {
+   "i": 24,
+   "say_en": "How do you deal with stress?",
+   "say_ko": "스트레스를 어떻게 다뤄?",
+   "pad": true,
+   "entry": 54
+  },
+  {
+   "i": 25,
+   "say_en": "I'll deal with the customer.",
+   "say_ko": "내가 그 손님을 상대할게.",
+   "pad": true,
+   "entry": 54
+  },
+  {
+   "i": 26,
+   "say_en": "cope with",
+   "say_ko": "힘든 일을 맞대고 감당해 나감, 감당하다, 잘 대처하다",
+   "pad": false,
+   "entry": 55
+  },
+  {
+   "i": 27,
+   "say_en": "cope. to manage in a hard situation. with. together with, facing.",
+   "say_ko": "단어를 나눠 볼게. cope. 어렵게 버텨 내다. with. ~을 마주하고.",
+   "pad": false,
+   "entry": 55
+  },
+  {
+   "i": 28,
+   "say_en": "to manage a difficult situation (also handle)",
+   "say_ko": "힘든 상황을 '버티며 해 내는' 느낌이야. 분리 불가: cope with it",
+   "pad": false,
+   "entry": 55
+  },
+  {
+   "i": 29,
+   "say_en": "break down",
+   "say_ko": "반대말. 무너지다.",
+   "pad": false,
+   "entry": 55
+  },
+  {
+   "i": 30,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. deal with, 처리. cope with, 견디며 버팀",
+   "pad": false,
+   "entry": 55
+  },
+  {
+   "i": 31,
+   "say_en": "How do you cope with so much work?",
+   "say_ko": "그 많은 일을 어떻게 감당해?",
+   "pad": true,
+   "entry": 55
+  },
+  {
+   "i": 32,
+   "say_en": "She is coping well with the move.",
+   "say_ko": "그녀는 이사를 잘 견뎌 내고 있어.",
+   "pad": true,
+   "entry": 55
+  },
+  {
+   "i": 33,
+   "say_en": "come up with",
+   "say_ko": "물속에서 보물을 건져 오듯 생각을 가지고 떠올라 옴, 생각해 내다, 내놓다",
+   "pad": false,
+   "entry": 56
+  },
+  {
+   "i": 34,
+   "say_en": "come up. to rise to the surface. with. carrying, having.",
+   "say_ko": "단어를 나눠 볼게. come up. 떠오르다. with. ~을 가지고.",
+   "pad": false,
+   "entry": 56
+  },
+  {
+   "i": 35,
+   "say_en": "to think of an idea, plan, or answer",
+   "say_ko": "새 아이디어나 답을 '내놓을' 때 써. 분리 불가: come up with it",
+   "pad": false,
+   "entry": 56
+  },
+  {
+   "i": 36,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. think over, 있는 것을 곰곰이 따져 봄. come up with, 새 아이디어를 내놓음",
+   "pad": false,
+   "entry": 56
+  },
+  {
+   "i": 37,
+   "say_en": "She came up with a great idea.",
+   "say_ko": "그녀가 좋은 아이디어를 떠올렸어.",
+   "pad": true,
+   "entry": 56
+  },
+  {
+   "i": 38,
+   "say_en": "Can you come up with a better name?",
+   "say_ko": "더 좋은 이름 생각해 낼 수 있어?",
+   "pad": true,
+   "entry": 56
+  },
+  {
+   "i": 39,
+   "say_en": "think over",
+   "say_ko": "동전을 뒤집듯 여러 면을 살펴 생각함, 곰곰이 따져 보다",
+   "pad": false,
+   "entry": 57
+  },
+  {
+   "i": 40,
+   "say_en": "think. to use your mind. over. from one side to the other.",
+   "say_ko": "단어를 나눠 볼게. think. 생각하다. over. 이쪽에서 저쪽까지 뒤집어.",
+   "pad": false,
+   "entry": 57
+  },
+  {
+   "i": 41,
+   "say_en": "to think carefully about something before you decide",
+   "say_ko": "중요한 결정 전에 쓰는 말이야. 분리 가능: think it over",
+   "pad": false,
+   "entry": 57
+  },
+  {
+   "i": 42,
+   "say_en": "rush into",
+   "say_ko": "반대말. 서둘러 결정하다.",
+   "pad": false,
+   "entry": 57
+  },
+  {
+   "i": 43,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. talk over, 남과 상의. think over, 혼자 곰곰이",
+   "pad": false,
+   "entry": 57
+  },
+  {
+   "i": 44,
+   "say_en": "It's a big decision, so think it over.",
+   "say_ko": "중요한 결정이니까 곰곰이 생각해 봐.",
+   "pad": true,
+   "entry": 57
+  },
+  {
+   "i": 45,
+   "say_en": "Let me think it over and call you.",
+   "say_ko": "생각해 보고 전화할게.",
+   "pad": true,
+   "entry": 57
+  },
+  {
+   "i": 46,
+   "say_en": "talk over",
+   "say_ko": "주제를 펴 놓고 서로 이리저리 이야기함, 상의하다",
+   "pad": false,
+   "entry": 58
+  },
+  {
+   "i": 47,
+   "say_en": "talk. to speak with someone. over. from one side to the other.",
+   "say_ko": "단어를 나눠 볼게. talk. 이야기하다. over. 이리저리 펴놓고.",
+   "pad": false,
+   "entry": 58
+  },
+  {
+   "i": 48,
+   "say_en": "to discuss something with someone before you decide",
+   "say_ko": "결정 전에 같이 앉아서 얘기하는 느낌이야. 분리 가능: talk it over",
+   "pad": false,
+   "entry": 58
+  },
+  {
+   "i": 49,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. think over, 혼자 곰곰이. talk over, 남과 상의",
+   "pad": false,
+   "entry": 58
+  },
+  {
+   "i": 50,
+   "say_en": "Let's talk it over before we decide.",
+   "say_ko": "결정하기 전에 같이 상의해 보자.",
+   "pad": true,
+   "entry": 58
+  },
+  {
+   "i": 51,
+   "say_en": "I need to talk this over with my wife.",
+   "say_ko": "이건 아내와 상의해 봐야 해.",
+   "pad": true,
+   "entry": 58
+  },
+  {
+   "i": 52,
+   "say_en": "point out",
+   "say_ko": "남들이 놓치는 부분을 손가락으로 또렷이 짚음, 지적하다, 짚어 주다",
+   "pad": false,
+   "entry": 59
+  },
+  {
+   "i": 53,
+   "say_en": "point. to show with your finger. out. clearly, to the outside.",
+   "say_ko": "단어를 나눠 볼게. point. 손가락으로 가리키다. out. 밖으로 또렷이.",
+   "pad": false,
+   "entry": 59
+  },
+  {
+   "i": 54,
+   "say_en": "to tell someone about something they did not notice",
+   "say_ko": "비난이 아니라 '알려 주는' 느낌으로 쓸 수 있어. 분리 가능: point it out",
+   "pad": false,
+   "entry": 59
+  },
+  {
+   "i": 55,
+   "say_en": "overlook",
+   "say_ko": "반대말. 못 보고 지나치다.",
+   "pad": false,
+   "entry": 59
+  },
+  {
+   "i": 56,
+   "say_en": "Thank you for pointing out that mistake.",
+   "say_ko": "그 실수를 짚어 줘서 고마워.",
+   "pad": true,
+   "entry": 59
+  },
+  {
+   "i": 57,
+   "say_en": "She pointed out a problem with the plan.",
+   "say_ko": "그녀가 계획의 문제점을 짚어 줬어.",
+   "pad": true,
+   "entry": 59
+  },
+  {
+   "i": 58,
+   "say_en": "bring up",
+   "say_ko": "마음속의 이야기를 위로 끌어올려 꺼냄, 화제를 꺼내다, (아이를) 키우다",
+   "pad": false,
+   "entry": 60
+  },
+  {
+   "i": 59,
+   "say_en": "bring. to carry something to a place. up. higher, to the top.",
+   "say_ko": "단어를 나눠 볼게. bring. 가져오다. up. 위로.",
+   "pad": false,
+   "entry": 60
+  },
+  {
+   "i": 60,
+   "say_en": "to start talking about a subject. to raise a child",
+   "say_ko": "be brought up = 자라다(수동). 분리 가능: bring it up",
+   "pad": false,
+   "entry": 60
+  },
+  {
+   "i": 61,
+   "say_en": "drop it",
+   "say_ko": "반대말. 그 얘기 그만하다.",
+   "pad": false,
+   "entry": 60
+  },
+  {
+   "i": 62,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. grow up, 자라다. bring up, 키우다",
+   "pad": false,
+   "entry": 60
+  },
+  {
+   "i": 63,
+   "say_en": "Don't bring up that topic at dinner.",
+   "say_ko": "저녁 먹을 때 그 얘기는 꺼내지 마.",
+   "pad": true,
+   "entry": 60
+  },
+  {
+   "i": 64,
+   "say_en": "She was brought up in a small town.",
+   "say_ko": "그녀는 작은 마을에서 자랐어.",
+   "pad": true,
+   "entry": 60
+  }
+ ],
+ "d07": [
+  {
+   "i": 0,
+   "say_en": "put off",
+   "say_ko": "일을 지금 자리에서 떼어 멀리 놓아 둠, 미루다",
+   "pad": false,
+   "entry": 61
+  },
+  {
+   "i": 1,
+   "say_en": "put. to place something somewhere. off. away from, not touching.",
+   "say_ko": "단어를 나눠 볼게. put. 놓다. off. 붙어 있던 데서 떨어져.",
+   "pad": false,
+   "entry": 61
+  },
+  {
+   "i": 2,
+   "say_en": "to do something later than you planned (also delay, postpone)",
+   "say_ko": "하기 싫거나 시간이 없어서 뒤로 미룸. 일정 자체를 없애면 call off. 분리 가능: put it off",
+   "pad": false,
+   "entry": 61
+  },
+  {
+   "i": 3,
+   "say_en": "get it done",
+   "say_ko": "반대말. 바로 끝내다.",
+   "pad": false,
+   "entry": 61
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. call off, 일정 자체를 취소",
+   "pad": false,
+   "entry": 61
+  },
+  {
+   "i": 5,
+   "say_en": "Don't put it off any longer.",
+   "say_ko": "더 이상 미루지 마.",
+   "pad": true,
+   "entry": 61
+  },
+  {
+   "i": 6,
+   "say_en": "We put off the trip until June.",
+   "say_ko": "우리는 여행을 6월로 미뤘어.",
+   "pad": true,
+   "entry": 61
+  },
+  {
+   "i": 7,
+   "say_en": "call off",
+   "say_ko": "예정된 일에 '그만!' 하고 소리쳐 연결을 끊음, 취소하다",
+   "pad": false,
+   "entry": 62
+  },
+  {
+   "i": 8,
+   "say_en": "call. to say or shout aloud. off. disconnected, stopped.",
+   "say_ko": "단어를 나눠 볼게. call. 소리쳐 부르다. off. 연결이 끊겨.",
+   "pad": false,
+   "entry": 62
+  },
+  {
+   "i": 9,
+   "say_en": "to cancel something that was planned",
+   "say_ko": "행사·경기·약속을 취소할 때 써. 분리 가능: call it off",
+   "pad": false,
+   "entry": 62
+  },
+  {
+   "i": 10,
+   "say_en": "go ahead",
+   "say_ko": "반대말. 진행하다.",
+   "pad": false,
+   "entry": 62
+  },
+  {
+   "i": 11,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. put off, 미룸. call off, 취소",
+   "pad": false,
+   "entry": 62
+  },
+  {
+   "i": 12,
+   "say_en": "They had to call off the game because of rain.",
+   "say_ko": "비 때문에 경기를 취소해야 했어.",
+   "pad": true,
+   "entry": 62
+  },
+  {
+   "i": 13,
+   "say_en": "Let's call off the meeting.",
+   "say_ko": "회의를 취소하자.",
+   "pad": true,
+   "entry": 62
+  },
+  {
+   "i": 14,
+   "say_en": "come up",
+   "say_ko": "물속에 잠겨 있던 일이 수면 위로 떠오름, 갑자기 생기다, 화제로 나오다",
+   "pad": false,
+   "entry": 63
+  },
+  {
+   "i": 15,
+   "say_en": "come. to move toward the speaker. up. to the surface.",
+   "say_ko": "단어를 나눠 볼게. come. (말하는 쪽으로) 오다. up. 수면 위로.",
+   "pad": false,
+   "entry": 63
+  },
+  {
+   "i": 16,
+   "say_en": "to happen suddenly. to be mentioned in a talk",
+   "say_ko": "급한 일이 생겼을 때 Something came up. 분리 불가",
+   "pad": false,
+   "entry": 63
+  },
+  {
+   "i": 17,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. come up with, 아이디어를 떠올림",
+   "pad": false,
+   "entry": 63
+  },
+  {
+   "i": 18,
+   "say_en": "Sorry, something urgent came up.",
+   "say_ko": "미안, 급한 일이 생겼어.",
+   "pad": true,
+   "entry": 63
+  },
+  {
+   "i": 19,
+   "say_en": "Your name came up in the meeting.",
+   "say_ko": "회의에서 네 이름이 나왔어.",
+   "pad": true,
+   "entry": 63
+  },
+  {
+   "i": 20,
+   "say_en": "set up",
+   "say_ko": "흩어져 있던 것을 제자리에 세워 쓸 수 있게 함, 세팅하다, 설치하다, (약속을) 잡다",
+   "pad": false,
+   "entry": 64
+  },
+  {
+   "i": 21,
+   "say_en": "set. to put something in position. up. ready, standing.",
+   "say_ko": "단어를 나눠 볼게. set. 자리에 놓다. up. 바로 서서 준비된.",
+   "pad": false,
+   "entry": 64
+  },
+  {
+   "i": 22,
+   "say_en": "to prepare and arrange something so that it is ready to use or to start",
+   "say_ko": "기계 설치, 모임 잡기, 사업 시작 모두에 써. 분리 가능: set it up",
+   "pad": false,
+   "entry": 64
+  },
+  {
+   "i": 23,
+   "say_en": "take apart",
+   "say_ko": "반대말. 분해하다.",
+   "pad": false,
+   "entry": 64
+  },
+  {
+   "i": 24,
+   "say_en": "Can you help me set up the tent?",
+   "say_ko": "텐트 치는 것 좀 도와줄래?",
+   "pad": true,
+   "entry": 64
+  },
+  {
+   "i": 25,
+   "say_en": "I'll set up a meeting for Friday.",
+   "say_ko": "금요일로 회의 잡을게.",
+   "pad": true,
+   "entry": 64
+  },
+  {
+   "i": 26,
+   "say_en": "go ahead",
+   "say_ko": "망설이지 않고 앞쪽으로 먼저 나아감, 먼저 하세요, 진행하세요",
+   "pad": false,
+   "entry": 65
+  },
+  {
+   "i": 27,
+   "say_en": "go. to move away from here. ahead. in front.",
+   "say_ko": "단어를 나눠 볼게. go. 가다. ahead. 앞쪽으로.",
+   "pad": false,
+   "entry": 65
+  },
+  {
+   "i": 28,
+   "say_en": "to start doing something. used to say 'yes, please do it'",
+   "say_ko": "허락할 때 가장 자연스러운 말: Can I ask a question? — Go ahead. 분리 불가",
+   "pad": false,
+   "entry": 65
+  },
+  {
+   "i": 29,
+   "say_en": "hold back",
+   "say_ko": "반대말. 망설이다, 참다.",
+   "pad": false,
+   "entry": 65
+  },
+  {
+   "i": 30,
+   "say_en": "Go ahead and eat without me.",
+   "say_ko": "나 기다리지 말고 먼저 먹어.",
+   "pad": true,
+   "entry": 65
+  },
+  {
+   "i": 31,
+   "say_en": "Can I ask a question? — Sure, go ahead.",
+   "say_ko": "질문해도 돼요? — 네, 하세요.",
+   "pad": true,
+   "entry": 65
+  },
+  {
+   "i": 32,
+   "say_en": "carry on",
+   "say_ko": "들고 가던 걸 멈추지 않고 계속 나름, 계속하다",
+   "pad": false,
+   "entry": 66
+  },
+  {
+   "i": 33,
+   "say_en": "carry. to take something with you. on. continuing.",
+   "say_ko": "단어를 나눠 볼게. carry. 나르다. on. 계속.",
+   "pad": false,
+   "entry": 66
+  },
+  {
+   "i": 34,
+   "say_en": "to continue doing something",
+   "say_ko": "방해받은 뒤 다시 하던 일을 계속할 때 써. 분리 불가",
+   "pad": false,
+   "entry": 66
+  },
+  {
+   "i": 35,
+   "say_en": "stop",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 66
+  },
+  {
+   "i": 36,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. keep on, 반복해서 계속. carry on, 이어서 계속",
+   "pad": false,
+   "entry": 66
+  },
+  {
+   "i": 37,
+   "say_en": "Sorry for interrupting. Please carry on.",
+   "say_ko": "방해해서 미안해, 계속해.",
+   "pad": true,
+   "entry": 66
+  },
+  {
+   "i": 38,
+   "say_en": "He carried on working.",
+   "say_ko": "그는 계속 일했어.",
+   "pad": true,
+   "entry": 66
+  },
+  {
+   "i": 39,
+   "say_en": "keep on",
+   "say_ko": "트랙 위에서 멈추지 않고 계속 달림, 계속해서 ~하다",
+   "pad": false,
+   "entry": 67
+  },
+  {
+   "i": 40,
+   "say_en": "keep. to continue to be in a state. on. continuing.",
+   "say_ko": "단어를 나눠 볼게. keep. 유지하다. on. 계속.",
+   "pad": false,
+   "entry": 67
+  },
+  {
+   "i": 41,
+   "say_en": "to continue doing something and not stop",
+   "say_ko": "끈기 있게 계속하는 느낌: keep on trying. 분리 불가 (뒤에 -ing)",
+   "pad": false,
+   "entry": 67
+  },
+  {
+   "i": 42,
+   "say_en": "stop",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 67
+  },
+  {
+   "i": 43,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. carry on, 이어서 계속. keep on -ing, 끈기 있게 반복",
+   "pad": false,
+   "entry": 67
+  },
+  {
+   "i": 44,
+   "say_en": "If you keep on practicing, you'll improve.",
+   "say_ko": "계속 연습하면 늘 거야.",
+   "pad": true,
+   "entry": 67
+  },
+  {
+   "i": 45,
+   "say_en": "She kept on talking.",
+   "say_ko": "그녀는 계속 말했어.",
+   "pad": true,
+   "entry": 67
+  },
+  {
+   "i": 46,
+   "say_en": "keep up (with)",
+   "say_ko": "앞사람과 같은 속도를 유지함, 뒤처지지 않고 따라가다",
+   "pad": false,
+   "entry": 68
+  },
+  {
+   "i": 47,
+   "say_en": "keep. to stay in a state. up. at the same level.",
+   "say_ko": "단어를 나눠 볼게. keep. 유지하다. up. 같은 높이·속도에.",
+   "pad": false,
+   "entry": 68
+  },
+  {
+   "i": 48,
+   "say_en": "to go as fast as someone or something so that you do not fall behind",
+   "say_ko": "걷기, 공부, 뉴스, 유행 모두에 써. 분리 불가: keep up with him",
+   "pad": false,
+   "entry": 68
+  },
+  {
+   "i": 49,
+   "say_en": "fall behind",
+   "say_ko": "반대말. 뒤처지다.",
+   "pad": false,
+   "entry": 68
+  },
+  {
+   "i": 50,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. catch up, 뒤처진 걸 따라잡음. keep up, 계속 같은 속도",
+   "pad": false,
+   "entry": 68
+  },
+  {
+   "i": 51,
+   "say_en": "You walk too fast. I can't keep up!",
+   "say_ko": "너무 빨리 걸어. 못 따라가겠어!",
+   "pad": true,
+   "entry": 68
+  },
+  {
+   "i": 52,
+   "say_en": "It's hard to keep up with the news.",
+   "say_ko": "뉴스를 따라가기 힘들어.",
+   "pad": true,
+   "entry": 68
+  },
+  {
+   "i": 53,
+   "say_en": "wrap up",
+   "say_ko": "일을 포장지로 싸서 매듭짓듯 끝냄, 마무리하다",
+   "pad": false,
+   "entry": 69
+  },
+  {
+   "i": 54,
+   "say_en": "wrap. to cover with paper. up. completely.",
+   "say_ko": "단어를 나눠 볼게. wrap. 포장지로 싸다. up. 완전히.",
+   "pad": false,
+   "entry": 69
+  },
+  {
+   "i": 55,
+   "say_en": "to finish something, like a meeting or a job",
+   "say_ko": "Let's wrap up. = 이제 마무리합시다. 분리 가능: wrap it up",
+   "pad": false,
+   "entry": 69
+  },
+  {
+   "i": 56,
+   "say_en": "kick off",
+   "say_ko": "반대말. 시작하다.",
+   "pad": false,
+   "entry": 69
+  },
+  {
+   "i": 57,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. follow up, 끝난 뒤 후속 조치",
+   "pad": false,
+   "entry": 69
+  },
+  {
+   "i": 58,
+   "say_en": "Let's wrap up the meeting for today.",
+   "say_ko": "오늘 회의는 이쯤에서 마무리하자.",
+   "pad": true,
+   "entry": 69
+  },
+  {
+   "i": 59,
+   "say_en": "I need to wrap up this report.",
+   "say_ko": "이 보고서를 마무리해야 해.",
+   "pad": true,
+   "entry": 69
+  },
+  {
+   "i": 60,
+   "say_en": "follow up",
+   "say_ko": "첫 행동 뒤를 끝까지 쫓아가 확인·조치함, 후속 조치를 하다",
+   "pad": false,
+   "entry": 70
+  },
+  {
+   "i": 61,
+   "say_en": "follow. to go after. up. completely, to the end.",
+   "say_ko": "단어를 나눠 볼게. follow. 뒤따르다. up. 끝까지.",
+   "pad": false,
+   "entry": 70
+  },
+  {
+   "i": 62,
+   "say_en": "to do something more after a first action, to check or continue it",
+   "say_ko": "회의·이메일·연락 뒤에 다시 챙길 때 써. 분리 불가: follow up on it",
+   "pad": false,
+   "entry": 70
+  },
+  {
+   "i": 63,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. wrap up, 마무리. follow up, 끝난 뒤 다시 챙김",
+   "pad": false,
+   "entry": 70
+  },
+  {
+   "i": 64,
+   "say_en": "I'll follow up with an email tomorrow.",
+   "say_ko": "내일 후속 이메일 보낼게.",
+   "pad": true,
+   "entry": 70
+  },
+  {
+   "i": 65,
+   "say_en": "Can you follow up on this?",
+   "say_ko": "이거 후속 조치 해줄래?",
+   "pad": true,
+   "entry": 70
+  }
+ ],
+ "d08": [
+  {
+   "i": 0,
+   "say_en": "slow down",
+   "say_ko": "속도 그래프를 아래로 낮춤, 속도를 줄이다",
+   "pad": false,
+   "entry": 71
+  },
+  {
+   "i": 1,
+   "say_en": "slow. not fast. down. lower.",
+   "say_ko": "단어를 나눠 볼게. slow. 느린. down. 아래로.",
+   "pad": false,
+   "entry": 71
+  },
+  {
+   "i": 2,
+   "say_en": "to go slower, or to make something go slower",
+   "say_ko": "말이 너무 빠를 때도 Slow down, please. 분리 가능: slow it down",
+   "pad": false,
+   "entry": 71
+  },
+  {
+   "i": 3,
+   "say_en": "speed up",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 71
+  },
+  {
+   "i": 4,
+   "say_en": "Slow down. There's a school zone ahead.",
+   "say_ko": "속도 줄여. 앞에 어린이 보호구역이야.",
+   "pad": true,
+   "entry": 71
+  },
+  {
+   "i": 5,
+   "say_en": "Please slow down. I can't understand you.",
+   "say_ko": "천천히 말해 줘. 이해가 안 돼.",
+   "pad": true,
+   "entry": 71
+  },
+  {
+   "i": 6,
+   "say_en": "speed up",
+   "say_ko": "속도 그래프를 위로 끌어올림, 속도를 내다",
+   "pad": false,
+   "entry": 72
+  },
+  {
+   "i": 7,
+   "say_en": "speed. how fast something moves. up. higher.",
+   "say_ko": "단어를 나눠 볼게. speed. 속도. up. 위로.",
+   "pad": false,
+   "entry": 72
+  },
+  {
+   "i": 8,
+   "say_en": "to go faster, or to make something go faster",
+   "say_ko": "일의 진행을 서두를 때도 써. 분리 가능: speed it up",
+   "pad": false,
+   "entry": 72
+  },
+  {
+   "i": 9,
+   "say_en": "slow down",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 72
+  },
+  {
+   "i": 10,
+   "say_en": "We need to speed up to arrive on time.",
+   "say_ko": "제시간에 도착하려면 속도를 내야 해.",
+   "pad": true,
+   "entry": 72
+  },
+  {
+   "i": 11,
+   "say_en": "Can you speed it up a little?",
+   "say_ko": "조금만 서둘러 줄래?",
+   "pad": true,
+   "entry": 72
+  },
+  {
+   "i": 12,
+   "say_en": "pull over",
+   "say_ko": "핸들을 당겨 길 가장자리로 건너감, 갓길에 차를 세우다",
+   "pad": false,
+   "entry": 73
+  },
+  {
+   "i": 13,
+   "say_en": "pull. to move something toward you. over. across to the side.",
+   "say_ko": "단어를 나눠 볼게. pull. 당기다. over. 옆쪽으로 건너.",
+   "pad": false,
+   "entry": 73
+  },
+  {
+   "i": 14,
+   "say_en": "to drive to the side of the road and stop",
+   "say_ko": "경찰이 차를 세우라고 할 때 Pull over! 분리 불가",
+   "pad": false,
+   "entry": 73
+  },
+  {
+   "i": 15,
+   "say_en": "pull out",
+   "say_ko": "반대말. 차선으로 나오다.",
+   "pad": false,
+   "entry": 73
+  },
+  {
+   "i": 16,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. pull up, 목표 지점 앞에 서다",
+   "pad": false,
+   "entry": 73
+  },
+  {
+   "i": 17,
+   "say_en": "The police officer told him to pull over.",
+   "say_ko": "경찰관이 그에게 차를 세우라고 했어.",
+   "pad": true,
+   "entry": 73
+  },
+  {
+   "i": 18,
+   "say_en": "Pull over here, please.",
+   "say_ko": "여기 세워 주세요.",
+   "pad": true,
+   "entry": 73
+  },
+  {
+   "i": 19,
+   "say_en": "pull up",
+   "say_ko": "차가 목표 지점까지 와서 멈춤, 자료를 끌어올림, (차가) 와서 서다, (화면·자료를) 띄우다",
+   "pad": false,
+   "entry": 74
+  },
+  {
+   "i": 20,
+   "say_en": "pull. to move something toward you. up. to the point, and stop.",
+   "say_ko": "단어를 나눠 볼게. pull. 당기다. up. 목표 지점까지.",
+   "pad": false,
+   "entry": 74
+  },
+  {
+   "i": 21,
+   "say_en": "for a vehicle: to stop at a place. to bring something up on a screen",
+   "say_ko": "pull over = 길 가장자리 / pull up = 어떤 곳 앞에 서다. 분리 가능: pull it up (화면·자료)",
+   "pad": false,
+   "entry": 74
+  },
+  {
+   "i": 22,
+   "say_en": "drive away",
+   "say_ko": "반대말. 떠나다.",
+   "pad": false,
+   "entry": 74
+  },
+  {
+   "i": 23,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. pull over, 갓길에 세움",
+   "pad": false,
+   "entry": 74
+  },
+  {
+   "i": 24,
+   "say_en": "A black car pulled up in front of the hotel.",
+   "say_ko": "검은 차가 호텔 앞에 섰어.",
+   "pad": true,
+   "entry": 74
+  },
+  {
+   "i": 25,
+   "say_en": "Can you pull up the map?",
+   "say_ko": "지도 좀 띄워 줄래?",
+   "pad": true,
+   "entry": 74
+  },
+  {
+   "i": 26,
+   "say_en": "stay up",
+   "say_ko": "침대에 눕지 않고 깨어 있음, 안 자고 깨어 있다",
+   "pad": false,
+   "entry": 75
+  },
+  {
+   "i": 27,
+   "say_en": "stay. to remain. up. awake, not in bed.",
+   "say_ko": "단어를 나눠 볼게. stay. 머물다. up. 깨어 일어나 있는.",
+   "pad": false,
+   "entry": 75
+  },
+  {
+   "i": 28,
+   "say_en": "to not go to bed. to stay awake",
+   "say_ko": "stay up late = 늦게까지 안 자다. 분리 불가",
+   "pad": false,
+   "entry": 75
+  },
+  {
+   "i": 29,
+   "say_en": "go to bed",
+   "say_ko": "반대말. 자러 가다.",
+   "pad": false,
+   "entry": 75
+  },
+  {
+   "i": 30,
+   "say_en": "I stayed up late watching a movie.",
+   "say_ko": "영화 보느라 늦게까지 안 잤어.",
+   "pad": true,
+   "entry": 75
+  },
+  {
+   "i": 31,
+   "say_en": "Don't stay up too late.",
+   "say_ko": "너무 늦게까지 깨어 있지 마.",
+   "pad": true,
+   "entry": 75
+  },
+  {
+   "i": 32,
+   "say_en": "sleep in",
+   "say_ko": "평소보다 늦게까지 이불 안에서 잠, 늦잠 자다",
+   "pad": false,
+   "entry": 76
+  },
+  {
+   "i": 33,
+   "say_en": "sleep. to rest with your eyes closed. in. inside, in bed.",
+   "say_ko": "단어를 나눠 볼게. sleep. 자다. in. 이불 안에.",
+   "pad": false,
+   "entry": 76
+  },
+  {
+   "i": 34,
+   "say_en": "to sleep later than usual in the morning",
+   "say_ko": "일부러 푹 자는 좋은 느낌의 늦잠이야. 분리 불가",
+   "pad": false,
+   "entry": 76
+  },
+  {
+   "i": 35,
+   "say_en": "get up early",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 76
+  },
+  {
+   "i": 36,
+   "say_en": "I love sleeping in on Sundays.",
+   "say_ko": "나는 일요일에 늦잠 자는 게 좋아.",
+   "pad": true,
+   "entry": 76
+  },
+  {
+   "i": 37,
+   "say_en": "We slept in this morning.",
+   "say_ko": "우리는 오늘 아침 늦잠 잤어.",
+   "pad": true,
+   "entry": 76
+  },
+  {
+   "i": 38,
+   "say_en": "doze off",
+   "say_ko": "의식이 스르륵 떨어져 나감, 깜빡 졸다, 잠들어 버리다",
+   "pad": false,
+   "entry": 77
+  },
+  {
+   "i": 39,
+   "say_en": "doze. to sleep lightly. off. away from being awake.",
+   "say_ko": "단어를 나눠 볼게. doze. 꾸벅꾸벅 졸다. off. 깬 상태에서 떨어져.",
+   "pad": false,
+   "entry": 77
+  },
+  {
+   "i": 40,
+   "say_en": "to fall asleep without meaning to (also nod off)",
+   "say_ko": "깜빡 조는 느낌. 푹 자는 건 fall asleep. 분리 불가",
+   "pad": false,
+   "entry": 77
+  },
+  {
+   "i": 41,
+   "say_en": "wake up",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 77
+  },
+  {
+   "i": 42,
+   "say_en": "I dozed off on the sofa while watching TV.",
+   "say_ko": "TV 보다가 소파에서 깜빡 잠들었어.",
+   "pad": true,
+   "entry": 77
+  },
+  {
+   "i": 43,
+   "say_en": "He dozed off during the meeting.",
+   "say_ko": "그는 회의 중에 졸았어.",
+   "pad": true,
+   "entry": 77
+  },
+  {
+   "i": 44,
+   "say_en": "pass out",
+   "say_ko": "의식이 바깥으로 스르륵 지나가 버림, 기절하다, 곯아떨어지다",
+   "pad": false,
+   "entry": 78
+  },
+  {
+   "i": 45,
+   "say_en": "pass. to go by, to move past. out. out of being awake.",
+   "say_ko": "단어를 나눠 볼게. pass. 지나가다. out. 의식 바깥으로.",
+   "pad": false,
+   "entry": 78
+  },
+  {
+   "i": 46,
+   "say_en": "to suddenly lose consciousness. to fall asleep very fast",
+   "say_ko": "pass out은 '나눠 주다'(= hand out)라는 뜻도 있어. 분리 불가",
+   "pad": false,
+   "entry": 78
+  },
+  {
+   "i": 47,
+   "say_en": "wake up / come to",
+   "say_ko": "반대말. 정신이 들다.",
+   "pad": false,
+   "entry": 78
+  },
+  {
+   "i": 48,
+   "say_en": "I was so tired that I passed out on the bed.",
+   "say_ko": "너무 피곤해서 침대에 눕자마자 기절했어.",
+   "pad": true,
+   "entry": 78
+  },
+  {
+   "i": 49,
+   "say_en": "He passed out from the heat.",
+   "say_ko": "그는 더위에 기절했어.",
+   "pad": true,
+   "entry": 78
+  },
+  {
+   "i": 50,
+   "say_en": "wear out",
+   "say_ko": "오래 입고 써서 수명이 다 빠져나감, 닳아 없어지다, 녹초로 만들다",
+   "pad": false,
+   "entry": 79
+  },
+  {
+   "i": 51,
+   "say_en": "wear. to have on your body; to use. out. completely finished.",
+   "say_ko": "단어를 나눠 볼게. wear. 입다, 닳도록 쓰다. out. 다 빠져나가.",
+   "pad": false,
+   "entry": 79
+  },
+  {
+   "i": 52,
+   "say_en": "to use something so much that it cannot be used anymore. to make someone very tired",
+   "say_ko": "be worn out = 완전히 지쳤다. 분리 가능: wear it out / wear me out",
+   "pad": false,
+   "entry": 79
+  },
+  {
+   "i": 53,
+   "say_en": "last",
+   "say_ko": "반대말. 오래 가다.",
+   "pad": false,
+   "entry": 79
+  },
+  {
+   "i": 54,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. wipe out, 체력 방전",
+   "pad": false,
+   "entry": 79
+  },
+  {
+   "i": 55,
+   "say_en": "Walking 20,000 steps every day wore out my shoes.",
+   "say_ko": "매일 2만 보씩 걸었더니 신발이 다 닳았어.",
+   "pad": true,
+   "entry": 79
+  },
+  {
+   "i": 56,
+   "say_en": "The kids wore me out.",
+   "say_ko": "아이들 때문에 녹초가 됐어.",
+   "pad": true,
+   "entry": 79
+  },
+  {
+   "i": 57,
+   "say_en": "burn out",
+   "say_ko": "활활 타던 불꽃이 다 타서 꺼짐, 번아웃되다, 기진맥진하다",
+   "pad": false,
+   "entry": 80
+  },
+  {
+   "i": 58,
+   "say_en": "burn. to be on fire. out. no more light or energy.",
+   "say_ko": "단어를 나눠 볼게. burn. 불에 타다. out. 불이 꺼져 다 소진.",
+   "pad": false,
+   "entry": 80
+  },
+  {
+   "i": 59,
+   "say_en": "to become very tired and have no energy after working too hard",
+   "say_ko": "명사 burnout = 번아웃 상태. 분리 불가",
+   "pad": false,
+   "entry": 80
+  },
+  {
+   "i": 60,
+   "say_en": "recharge",
+   "say_ko": "반대말. 충전하다.",
+   "pad": false,
+   "entry": 80
+  },
+  {
+   "i": 61,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. wear out, 닳거나 녹초가 됨",
+   "pad": false,
+   "entry": 80
+  },
+  {
+   "i": 62,
+   "say_en": "If you work too hard, you'll burn out.",
+   "say_ko": "너무 무리하면 번아웃 와.",
+   "pad": true,
+   "entry": 80
+  },
+  {
+   "i": 63,
+   "say_en": "She burned out after five years.",
+   "say_ko": "그녀는 5년 만에 번아웃됐어.",
+   "pad": true,
+   "entry": 80
+  }
+ ],
+ "d09": [
+  {
+   "i": 0,
+   "say_en": "run out of",
+   "say_ko": "통 속의 것이 다 흘러나가 비어 버림, ~이 다 떨어지다",
+   "pad": false,
+   "entry": 81
+  },
+  {
+   "i": 1,
+   "say_en": "run. to flow. out of. from inside to nothing left.",
+   "say_ko": "단어를 나눠 볼게. run. 흐르다. out of. 통 바깥으로 다 빠져나가.",
+   "pad": false,
+   "entry": 81
+  },
+  {
+   "i": 2,
+   "say_en": "to have no more of something left",
+   "say_ko": "시간·인내심·돈에도 써: running out of time. 분리 불가: run out of milk",
+   "pad": false,
+   "entry": 81
+  },
+  {
+   "i": 3,
+   "say_en": "stock up",
+   "say_ko": "반대말. 잔뜩 쟁여 두다.",
+   "pad": false,
+   "entry": 81
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. use up, 내가 다 써 버림. run out of, 다 떨어짐",
+   "pad": false,
+   "entry": 81
+  },
+  {
+   "i": 5,
+   "say_en": "We ran out of coffee beans this morning.",
+   "say_ko": "오늘 아침 원두가 다 떨어졌어.",
+   "pad": true,
+   "entry": 81
+  },
+  {
+   "i": 6,
+   "say_en": "Hurry! We're running out of time.",
+   "say_ko": "서둘러! 시간이 없어.",
+   "pad": true,
+   "entry": 81
+  },
+  {
+   "i": 7,
+   "say_en": "use up",
+   "say_ko": "조금도 남기지 않고 끝까지 씀, 다 써 버리다",
+   "pad": false,
+   "entry": 82
+  },
+  {
+   "i": 8,
+   "say_en": "use. to do something with. up. completely.",
+   "say_ko": "단어를 나눠 볼게. use. 쓰다. up. 바닥까지 완전히.",
+   "pad": false,
+   "entry": 82
+  },
+  {
+   "i": 9,
+   "say_en": "to use all of something so that nothing is left",
+   "say_ko": "주어가 '내가(누가) 다 썼다'는 느낌이야. 분리 가능: use it up",
+   "pad": false,
+   "entry": 82
+  },
+  {
+   "i": 10,
+   "say_en": "save up",
+   "say_ko": "반대말. 모으다.",
+   "pad": false,
+   "entry": 82
+  },
+  {
+   "i": 11,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. run out of, 다 떨어짐. use up, 다 써 버림",
+   "pad": false,
+   "entry": 82
+  },
+  {
+   "i": 12,
+   "say_en": "Who used up all the hot water?",
+   "say_ko": "누가 뜨거운 물을 다 썼어?",
+   "pad": true,
+   "entry": 82
+  },
+  {
+   "i": 13,
+   "say_en": "Don't use up all the milk.",
+   "say_ko": "우유 다 쓰지 마.",
+   "pad": true,
+   "entry": 82
+  },
+  {
+   "i": 14,
+   "say_en": "cut down (on)",
+   "say_ko": "높이 쌓인 양을 싹둑 잘라 아래로 낮춤, 줄이다",
+   "pad": false,
+   "entry": 83
+  },
+  {
+   "i": 15,
+   "say_en": "cut. to divide with a knife. down. lower.",
+   "say_ko": "단어를 나눠 볼게. cut. 자르다. down. 아래로.",
+   "pad": false,
+   "entry": 83
+  },
+  {
+   "i": 16,
+   "say_en": "to reduce the amount of something",
+   "say_ko": "완전히 끊는 게 아니라 '줄이는' 거야. 분리 불가: cut down on sugar",
+   "pad": false,
+   "entry": 83
+  },
+  {
+   "i": 17,
+   "say_en": "increase",
+   "say_ko": "반대말. 늘리다.",
+   "pad": false,
+   "entry": 83
+  },
+  {
+   "i": 18,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. give up, 완전히 끊음",
+   "pad": false,
+   "entry": 83
+  },
+  {
+   "i": 19,
+   "say_en": "I'm trying to cut down on sugar.",
+   "say_ko": "설탕을 줄이려고 노력 중이야.",
+   "pad": true,
+   "entry": 83
+  },
+  {
+   "i": 20,
+   "say_en": "She cut down on coffee.",
+   "say_ko": "그녀는 커피를 줄였어.",
+   "pad": true,
+   "entry": 83
+  },
+  {
+   "i": 21,
+   "say_en": "get rid of",
+   "say_ko": "달라붙은 짐에서 벗어나 홀가분해짐, 없애다, 처분하다",
+   "pad": false,
+   "entry": 84
+  },
+  {
+   "i": 22,
+   "say_en": "get. to become. rid of. free from something.",
+   "say_ko": "단어를 나눠 볼게. get. ~한 상태가 되다. rid of. ~에서 벗어난.",
+   "pad": false,
+   "entry": 84
+  },
+  {
+   "i": 23,
+   "say_en": "to throw away or remove something you do not want",
+   "say_ko": "쓰레기뿐 아니라 냄새·습관·사람 문제에도 써. 분리 불가: get rid of it",
+   "pad": false,
+   "entry": 84
+  },
+  {
+   "i": 24,
+   "say_en": "keep",
+   "say_ko": "반대말. 간직하다.",
+   "pad": false,
+   "entry": 84
+  },
+  {
+   "i": 25,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. throw away, 쓰레기로 버림",
+   "pad": false,
+   "entry": 84
+  },
+  {
+   "i": 26,
+   "say_en": "I need to get rid of some old clothes.",
+   "say_ko": "안 입는 헌 옷을 처분해야겠어.",
+   "pad": true,
+   "entry": 84
+  },
+  {
+   "i": 27,
+   "say_en": "How can I get rid of this smell?",
+   "say_ko": "이 냄새를 어떻게 없애지?",
+   "pad": true,
+   "entry": 84
+  },
+  {
+   "i": 28,
+   "say_en": "give away",
+   "say_ko": "내 소유에서 멀리 떠나보냄, 공짜로 주다, 비밀을 누설하다",
+   "pad": false,
+   "entry": 85
+  },
+  {
+   "i": 29,
+   "say_en": "give. to hand something to someone. away. far from you.",
+   "say_ko": "단어를 나눠 볼게. give. 주다. away. 내 곁에서 멀리.",
+   "pad": false,
+   "entry": 85
+  },
+  {
+   "i": 30,
+   "say_en": "to give something to someone without asking for money. to tell a secret by mistake",
+   "say_ko": "영화 결말을 알려 주는 스포일러도 give away. 분리 가능: give it away",
+   "pad": false,
+   "entry": 85
+  },
+  {
+   "i": 31,
+   "say_en": "keep",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 85
+  },
+  {
+   "i": 32,
+   "say_en": "Don't give away the ending of the movie!",
+   "say_ko": "영화 결말 스포일러하지 마!",
+   "pad": true,
+   "entry": 85
+  },
+  {
+   "i": 33,
+   "say_en": "They give away free water bottles.",
+   "say_ko": "그들은 무료 생수를 나눠 줘.",
+   "pad": true,
+   "entry": 85
+  },
+  {
+   "i": 34,
+   "say_en": "give back",
+   "say_ko": "내 손에 잠시 있던 것을 원래 주인에게 돌려줌, 돌려주다",
+   "pad": false,
+   "entry": 86
+  },
+  {
+   "i": 35,
+   "say_en": "give. to hand something to someone. back. to where it came from.",
+   "say_ko": "단어를 나눠 볼게. give. 주다. back. 원래 자리로.",
+   "pad": false,
+   "entry": 86
+  },
+  {
+   "i": 36,
+   "say_en": "to return something to the person it belongs to",
+   "say_ko": "Give me back ~ 처럼 대명사는 가운데: give it back. 분리 가능: give it back",
+   "pad": false,
+   "entry": 86
+  },
+  {
+   "i": 37,
+   "say_en": "keep",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 86
+  },
+  {
+   "i": 38,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. take back, 내가 도로 가져옴",
+   "pad": false,
+   "entry": 86
+  },
+  {
+   "i": 39,
+   "say_en": "Remember to give back the book you borrowed.",
+   "say_ko": "빌린 책 돌려주는 거 잊지 마.",
+   "pad": true,
+   "entry": 86
+  },
+  {
+   "i": 40,
+   "say_en": "Give me back my pen!",
+   "say_ko": "내 펜 돌려줘!",
+   "pad": true,
+   "entry": 86
+  },
+  {
+   "i": 41,
+   "say_en": "take back",
+   "say_ko": "샀던 물건이나 내뱉은 말을 원래 자리로 되가져옴, 환불하러 가져가다, (말을) 취소하다",
+   "pad": false,
+   "entry": 87
+  },
+  {
+   "i": 42,
+   "say_en": "take. to get hold of and move something. back. to where it came from.",
+   "say_ko": "단어를 나눠 볼게. take. 잡아서 가져가다. back. 원래 자리로.",
+   "pad": false,
+   "entry": 87
+  },
+  {
+   "i": 43,
+   "say_en": "to return something to a shop. to say you did not mean what you said",
+   "say_ko": "I take it back! = 방금 한 말 취소할게. 분리 가능: take it back",
+   "pad": false,
+   "entry": 87
+  },
+  {
+   "i": 44,
+   "say_en": "give back",
+   "say_ko": "반대말. 돌려줌.",
+   "pad": false,
+   "entry": 87
+  },
+  {
+   "i": 45,
+   "say_en": "I'm sorry. I take it back.",
+   "say_ko": "미안해, 그 말 취소할게.",
+   "pad": true,
+   "entry": 87
+  },
+  {
+   "i": 46,
+   "say_en": "I'll take this shirt back to the store.",
+   "say_ko": "이 셔츠 가게에 환불하러 가져갈게.",
+   "pad": true,
+   "entry": 87
+  },
+  {
+   "i": 47,
+   "say_en": "fill up",
+   "say_ko": "맨 위까지 가득 채움, 가득 채우다, 가득 차다",
+   "pad": false,
+   "entry": 88
+  },
+  {
+   "i": 48,
+   "say_en": "fill. to make full. up. to the top.",
+   "say_ko": "단어를 나눠 볼게. fill. 가득 채우다. up. 꼭대기까지.",
+   "pad": false,
+   "entry": 88
+  },
+  {
+   "i": 49,
+   "say_en": "to make something completely full",
+   "say_ko": "fill out = 서류 작성 / fill in = 빈칸 채움 / fill up = 가득 채움. 분리 가능: fill it up",
+   "pad": false,
+   "entry": 88
+  },
+  {
+   "i": 50,
+   "say_en": "empty out",
+   "say_ko": "반대말. 비우다.",
+   "pad": false,
+   "entry": 88
+  },
+  {
+   "i": 51,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. fill out, 서류를 씀",
+   "pad": false,
+   "entry": 88
+  },
+  {
+   "i": 52,
+   "say_en": "Let's fill up the tank before we go.",
+   "say_ko": "가기 전에 기름 가득 채우자.",
+   "pad": true,
+   "entry": 88
+  },
+  {
+   "i": 53,
+   "say_en": "The room filled up quickly.",
+   "say_ko": "방이 금세 사람으로 찼어.",
+   "pad": true,
+   "entry": 88
+  },
+  {
+   "i": 54,
+   "say_en": "leave out",
+   "say_ko": "여럿 중 하나만 바깥에 남겨 둠, 빼놓다, 누락하다",
+   "pad": false,
+   "entry": 89
+  },
+  {
+   "i": 55,
+   "say_en": "leave. to not take; to let stay. out. outside the group.",
+   "say_ko": "단어를 나눠 볼게. leave. 남겨 두다. out. 울타리 바깥에.",
+   "pad": false,
+   "entry": 89
+  },
+  {
+   "i": 56,
+   "say_en": "to not include someone or something",
+   "say_ko": "feel left out = 소외된 기분이 들다. 분리 가능: leave it out",
+   "pad": false,
+   "entry": 89
+  },
+  {
+   "i": 57,
+   "say_en": "include",
+   "say_ko": "반대말. 포함하다.",
+   "pad": false,
+   "entry": 89
+  },
+  {
+   "i": 58,
+   "say_en": "Don't leave out any details.",
+   "say_ko": "세부 사항을 하나도 빠뜨리지 마.",
+   "pad": true,
+   "entry": 89
+  },
+  {
+   "i": 59,
+   "say_en": "I felt left out at the party.",
+   "say_ko": "파티에서 소외된 느낌이었어.",
+   "pad": true,
+   "entry": 89
+  },
+  {
+   "i": 60,
+   "say_en": "dry up",
+   "say_ko": "물기가 하나 없이 완전히 증발함, 바싹 마르다, 바닥나다",
+   "pad": false,
+   "entry": 90
+  },
+  {
+   "i": 61,
+   "say_en": "dry. without water. up. completely.",
+   "say_ko": "단어를 나눠 볼게. dry. 마른. up. 완전히.",
+   "pad": false,
+   "entry": 90
+  },
+  {
+   "i": 62,
+   "say_en": "to lose all water. for money or ideas to be all gone",
+   "say_ko": "돈·아이디어·일감이 끊길 때도 써. 분리 불가",
+   "pad": false,
+   "entry": 90
+  },
+  {
+   "i": 63,
+   "say_en": "fill up",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 90
+  },
+  {
+   "i": 64,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. run out of, 다 떨어짐",
+   "pad": false,
+   "entry": 90
+  },
+  {
+   "i": 65,
+   "say_en": "The river dried up in the hot summer.",
+   "say_ko": "무더운 여름에 강이 바싹 말랐어.",
+   "pad": true,
+   "entry": 90
+  },
+  {
+   "i": 66,
+   "say_en": "Their money dried up.",
+   "say_ko": "그들의 돈이 바닥났어.",
+   "pad": true,
+   "entry": 90
+  }
+ ],
+ "d10": [
+  {
+   "i": 0,
+   "say_en": "fill out",
+   "say_ko": "빈 양식의 칸을 끝까지 채움, (서류를) 작성하다",
+   "pad": false,
+   "entry": 91
+  },
+  {
+   "i": 1,
+   "say_en": "fill. to make full. out. to the outside edge.",
+   "say_ko": "단어를 나눠 볼게. fill. 채우다. out. 테두리 끝까지.",
+   "pad": false,
+   "entry": 91
+  },
+  {
+   "i": 2,
+   "say_en": "to write the needed information on a form",
+   "say_ko": "영국식으로는 fill in a form이라고도 해. 분리 가능: fill it out",
+   "pad": false,
+   "entry": 91
+  },
+  {
+   "i": 3,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. fill up, 가득 채움. fill out, 서류 작성",
+   "pad": false,
+   "entry": 91
+  },
+  {
+   "i": 4,
+   "say_en": "Please fill out this form before checking in.",
+   "say_ko": "체크인 전에 이 양식을 작성해 주세요.",
+   "pad": true,
+   "entry": 91
+  },
+  {
+   "i": 5,
+   "say_en": "Did you fill out the survey?",
+   "say_ko": "설문 작성했어?",
+   "pad": true,
+   "entry": 91
+  },
+  {
+   "i": 6,
+   "say_en": "hand in",
+   "say_ko": "서류를 상대의 손이나 제출함 안으로 넣어 건넴, 제출하다",
+   "pad": false,
+   "entry": 92
+  },
+  {
+   "i": 7,
+   "say_en": "hand. to give with your hand. in. into someone's hands, a box.",
+   "say_ko": "단어를 나눠 볼게. hand. 손으로 건네다. in. 접수처 안으로.",
+   "pad": false,
+   "entry": 92
+  },
+  {
+   "i": 8,
+   "say_en": "to give homework or a document to a teacher or boss",
+   "say_ko": "숙제·보고서·사직서 제출에 써. 분리 가능: hand it in",
+   "pad": false,
+   "entry": 92
+  },
+  {
+   "i": 9,
+   "say_en": "hand out",
+   "say_ko": "반대말. 나눠 주다.",
+   "pad": false,
+   "entry": 92
+  },
+  {
+   "i": 10,
+   "say_en": "Please hand in your report by Friday.",
+   "say_ko": "금요일까지 보고서를 제출해 주세요.",
+   "pad": true,
+   "entry": 92
+  },
+  {
+   "i": 11,
+   "say_en": "He handed in his notice.",
+   "say_ko": "그는 사직서를 냈어.",
+   "pad": true,
+   "entry": 92
+  },
+  {
+   "i": 12,
+   "say_en": "hand out",
+   "say_ko": "뭉치를 사방으로 뻗어 나누어 줌, 나눠 주다",
+   "pad": false,
+   "entry": 93
+  },
+  {
+   "i": 13,
+   "say_en": "hand. to give with your hand. out. to many people.",
+   "say_ko": "단어를 나눠 볼게. hand. 손으로 건네다. out. 여러 사람에게 바깥으로.",
+   "pad": false,
+   "entry": 93
+  },
+  {
+   "i": 14,
+   "say_en": "to give things to many people",
+   "say_ko": "handout = 유인물. 분리 가능: hand them out",
+   "pad": false,
+   "entry": 93
+  },
+  {
+   "i": 15,
+   "say_en": "hand in",
+   "say_ko": "반대말. 제출하다.",
+   "pad": false,
+   "entry": 93
+  },
+  {
+   "i": 16,
+   "say_en": "Volunteers handed out free water.",
+   "say_ko": "자원봉사자들이 무료 물을 나눠 줬어.",
+   "pad": true,
+   "entry": 93
+  },
+  {
+   "i": 17,
+   "say_en": "The teacher handed out the tests.",
+   "say_ko": "선생님이 시험지를 나눠 주셨어.",
+   "pad": true,
+   "entry": 93
+  },
+  {
+   "i": 18,
+   "say_en": "clean up",
+   "say_ko": "어질러진 곳을 끝까지 깔끔히 치움, 깨끗이 치우다",
+   "pad": false,
+   "entry": 94
+  },
+  {
+   "i": 19,
+   "say_en": "clean. without dirt. up. completely.",
+   "say_ko": "단어를 나눠 볼게. clean. 깨끗한. up. 구석구석 완전히.",
+   "pad": false,
+   "entry": 94
+  },
+  {
+   "i": 20,
+   "say_en": "to make a place completely clean and neat",
+   "say_ko": "clean up your mess = 어지른 거 치워. 분리 가능: clean it up",
+   "pad": false,
+   "entry": 94
+  },
+  {
+   "i": 21,
+   "say_en": "mess up",
+   "say_ko": "반대말. 어지르다.",
+   "pad": false,
+   "entry": 94
+  },
+  {
+   "i": 22,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. put away, 제자리에 넣음. clean up, 청소",
+   "pad": false,
+   "entry": 94
+  },
+  {
+   "i": 23,
+   "say_en": "Let's clean up the kitchen before bed.",
+   "say_ko": "자기 전에 부엌을 치우자.",
+   "pad": true,
+   "entry": 94
+  },
+  {
+   "i": 24,
+   "say_en": "Who will clean up this mess?",
+   "say_ko": "이 난장판 누가 치울 거야?",
+   "pad": true,
+   "entry": 94
+  },
+  {
+   "i": 25,
+   "say_en": "dress up",
+   "say_ko": "대충 걸치지 않고 머리부터 발끝까지 갖춰 입음, 차려입다, 분장하다",
+   "pad": false,
+   "entry": 95
+  },
+  {
+   "i": 26,
+   "say_en": "dress. to put on clothes. up. fully, in a fancy way.",
+   "say_ko": "단어를 나눠 볼게. dress. 옷을 입다. up. 완벽하게 갖춰서.",
+   "pad": false,
+   "entry": 95
+  },
+  {
+   "i": 27,
+   "say_en": "to wear nice or special clothes",
+   "say_ko": "dress up as ~ = ~로 분장하다. 분리 불가",
+   "pad": false,
+   "entry": 95
+  },
+  {
+   "i": 28,
+   "say_en": "dress down",
+   "say_ko": "반대말. 편하게 입다.",
+   "pad": false,
+   "entry": 95
+  },
+  {
+   "i": 29,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. put on, 입는 동작",
+   "pad": false,
+   "entry": 95
+  },
+  {
+   "i": 30,
+   "say_en": "You don't need to dress up for the party.",
+   "say_ko": "파티에 차려입고 올 필요 없어.",
+   "pad": true,
+   "entry": 95
+  },
+  {
+   "i": 31,
+   "say_en": "The kids dressed up as animals.",
+   "say_ko": "아이들이 동물로 분장했어.",
+   "pad": true,
+   "entry": 95
+  },
+  {
+   "i": 32,
+   "say_en": "try on",
+   "say_ko": "사기 전에 내 몸에 걸쳐 시험해 봄, 입어 보다",
+   "pad": false,
+   "entry": 96
+  },
+  {
+   "i": 33,
+   "say_en": "try. to test. on. on your body.",
+   "say_ko": "단어를 나눠 볼게. try. 시험해 보다. on. 내 몸 위에.",
+   "pad": false,
+   "entry": 96
+  },
+  {
+   "i": 34,
+   "say_en": "to put on clothes to see if they fit",
+   "say_ko": "신발·모자·안경에도 써. 분리 가능: try it on",
+   "pad": false,
+   "entry": 96
+  },
+  {
+   "i": 35,
+   "say_en": "take off",
+   "say_ko": "반대말. 벗다.",
+   "pad": false,
+   "entry": 96
+  },
+  {
+   "i": 36,
+   "say_en": "Can I try this jacket on?",
+   "say_ko": "이 재킷 입어 봐도 될까요?",
+   "pad": true,
+   "entry": 96
+  },
+  {
+   "i": 37,
+   "say_en": "Try these shoes on.",
+   "say_ko": "이 신발 신어 봐.",
+   "pad": true,
+   "entry": 96
+  },
+  {
+   "i": 38,
+   "say_en": "show around",
+   "say_ko": "여기저기 데리고 다니며 보여 줌, 구경시켜 주다",
+   "pad": false,
+   "entry": 97
+  },
+  {
+   "i": 39,
+   "say_en": "show. to let someone see. around. in many places.",
+   "say_ko": "단어를 나눠 볼게. show. 보여주다. around. 여기저기.",
+   "pad": false,
+   "entry": 97
+  },
+  {
+   "i": 40,
+   "say_en": "to take someone to many places to show them",
+   "say_ko": "새로 온 사람이나 손님에게 해 주는 안내야. 분리 가능: show me around",
+   "pad": false,
+   "entry": 97
+  },
+  {
+   "i": 41,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look around, 혼자 둘러봄",
+   "pad": false,
+   "entry": 97
+  },
+  {
+   "i": 42,
+   "say_en": "I'll show you around the office.",
+   "say_ko": "사무실을 구경시켜 줄게.",
+   "pad": true,
+   "entry": 97
+  },
+  {
+   "i": 43,
+   "say_en": "She showed us around the city.",
+   "say_ko": "그녀가 우리에게 도시를 구경시켜 줬어.",
+   "pad": true,
+   "entry": 97
+  },
+  {
+   "i": 44,
+   "say_en": "take apart",
+   "say_ko": "조립된 것을 부품 하나하나로 떼어냄, 분해하다",
+   "pad": false,
+   "entry": 98
+  },
+  {
+   "i": 45,
+   "say_en": "take. to get hold of and move. apart. in separate pieces.",
+   "say_ko": "단어를 나눠 볼게. take. 잡아서 가져가다. apart. 서로 떨어져.",
+   "pad": false,
+   "entry": 98
+  },
+  {
+   "i": 46,
+   "say_en": "to separate something into its parts",
+   "say_ko": "작동 원리를 보려고 뜯어볼 때 자주 써. 분리 가능: take it apart",
+   "pad": false,
+   "entry": 98
+  },
+  {
+   "i": 47,
+   "say_en": "put together",
+   "say_ko": "반대말. 조립하다.",
+   "pad": false,
+   "entry": 98
+  },
+  {
+   "i": 48,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. fall apart, 저절로 무너짐",
+   "pad": false,
+   "entry": 98
+  },
+  {
+   "i": 49,
+   "say_en": "He loves to take apart old radios.",
+   "say_ko": "그는 낡은 라디오 분해하는 걸 좋아해.",
+   "pad": true,
+   "entry": 98
+  },
+  {
+   "i": 50,
+   "say_en": "I took the clock apart.",
+   "say_ko": "나는 시계를 분해했어.",
+   "pad": true,
+   "entry": 98
+  },
+  {
+   "i": 51,
+   "say_en": "put together",
+   "say_ko": "흩어진 조각을 한데 모아 놓음, 조립하다, 만들어 내다",
+   "pad": false,
+   "entry": 99
+  },
+  {
+   "i": 52,
+   "say_en": "put. to place something somewhere. together. in one place.",
+   "say_ko": "단어를 나눠 볼게. put. 놓다. together. 한곳에.",
+   "pad": false,
+   "entry": 99
+  },
+  {
+   "i": 53,
+   "say_en": "to join the parts to make something",
+   "say_ko": "팀을 꾸리거나 계획을 만드는 데도 써. 분리 가능: put it together",
+   "pad": false,
+   "entry": 99
+  },
+  {
+   "i": 54,
+   "say_en": "take apart",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 99
+  },
+  {
+   "i": 55,
+   "say_en": "It took two hours to put together the bookshelf.",
+   "say_ko": "책장을 조립하는 데 두 시간 걸렸어.",
+   "pad": true,
+   "entry": 99
+  },
+  {
+   "i": 56,
+   "say_en": "She put together a great team.",
+   "say_ko": "그녀는 훌륭한 팀을 꾸렸어.",
+   "pad": true,
+   "entry": 99
+  },
+  {
+   "i": 57,
+   "say_en": "mix up",
+   "say_ko": "두 가지를 완전히 뒤섞어 구분이 안 됨, 헷갈리다, 뒤섞다",
+   "pad": false,
+   "entry": 100
+  },
+  {
+   "i": 58,
+   "say_en": "mix. to combine things. up. completely.",
+   "say_ko": "단어를 나눠 볼게. mix. 섞다. up. 완전히.",
+   "pad": false,
+   "entry": 100
+  },
+  {
+   "i": 59,
+   "say_en": "to think one person or thing is another. to put things in the wrong order",
+   "say_ko": "mix-up = 착오, 혼동(명사). 분리 가능: mix them up",
+   "pad": false,
+   "entry": 100
+  },
+  {
+   "i": 60,
+   "say_en": "sort out",
+   "say_ko": "반대말. 구분해 정리하다.",
+   "pad": false,
+   "entry": 100
+  },
+  {
+   "i": 61,
+   "say_en": "I always mix up the twins' names.",
+   "say_ko": "나는 항상 쌍둥이 이름을 헷갈려.",
+   "pad": true,
+   "entry": 100
+  },
+  {
+   "i": 62,
+   "say_en": "I mixed up the dates.",
+   "say_ko": "날짜를 헷갈렸어.",
+   "pad": true,
+   "entry": 100
+  }
+ ],
+ "d11": [
+  {
+   "i": 0,
+   "say_en": "eat out",
+   "say_ko": "집에서 요리하지 않고 바깥으로 나가 먹음, 외식하다",
+   "pad": false,
+   "entry": 101
+  },
+  {
+   "i": 1,
+   "say_en": "eat. to take in food. out. outside the home.",
+   "say_ko": "단어를 나눠 볼게. eat. 먹다. out. 집 바깥에서.",
+   "pad": false,
+   "entry": 101
+  },
+  {
+   "i": 2,
+   "say_en": "to eat at a restaurant, not at home",
+   "say_ko": "order in = 시켜 먹다. 분리 불가",
+   "pad": false,
+   "entry": 101
+  },
+  {
+   "i": 3,
+   "say_en": "eat in / cook at home",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 101
+  },
+  {
+   "i": 4,
+   "say_en": "I'm too tired to cook. Let's eat out.",
+   "say_ko": "요리하기 너무 피곤해. 외식하자.",
+   "pad": true,
+   "entry": 101
+  },
+  {
+   "i": 5,
+   "say_en": "We eat out on Fridays.",
+   "say_ko": "우리는 금요일마다 외식해.",
+   "pad": true,
+   "entry": 101
+  },
+  {
+   "i": 6,
+   "say_en": "save up",
+   "say_ko": "쓰지 않고 위쪽으로 차곡차곡 쌓아 모음, (목적을 위해) 돈을 모으다",
+   "pad": false,
+   "entry": 102
+  },
+  {
+   "i": 7,
+   "say_en": "save. to keep money for later. up. building up to the top.",
+   "say_ko": "단어를 나눠 볼게. save. 모으다. up. 차곡차곡 쌓아 올려.",
+   "pad": false,
+   "entry": 102
+  },
+  {
+   "i": 8,
+   "say_en": "to keep money so that you can buy something later",
+   "say_ko": "save up for + 살 것. 분리 불가: save up for a trip",
+   "pad": false,
+   "entry": 102
+  },
+  {
+   "i": 9,
+   "say_en": "spend",
+   "say_ko": "반대말. 쓰다.",
+   "pad": false,
+   "entry": 102
+  },
+  {
+   "i": 10,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. use up, 다 써 버림",
+   "pad": false,
+   "entry": 102
+  },
+  {
+   "i": 11,
+   "say_en": "I'm saving up for a trip to Thailand.",
+   "say_ko": "태국 여행 가려고 돈을 모으고 있어.",
+   "pad": true,
+   "entry": 102
+  },
+  {
+   "i": 12,
+   "say_en": "She saved up enough to buy a car.",
+   "say_ko": "그녀는 차를 살 만큼 돈을 모았어.",
+   "pad": true,
+   "entry": 102
+  },
+  {
+   "i": 13,
+   "say_en": "pay for",
+   "say_ko": "물건의 값이나 잘못의 대가를 치름, ~의 값을 내다, 대가를 치르다",
+   "pad": false,
+   "entry": 103
+  },
+  {
+   "i": 14,
+   "say_en": "pay. to give money. for. in exchange for.",
+   "say_ko": "단어를 나눠 볼게. pay. 돈을 내다. for. ~의 대가로.",
+   "pad": false,
+   "entry": 103
+  },
+  {
+   "i": 15,
+   "say_en": "to give money to buy something. to suffer because of a mistake",
+   "say_ko": "동사+전치사 묶음이야. You'll pay for this = 대가를 치를 거야. 분리 불가: pay for it",
+   "pad": false,
+   "entry": 103
+  },
+  {
+   "i": 16,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. pay off, 빚을 다 갚음. pay for, 값을 치름",
+   "pad": false,
+   "entry": 103
+  },
+  {
+   "i": 17,
+   "say_en": "Don't worry. I'll pay for the drinks.",
+   "say_ko": "걱정 마. 음료수 값은 내가 낼게.",
+   "pad": true,
+   "entry": 103
+  },
+  {
+   "i": 18,
+   "say_en": "You'll pay for this mistake.",
+   "say_ko": "이 실수의 대가를 치르게 될 거야.",
+   "pad": true,
+   "entry": 103
+  },
+  {
+   "i": 19,
+   "say_en": "sell out",
+   "say_ko": "물건이 전부 팔려 하나도 남지 않음, 매진되다, 품절되다",
+   "pad": false,
+   "entry": 104
+  },
+  {
+   "i": 20,
+   "say_en": "sell. to give something for money. out. all gone.",
+   "say_ko": "단어를 나눠 볼게. sell. 팔다. out. 재고가 바깥으로 다 빠져나가.",
+   "pad": false,
+   "entry": 104
+  },
+  {
+   "i": 21,
+   "say_en": "for a shop or event: to have no more tickets or goods left",
+   "say_ko": "be sold out = 매진. 목적어 없이 씀",
+   "pad": false,
+   "entry": 104
+  },
+  {
+   "i": 22,
+   "say_en": "in stock",
+   "say_ko": "반대말. 재고 있음.",
+   "pad": false,
+   "entry": 104
+  },
+  {
+   "i": 23,
+   "say_en": "The concert tickets sold out in ten minutes.",
+   "say_ko": "콘서트 티켓이 10분 만에 매진됐어.",
+   "pad": true,
+   "entry": 104
+  },
+  {
+   "i": 24,
+   "say_en": "This shirt is sold out.",
+   "say_ko": "이 셔츠는 품절이야.",
+   "pad": true,
+   "entry": 104
+  },
+  {
+   "i": 25,
+   "say_en": "shop around",
+   "say_ko": "바로 사지 않고 가게를 이리저리 돌아봄, 가격을 비교하며 둘러보다",
+   "pad": false,
+   "entry": 105
+  },
+  {
+   "i": 26,
+   "say_en": "shop. to look at and buy things. around. in many places.",
+   "say_ko": "단어를 나눠 볼게. shop. 쇼핑하다. around. 여기저기.",
+   "pad": false,
+   "entry": 105
+  },
+  {
+   "i": 27,
+   "say_en": "to look at prices in different shops before you buy",
+   "say_ko": "가장 좋은 가격을 찾는 현명한 쇼핑이야. 분리 불가",
+   "pad": false,
+   "entry": 105
+  },
+  {
+   "i": 28,
+   "say_en": "buy right away",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 105
+  },
+  {
+   "i": 29,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look around, 그냥 구경",
+   "pad": false,
+   "entry": 105
+  },
+  {
+   "i": 30,
+   "say_en": "It's smart to shop around before buying a car.",
+   "say_ko": "차를 사기 전에 비교해 보는 게 현명해.",
+   "pad": true,
+   "entry": 105
+  },
+  {
+   "i": 31,
+   "say_en": "Let's shop around for a cheaper phone.",
+   "say_ko": "더 싼 폰을 찾아보자.",
+   "pad": true,
+   "entry": 105
+  },
+  {
+   "i": 32,
+   "say_en": "check out",
+   "say_ko": "바깥에서 살펴보고 확인함, 한번 보다, 확인해 보다, (책을) 빌리다",
+   "pad": false,
+   "entry": 106
+  },
+  {
+   "i": 33,
+   "say_en": "check. to look to make sure. out. looking at it from outside.",
+   "say_ko": "단어를 나눠 볼게. check. 확인하다. out. 바깥에서 살펴봄.",
+   "pad": false,
+   "entry": 106
+  },
+  {
+   "i": 34,
+   "say_en": "to look at something interesting. to borrow a book",
+   "say_ko": "Check this out! = 이것 좀 봐! 분리 가능: check it out",
+   "pad": false,
+   "entry": 106
+  },
+  {
+   "i": 35,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. check in/out, 호텔 수속",
+   "pad": false,
+   "entry": 106
+  },
+  {
+   "i": 36,
+   "say_en": "Check out this video!",
+   "say_ko": "이 영상 좀 봐!",
+   "pad": true,
+   "entry": 106
+  },
+  {
+   "i": 37,
+   "say_en": "You should check out that new café.",
+   "say_ko": "그 새 카페 한번 가 봐.",
+   "pad": true,
+   "entry": 106
+  },
+  {
+   "i": 38,
+   "say_en": "look around",
+   "say_ko": "사방으로 시선을 돌려 봄, 둘러보다",
+   "pad": false,
+   "entry": 107
+  },
+  {
+   "i": 39,
+   "say_en": "look. to turn your eyes toward something. around. in all directions.",
+   "say_ko": "단어를 나눠 볼게. look. 보다. around. 사방을.",
+   "pad": false,
+   "entry": 107
+  },
+  {
+   "i": 40,
+   "say_en": "to look at many things in a place",
+   "say_ko": "가게에서 점원에게 I'm just looking around. = 그냥 구경 중이에요. 분리 불가",
+   "pad": false,
+   "entry": 107
+  },
+  {
+   "i": 41,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look for, 찾는 목적이 있음. look around, 그냥 둘러봄",
+   "pad": false,
+   "entry": 107
+  },
+  {
+   "i": 42,
+   "say_en": "I'm just looking around.",
+   "say_ko": "그냥 둘러보는 중이에요.",
+   "pad": true,
+   "entry": 107
+  },
+  {
+   "i": 43,
+   "say_en": "Let's look around the town.",
+   "say_ko": "동네를 둘러보자.",
+   "pad": true,
+   "entry": 107
+  },
+  {
+   "i": 44,
+   "say_en": "turn around",
+   "say_ko": "몸이나 방향을 빙 돌려 반대쪽을 향함, 돌아서다, 방향을 바꾸다",
+   "pad": false,
+   "entry": 108
+  },
+  {
+   "i": 45,
+   "say_en": "turn. to move in a circle. around. in a circle to face the other way.",
+   "say_ko": "단어를 나눠 볼게. turn. 돌리다. around. 빙 돌아 반대쪽으로.",
+   "pad": false,
+   "entry": 108
+  },
+  {
+   "i": 46,
+   "say_en": "to move so that you face the other way",
+   "say_ko": "사업을 되살리는 turn around도 있어. 분리 가능: turn it around",
+   "pad": false,
+   "entry": 108
+  },
+  {
+   "i": 47,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. turn into, 다른 모습으로 변함. turn around, 방향을 돌림",
+   "pad": false,
+   "entry": 108
+  },
+  {
+   "i": 48,
+   "say_en": "Turn around and look behind you.",
+   "say_ko": "돌아서서 뒤를 봐.",
+   "pad": true,
+   "entry": 108
+  },
+  {
+   "i": 49,
+   "say_en": "The car turned around.",
+   "say_ko": "차가 방향을 돌렸어.",
+   "pad": true,
+   "entry": 108
+  },
+  {
+   "i": 50,
+   "say_en": "throw up",
+   "say_ko": "속에 있던 것을 위로 뿜어냄, 토하다",
+   "pad": false,
+   "entry": 109
+  },
+  {
+   "i": 51,
+   "say_en": "throw. to send something quickly. up. upward.",
+   "say_ko": "단어를 나눠 볼게. throw. 던지다. up. 위로.",
+   "pad": false,
+   "entry": 109
+  },
+  {
+   "i": 52,
+   "say_en": "to bring food out of your stomach through your mouth (also vomit)",
+   "say_ko": "일상 회화에서 가장 흔한 말이야. 분리 불가",
+   "pad": false,
+   "entry": 109
+  },
+  {
+   "i": 53,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. throw away, 쓰레기로 버림. throw up, 토함",
+   "pad": false,
+   "entry": 109
+  },
+  {
+   "i": 54,
+   "say_en": "I felt dizzy and almost threw up.",
+   "say_ko": "어지러워서 토할 뻔했어.",
+   "pad": true,
+   "entry": 109
+  },
+  {
+   "i": 55,
+   "say_en": "The baby threw up.",
+   "say_ko": "아기가 토했어.",
+   "pad": true,
+   "entry": 109
+  },
+  {
+   "i": 56,
+   "say_en": "heat up / warm up",
+   "say_ko": "식은 것의 온도를 위로 끌어올림, 데우다, 준비 운동을 하다",
+   "pad": false,
+   "entry": 110
+  },
+  {
+   "i": 57,
+   "say_en": "heat / warm. to make hot, warm. up. to a higher temperature.",
+   "say_ko": "단어를 나눠 볼게. heat / warm. 데우다. up. 온도를 위로.",
+   "pad": false,
+   "entry": 110
+  },
+  {
+   "i": 58,
+   "say_en": "to make food hot again. to get your body ready with light exercise",
+   "say_ko": "warm up은 운동 전 준비 운동에도 써. 분리 가능: heat it up",
+   "pad": false,
+   "entry": 110
+  },
+  {
+   "i": 59,
+   "say_en": "cool down",
+   "say_ko": "반대말. 식히다.",
+   "pad": false,
+   "entry": 110
+  },
+  {
+   "i": 60,
+   "say_en": "Let me heat up some leftovers for lunch.",
+   "say_ko": "점심으로 남은 음식 좀 데울게.",
+   "pad": true,
+   "entry": 110
+  },
+  {
+   "i": 61,
+   "say_en": "Warm up before you run.",
+   "say_ko": "뛰기 전에 준비 운동 해.",
+   "pad": true,
+   "entry": 110
+  }
+ ],
+ "d12": [
+  {
+   "i": 0,
+   "say_en": "freak out",
+   "say_ko": "숨어 있던 놀람이 통제를 잃고 밖으로 터짐, 기겁하다, 패닉에 빠지다",
+   "pad": false,
+   "entry": 111
+  },
+  {
+   "i": 1,
+   "say_en": "freak. a strange, wild reaction. out. bursting outside.",
+   "say_ko": "단어를 나눠 볼게. freak. 기이한 행동. out. 밖으로 터져 나와.",
+   "pad": false,
+   "entry": 111
+  },
+  {
+   "i": 2,
+   "say_en": "to become very afraid or upset suddenly",
+   "say_ko": "Don't freak out! = 당황하지 마! 분리 불가",
+   "pad": false,
+   "entry": 111
+  },
+  {
+   "i": 3,
+   "say_en": "calm down",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 111
+  },
+  {
+   "i": 4,
+   "say_en": "Don't freak out. It's just a tiny spider.",
+   "say_ko": "기겁하지 마. 그냥 작은 거미야.",
+   "pad": true,
+   "entry": 111
+  },
+  {
+   "i": 5,
+   "say_en": "I freaked out when I lost my phone.",
+   "say_ko": "폰을 잃어버려서 패닉에 빠졌어.",
+   "pad": true,
+   "entry": 111
+  },
+  {
+   "i": 6,
+   "say_en": "crack up",
+   "say_ko": "참던 표정이 쩍 갈라지며 웃음이 터짐, 빵 터지다, 웃겨서 쓰러지다",
+   "pad": false,
+   "entry": 112
+  },
+  {
+   "i": 7,
+   "say_en": "crack. to break with a line. up. completely.",
+   "say_ko": "단어를 나눠 볼게. crack. 금이 가다. up. 완전히.",
+   "pad": false,
+   "entry": 112
+  },
+  {
+   "i": 8,
+   "say_en": "to laugh a lot. to make someone laugh a lot",
+   "say_ko": "That cracks me up! = 그거 진짜 웃겨! 분리 가능: crack me up",
+   "pad": false,
+   "entry": 112
+  },
+  {
+   "i": 9,
+   "say_en": "keep a straight face",
+   "say_ko": "반대말. 정색하다.",
+   "pad": false,
+   "entry": 112
+  },
+  {
+   "i": 10,
+   "say_en": "That joke always cracks me up.",
+   "say_ko": "그 농담은 들을 때마다 날 빵 터지게 해.",
+   "pad": true,
+   "entry": 112
+  },
+  {
+   "i": 11,
+   "say_en": "We all cracked up.",
+   "say_ko": "우리 모두 빵 터졌어.",
+   "pad": true,
+   "entry": 112
+  },
+  {
+   "i": 12,
+   "say_en": "bottle up",
+   "say_ko": "감정을 병에 담고 뚜껑을 꽉 닫아 가둠, (감정을) 꾹꾹 눌러 담다",
+   "pad": false,
+   "entry": 113
+  },
+  {
+   "i": 13,
+   "say_en": "bottle. a glass container. up. tightly closed.",
+   "say_ko": "단어를 나눠 볼게. bottle. 병. up. 꽉 닫아.",
+   "pad": false,
+   "entry": 113
+  },
+  {
+   "i": 14,
+   "say_en": "to not show your feelings, keeping them inside",
+   "say_ko": "속으로만 삭이는 느낌이야. 분리 가능: bottle it up",
+   "pad": false,
+   "entry": 113
+  },
+  {
+   "i": 15,
+   "say_en": "open up",
+   "say_ko": "반대말. 털어놓다.",
+   "pad": false,
+   "entry": 113
+  },
+  {
+   "i": 16,
+   "say_en": "Don't bottle up your anger. Talk to me.",
+   "say_ko": "화를 속으로 눌러 담지 말고 나한테 말해.",
+   "pad": true,
+   "entry": 113
+  },
+  {
+   "i": 17,
+   "say_en": "She bottles everything up.",
+   "say_ko": "그녀는 뭐든 속으로만 삭여.",
+   "pad": true,
+   "entry": 113
+  },
+  {
+   "i": 18,
+   "say_en": "blow up",
+   "say_ko": "바람이 차올라 위로 펑 터짐, 폭발하다, 부풀리다, 버럭 화내다",
+   "pad": false,
+   "entry": 114
+  },
+  {
+   "i": 19,
+   "say_en": "blow. to move air strongly. up. upward, bigger.",
+   "say_ko": "단어를 나눠 볼게. blow. 바람을 불다, 터지다. up. 위로 크게.",
+   "pad": false,
+   "entry": 114
+  },
+  {
+   "i": 20,
+   "say_en": "to explode. to fill something with air. to suddenly get very angry",
+   "say_ko": "사람에게 blow up = 버럭 화를 내다. 분리 가능: blow it up",
+   "pad": false,
+   "entry": 114
+  },
+  {
+   "i": 21,
+   "say_en": "calm down",
+   "say_ko": "반대말. 진정하다.",
+   "pad": false,
+   "entry": 114
+  },
+  {
+   "i": 22,
+   "say_en": "He blew up when he saw the scratch on his car.",
+   "say_ko": "그는 차의 긁힌 자국을 보고 폭발했어.",
+   "pad": true,
+   "entry": 114
+  },
+  {
+   "i": 23,
+   "say_en": "Let's blow up the balloons.",
+   "say_ko": "풍선을 불자.",
+   "pad": true,
+   "entry": 114
+  },
+  {
+   "i": 24,
+   "say_en": "zone out",
+   "say_ko": "정신이 현실 구역 바깥으로 빠져나감, 멍 때리다, 딴생각하다",
+   "pad": false,
+   "entry": 115
+  },
+  {
+   "i": 25,
+   "say_en": "zone. an area. out. outside the real world.",
+   "say_ko": "단어를 나눠 볼게. zone. 구역. out. 현실 바깥으로.",
+   "pad": false,
+   "entry": 115
+  },
+  {
+   "i": 26,
+   "say_en": "to stop paying attention to what is around you",
+   "say_ko": "눈은 뜨고 있는데 머리는 딴 데 있는 상태야. 분리 불가",
+   "pad": false,
+   "entry": 115
+  },
+  {
+   "i": 27,
+   "say_en": "focus on",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 115
+  },
+  {
+   "i": 28,
+   "say_en": "Sorry, what did you say? I totally zoned out.",
+   "say_ko": "미안, 뭐라고 했어? 완전 멍 때렸어.",
+   "pad": true,
+   "entry": 115
+  },
+  {
+   "i": 29,
+   "say_en": "He zones out in meetings.",
+   "say_ko": "그는 회의 중에 멍해져.",
+   "pad": true,
+   "entry": 115
+  },
+  {
+   "i": 30,
+   "say_en": "break down",
+   "say_ko": "잘 굴러가던 것이 부러지며 주저앉아 멈춤, 고장 나다, 무너져 울음을 터뜨리다",
+   "pad": false,
+   "entry": 116
+  },
+  {
+   "i": 31,
+   "say_en": "break. to split into pieces. down. to the ground, stopped.",
+   "say_ko": "단어를 나눠 볼게. break. 부서지다. down. 아래로 주저앉아 멈춤.",
+   "pad": false,
+   "entry": 116
+  },
+  {
+   "i": 32,
+   "say_en": "for a machine: to stop working. for a person: to lose control and cry",
+   "say_ko": "사람에게는 break down in tears(울음을 터뜨리다)로 많이 써. 분리 불가",
+   "pad": false,
+   "entry": 116
+  },
+  {
+   "i": 33,
+   "say_en": "fix",
+   "say_ko": "반대말. 고치다.",
+   "pad": false,
+   "entry": 116
+  },
+  {
+   "i": 34,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. fall apart, 저절로 무너짐",
+   "pad": false,
+   "entry": 116
+  },
+  {
+   "i": 35,
+   "say_en": "My car broke down on the highway.",
+   "say_ko": "고속도로에서 내 차가 고장 났어.",
+   "pad": true,
+   "entry": 116
+  },
+  {
+   "i": 36,
+   "say_en": "She broke down in tears when she heard the news.",
+   "say_ko": "그 소식을 듣고 그녀는 울음을 터뜨렸어.",
+   "pad": true,
+   "entry": 116
+  },
+  {
+   "i": 37,
+   "say_en": "stand out",
+   "say_ko": "무리 속에서 혼자 바깥으로 우뚝 솟음, 눈에 띄다",
+   "pad": false,
+   "entry": 117
+  },
+  {
+   "i": 38,
+   "say_en": "stand. to be on your feet. out. away from the group.",
+   "say_ko": "단어를 나눠 볼게. stand. 서 있다. out. 무리 바깥으로.",
+   "pad": false,
+   "entry": 117
+  },
+  {
+   "i": 39,
+   "say_en": "to be easy to notice",
+   "say_ko": "좋은 의미로 '돋보이다'일 때 많이 써. 분리 불가",
+   "pad": false,
+   "entry": 117
+  },
+  {
+   "i": 40,
+   "say_en": "blend in",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 117
+  },
+  {
+   "i": 41,
+   "say_en": "Her red dress made her stand out.",
+   "say_ko": "빨간 드레스 덕분에 그녀가 눈에 띄었어.",
+   "pad": true,
+   "entry": 117
+  },
+  {
+   "i": 42,
+   "say_en": "Your idea really stands out.",
+   "say_ko": "네 아이디어는 정말 돋보여.",
+   "pad": true,
+   "entry": 117
+  },
+  {
+   "i": 43,
+   "say_en": "blend in",
+   "say_ko": "주변 색에 스며들어 하나가 됨, 주변에 섞여 눈에 안 띄다",
+   "pad": false,
+   "entry": 118
+  },
+  {
+   "i": 44,
+   "say_en": "blend. to mix smoothly. in. into the background.",
+   "say_ko": "단어를 나눠 볼게. blend. 자연스레 섞이다. in. 배경 안으로.",
+   "pad": false,
+   "entry": 118
+  },
+  {
+   "i": 45,
+   "say_en": "to look or act like the people around you so that you are not noticed",
+   "say_ko": "여행지에서 현지인처럼 섞이고 싶을 때 써. 분리 불가",
+   "pad": false,
+   "entry": 118
+  },
+  {
+   "i": 46,
+   "say_en": "stand out",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 118
+  },
+  {
+   "i": 47,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. fit in, 집단에 어울림",
+   "pad": false,
+   "entry": 118
+  },
+  {
+   "i": 48,
+   "say_en": "Try to blend in with the locals.",
+   "say_ko": "현지인들 속에 자연스럽게 섞여 봐.",
+   "pad": true,
+   "entry": 118
+  },
+  {
+   "i": 49,
+   "say_en": "He blends in easily.",
+   "say_ko": "그는 쉽게 어울려 섞여.",
+   "pad": true,
+   "entry": 118
+  },
+  {
+   "i": 50,
+   "say_en": "show off",
+   "say_ko": "내 물건이나 능력을 따로 떼어내 눈에 띄게 함, 자랑하다, 뽐내다",
+   "pad": false,
+   "entry": 119
+  },
+  {
+   "i": 51,
+   "say_en": "show. to let people see. off. away from the group.",
+   "say_ko": "단어를 나눠 볼게. show. 보여주다. off. 무리에서 떨어져.",
+   "pad": false,
+   "entry": 119
+  },
+  {
+   "i": 52,
+   "say_en": "to try to make people notice how good you are or what you have",
+   "say_ko": "약간 얄밉게 자랑하는 느낌이 있어. 분리 가능: show it off",
+   "pad": false,
+   "entry": 119
+  },
+  {
+   "i": 53,
+   "say_en": "play down",
+   "say_ko": "반대말. 대수롭지 않게 말하다.",
+   "pad": false,
+   "entry": 119
+  },
+  {
+   "i": 54,
+   "say_en": "Stop showing off your muscles!",
+   "say_ko": "근육 자랑 좀 그만해!",
+   "pad": true,
+   "entry": 119
+  },
+  {
+   "i": 55,
+   "say_en": "She showed off her new car.",
+   "say_ko": "그녀는 새 차를 자랑했어.",
+   "pad": true,
+   "entry": 119
+  },
+  {
+   "i": 56,
+   "say_en": "fit in (with)",
+   "say_ko": "빈 퍼즐 자리에 어색함 없이 쏙 들어감, 어울려 녹아들다",
+   "pad": false,
+   "entry": 120
+  },
+  {
+   "i": 57,
+   "say_en": "fit. to be the right size or shape. in. inside.",
+   "say_ko": "단어를 나눠 볼게. fit. 딱 맞다. in. 안으로.",
+   "pad": false,
+   "entry": 120
+  },
+  {
+   "i": 58,
+   "say_en": "to feel that you belong in a group",
+   "say_ko": "새 직장·학교에서 자주 써. 분리 불가: fit in with them",
+   "pad": false,
+   "entry": 120
+  },
+  {
+   "i": 59,
+   "say_en": "stand out",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 120
+  },
+  {
+   "i": 60,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. blend in, 눈에 안 띄게 섞임. fit in, 소속감",
+   "pad": false,
+   "entry": 120
+  },
+  {
+   "i": 61,
+   "say_en": "It took me a while to fit in at my new job.",
+   "say_ko": "새 직장에 녹아드는 데 시간이 걸렸어.",
+   "pad": true,
+   "entry": 120
+  },
+  {
+   "i": 62,
+   "say_en": "He doesn't fit in here.",
+   "say_ko": "그는 여기 안 어울려.",
+   "pad": true,
+   "entry": 120
+  }
+ ],
+ "d13": [
+  {
+   "i": 0,
+   "say_en": "look up to",
+   "say_ko": "위쪽에 있는 사람을 올려다봄, 존경하다",
+   "pad": false,
+   "entry": 121
+  },
+  {
+   "i": 1,
+   "say_en": "look. to turn your eyes toward something. up. higher. to. toward.",
+   "say_ko": "단어를 나눠 볼게. look. 보다. up. 위쪽으로. to. ~을 향해.",
+   "pad": false,
+   "entry": 121
+  },
+  {
+   "i": 2,
+   "say_en": "to respect and admire someone (also admire)",
+   "say_ko": "나이나 직급이 아니라 사람 자체를 존경할 때. 분리 불가: look up to him",
+   "pad": false,
+   "entry": 121
+  },
+  {
+   "i": 3,
+   "say_en": "look down on ⬇️ = 깔보다",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 121
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look up, 정보 검색",
+   "pad": false,
+   "entry": 121
+  },
+  {
+   "i": 5,
+   "say_en": "I've always looked up to my older sister.",
+   "say_ko": "나는 항상 우리 언니를 존경해 왔어.",
+   "pad": true,
+   "entry": 121
+  },
+  {
+   "i": 6,
+   "say_en": "Kids look up to their teachers.",
+   "say_ko": "아이들은 선생님을 존경해.",
+   "pad": true,
+   "entry": 121
+  },
+  {
+   "i": 7,
+   "say_en": "look down on",
+   "say_ko": "높은 곳에서 아래를 내려다봄, 깔보다, 무시하다",
+   "pad": false,
+   "entry": 122
+  },
+  {
+   "i": 8,
+   "say_en": "look. to turn your eyes toward something. down. lower. on. on top of.",
+   "say_ko": "단어를 나눠 볼게. look. 보다. down. 아래로. on. ~의 위에서.",
+   "pad": false,
+   "entry": 122
+  },
+  {
+   "i": 9,
+   "say_en": "to think someone is less important than you",
+   "say_ko": "기분 나쁜 태도를 말할 때 써. 분리 불가: look down on him",
+   "pad": false,
+   "entry": 122
+  },
+  {
+   "i": 10,
+   "say_en": "look up to",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 122
+  },
+  {
+   "i": 11,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. put down, 말로 깎아내림",
+   "pad": false,
+   "entry": 122
+  },
+  {
+   "i": 12,
+   "say_en": "You shouldn't look down on people who earn less.",
+   "say_ko": "돈을 적게 버는 사람을 깔보면 안 돼.",
+   "pad": true,
+   "entry": 122
+  },
+  {
+   "i": 13,
+   "say_en": "He looks down on his coworkers.",
+   "say_ko": "그는 동료들을 무시해.",
+   "pad": true,
+   "entry": 122
+  },
+  {
+   "i": 14,
+   "say_en": "stick up for",
+   "say_ko": "공격받는 사람 앞에 꼿꼿이 서서 편을 들어 줌, 편들다, 옹호하다",
+   "pad": false,
+   "entry": 123
+  },
+  {
+   "i": 15,
+   "say_en": "stick. to stand firm; to push in. up. upright. for. on the side of.",
+   "say_ko": "단어를 나눠 볼게. stick. 꼿꼿이 서다. up. 위로. for. ~를 위해.",
+   "pad": false,
+   "entry": 123
+  },
+  {
+   "i": 16,
+   "say_en": "to support someone who is being treated badly (also defend)",
+   "say_ko": "stick up for yourself = 스스로를 지키다. 분리 불가: stick up for him",
+   "pad": false,
+   "entry": 123
+  },
+  {
+   "i": 17,
+   "say_en": "pick on",
+   "say_ko": "반대말. 괴롭히다.",
+   "pad": false,
+   "entry": 123
+  },
+  {
+   "i": 18,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. back up, 뒤에서 지지",
+   "pad": false,
+   "entry": 123
+  },
+  {
+   "i": 19,
+   "say_en": "Thanks for sticking up for me in the meeting.",
+   "say_ko": "회의에서 내 편 들어 줘서 고마워.",
+   "pad": true,
+   "entry": 123
+  },
+  {
+   "i": 20,
+   "say_en": "You should stick up for yourself.",
+   "say_ko": "너 자신을 지켜야 해.",
+   "pad": true,
+   "entry": 123
+  },
+  {
+   "i": 21,
+   "say_en": "look out for",
+   "say_ko": "소중한 사람이 다치지 않게 주변을 살펴 줌, 챙겨 주다, ~을 조심해서 살피다",
+   "pad": false,
+   "entry": 124
+  },
+  {
+   "i": 22,
+   "say_en": "look out. to watch carefully. for. for the sake of; in order to find.",
+   "say_ko": "단어를 나눠 볼게. look out. 주의해서 살피다. for. ~를 위해.",
+   "pad": false,
+   "entry": 124
+  },
+  {
+   "i": 23,
+   "say_en": "to take care of someone so that they are safe. to watch for something",
+   "say_ko": "look out(조심해!)과 달리 look out for 사람은 '챙기다'야. 분리 불가: look out for him",
+   "pad": false,
+   "entry": 124
+  },
+  {
+   "i": 24,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look out, 위험 경고",
+   "pad": false,
+   "entry": 124
+  },
+  {
+   "i": 25,
+   "say_en": "Big brothers always look out for their little siblings.",
+   "say_ko": "형들은 항상 동생을 챙겨.",
+   "pad": true,
+   "entry": 124
+  },
+  {
+   "i": 26,
+   "say_en": "Look out for the sign on the left.",
+   "say_ko": "왼쪽 표지판을 잘 봐.",
+   "pad": true,
+   "entry": 124
+  },
+  {
+   "i": 27,
+   "say_en": "look out",
+   "say_ko": "위험이 다가오는지 바깥쪽을 살핌, 조심해!",
+   "pad": false,
+   "entry": 125
+  },
+  {
+   "i": 28,
+   "say_en": "look. to turn your eyes toward something. out. outside, toward danger.",
+   "say_ko": "단어를 나눠 볼게. look. 보다. out. 바깥을 경계하며.",
+   "pad": false,
+   "entry": 125
+  },
+  {
+   "i": 29,
+   "say_en": "used to warn someone of danger (also be careful)",
+   "say_ko": "급하게 소리칠 때 Look out! 분리 불가",
+   "pad": false,
+   "entry": 125
+  },
+  {
+   "i": 30,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. watch out, 거의 같음. look out, 주변 경계, watch out, 눈 크게 뜨고 지켜봄",
+   "pad": false,
+   "entry": 125
+  },
+  {
+   "i": 31,
+   "say_en": "Look out! There's a car coming!",
+   "say_ko": "조심해! 차 온다!",
+   "pad": true,
+   "entry": 125
+  },
+  {
+   "i": 32,
+   "say_en": "Look out! The glass is going to fall!",
+   "say_ko": "조심해! 유리가 떨어질 거야!",
+   "pad": true,
+   "entry": 125
+  },
+  {
+   "i": 33,
+   "say_en": "watch out",
+   "say_ko": "바깥에서 덮쳐오는 위험을 눈 크게 뜨고 경계함, 조심하다",
+   "pad": false,
+   "entry": 126
+  },
+  {
+   "i": 34,
+   "say_en": "watch. to look at carefully. out. toward danger outside.",
+   "say_ko": "단어를 나눠 볼게. watch. 지켜보다. out. 바깥의 위험을 향해.",
+   "pad": false,
+   "entry": 126
+  },
+  {
+   "i": 35,
+   "say_en": "to be careful because of danger",
+   "say_ko": "watch out for + 위험 요소. 분리 불가: watch out for ice",
+   "pad": false,
+   "entry": 126
+  },
+  {
+   "i": 36,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look out, 갑자기 경고",
+   "pad": false,
+   "entry": 126
+  },
+  {
+   "i": 37,
+   "say_en": "Watch out for ice on the road!",
+   "say_ko": "길에 얼음 조심해!",
+   "pad": true,
+   "entry": 126
+  },
+  {
+   "i": 38,
+   "say_en": "Watch out! It's hot.",
+   "say_ko": "조심해! 뜨거워.",
+   "pad": true,
+   "entry": 126
+  },
+  {
+   "i": 39,
+   "say_en": "count on",
+   "say_ko": "단단한 기둥 위에 내 무게를 올려놓음, 믿고 의지하다",
+   "pad": false,
+   "entry": 127
+  },
+  {
+   "i": 40,
+   "say_en": "count. to say numbers; to depend. on. on top of something strong.",
+   "say_ko": "단어를 나눠 볼게. count. 셈하다, 믿다. on. 단단한 바닥 위에.",
+   "pad": false,
+   "entry": 127
+  },
+  {
+   "i": 41,
+   "say_en": "to trust that someone will do what they say",
+   "say_ko": "I'm counting on you. = 너만 믿는다. 분리 불가: count on him",
+   "pad": false,
+   "entry": 127
+  },
+  {
+   "i": 42,
+   "say_en": "let down",
+   "say_ko": "반대말. 실망시키다.",
+   "pad": false,
+   "entry": 127
+  },
+  {
+   "i": 43,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. rely on, 거의 같은 말",
+   "pad": false,
+   "entry": 127
+  },
+  {
+   "i": 44,
+   "say_en": "You can always count on me.",
+   "say_ko": "언제든 날 믿고 의지해.",
+   "pad": true,
+   "entry": 127
+  },
+  {
+   "i": 45,
+   "say_en": "I'm counting on you.",
+   "say_ko": "너만 믿는다.",
+   "pad": true,
+   "entry": 127
+  },
+  {
+   "i": 46,
+   "say_en": "back up",
+   "say_ko": "뒤에서 넘어지지 않게 받쳐 줌, 지지하다, (데이터를) 백업하다, 뒤로 물러나다",
+   "pad": false,
+   "entry": 128
+  },
+  {
+   "i": 47,
+   "say_en": "back. behind. up. supporting from below.",
+   "say_ko": "단어를 나눠 볼게. back. 뒤에서. up. 위로 받쳐.",
+   "pad": false,
+   "entry": 128
+  },
+  {
+   "i": 48,
+   "say_en": "to support someone. to make a copy of computer files. to move backward",
+   "say_ko": "이야기를 뒷받침할 때도 써. 분리 가능: back it up",
+   "pad": false,
+   "entry": 128
+  },
+  {
+   "i": 49,
+   "say_en": "let down",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 128
+  },
+  {
+   "i": 50,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. back off, 물러남",
+   "pad": false,
+   "entry": 128
+  },
+  {
+   "i": 51,
+   "say_en": "Make sure to back up your files.",
+   "say_ko": "파일 백업하는 거 잊지 마.",
+   "pad": true,
+   "entry": 128
+  },
+  {
+   "i": 52,
+   "say_en": "My friends backed me up.",
+   "say_ko": "친구들이 내 편을 들어 줬어.",
+   "pad": true,
+   "entry": 128
+  },
+  {
+   "i": 53,
+   "say_en": "back off",
+   "say_ko": "뒤로 물러나 거리를 둠, 물러서다, 간섭하지 않다",
+   "pad": false,
+   "entry": 129
+  },
+  {
+   "i": 54,
+   "say_en": "back. backward. off. away.",
+   "say_ko": "단어를 나눠 볼게. back. 뒤로. off. 떨어져.",
+   "pad": false,
+   "entry": 129
+  },
+  {
+   "i": 55,
+   "say_en": "to move away. to stop pushing or bothering someone",
+   "say_ko": "Back off! = 가까이 오지 마, 건드리지 마. 분리 불가",
+   "pad": false,
+   "entry": 129
+  },
+  {
+   "i": 56,
+   "say_en": "step up",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 129
+  },
+  {
+   "i": 57,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. back down, 주장을 굽힘",
+   "pad": false,
+   "entry": 129
+  },
+  {
+   "i": 58,
+   "say_en": "Please back off. I need some space.",
+   "say_ko": "좀 물러나 줘. 공간이 필요해.",
+   "pad": true,
+   "entry": 129
+  },
+  {
+   "i": 59,
+   "say_en": "The dog backed off.",
+   "say_ko": "개가 뒤로 물러났어.",
+   "pad": true,
+   "entry": 129
+  },
+  {
+   "i": 60,
+   "say_en": "back down",
+   "say_ko": "팽팽한 대립에서 주장을 거두고 한발 물러섬, 양보하다, 한 발 물러서다",
+   "pad": false,
+   "entry": 130
+  },
+  {
+   "i": 61,
+   "say_en": "back. backward. down. lowering.",
+   "say_ko": "단어를 나눠 볼게. back. 뒤로. down. 내려서.",
+   "pad": false,
+   "entry": 130
+  },
+  {
+   "i": 62,
+   "say_en": "to stop arguing and accept that you will not get what you wanted",
+   "say_ko": "논쟁에서 굽힐 때 써. 분리 불가",
+   "pad": false,
+   "entry": 130
+  },
+  {
+   "i": 63,
+   "say_en": "stand firm",
+   "say_ko": "반대말. 버티다.",
+   "pad": false,
+   "entry": 130
+  },
+  {
+   "i": 64,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. back off, 간섭에서 물러남",
+   "pad": false,
+   "entry": 130
+  },
+  {
+   "i": 65,
+   "say_en": "Neither side was willing to back down.",
+   "say_ko": "양쪽 다 물러서려 하지 않았어.",
+   "pad": true,
+   "entry": 130
+  },
+  {
+   "i": 66,
+   "say_en": "He refused to back down.",
+   "say_ko": "그는 물러서길 거부했어.",
+   "pad": true,
+   "entry": 130
+  }
+ ],
+ "d14": [
+  {
+   "i": 0,
+   "say_en": "fall out (with)",
+   "say_ko": "사이좋던 두 사람이 다투고 관계 밖으로 튕겨 나감, 다투고 사이가 틀어지다",
+   "pad": false,
+   "entry": 131
+  },
+  {
+   "i": 1,
+   "say_en": "fall. to drop down. out. out of a close group.",
+   "say_ko": "단어를 나눠 볼게. fall. 떨어지다. out. 친밀한 울타리 바깥으로.",
+   "pad": false,
+   "entry": 131
+  },
+  {
+   "i": 2,
+   "say_en": "to stop being friends after an argument",
+   "say_ko": "돈·오해 때문에 틀어질 때 자주 써. 분리 불가: fall out with him",
+   "pad": false,
+   "entry": 131
+  },
+  {
+   "i": 3,
+   "say_en": "make up",
+   "say_ko": "반대말. 화해하다.",
+   "pad": false,
+   "entry": 131
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. break up, 연인과 헤어짐",
+   "pad": false,
+   "entry": 131
+  },
+  {
+   "i": 5,
+   "say_en": "They fell out over money.",
+   "say_ko": "그들은 돈 문제로 틀어졌어.",
+   "pad": true,
+   "entry": 131
+  },
+  {
+   "i": 6,
+   "say_en": "I fell out with my brother.",
+   "say_ko": "나는 형이랑 사이가 틀어졌어.",
+   "pad": true,
+   "entry": 131
+  },
+  {
+   "i": 7,
+   "say_en": "make up for",
+   "say_ko": "실수로 생긴 마이너스를 다른 행동으로 채움, 만회하다, 보상하다",
+   "pad": false,
+   "entry": 132
+  },
+  {
+   "i": 8,
+   "say_en": "make up. to fill in what is missing. for. as payment for.",
+   "say_ko": "단어를 나눠 볼게. make up. 빈틈을 채우다. for. ~에 대한 보상으로.",
+   "pad": false,
+   "entry": 132
+  },
+  {
+   "i": 9,
+   "say_en": "to do something good to fix a mistake or a bad situation",
+   "say_ko": "make up for lost time = 놓친 시간을 만회하다. 분리 불가",
+   "pad": false,
+   "entry": 132
+  },
+  {
+   "i": 10,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. make up, 화해하다. make up for, 만회하다",
+   "pad": false,
+   "entry": 132
+  },
+  {
+   "i": 11,
+   "say_en": "I'll buy you dinner to make up for being late.",
+   "say_ko": "늦은 거 만회하려고 저녁 살게.",
+   "pad": true,
+   "entry": 132
+  },
+  {
+   "i": 12,
+   "say_en": "He worked hard to make up for his mistake.",
+   "say_ko": "그는 실수를 만회하려고 열심히 일했어.",
+   "pad": true,
+   "entry": 132
+  },
+  {
+   "i": 13,
+   "say_en": "put up with",
+   "say_ko": "짜증 나는 걸 어깨 위에 올려둔 채 꾹 참아 냄, 참고 견디다",
+   "pad": false,
+   "entry": 133
+  },
+  {
+   "i": 14,
+   "say_en": "put. to place something somewhere. up. higher, on top. with. together with.",
+   "say_ko": "단어를 나눠 볼게. put. 놓다. up. 위에 올려. with. ~와 함께.",
+   "pad": false,
+   "entry": 133
+  },
+  {
+   "i": 15,
+   "say_en": "to accept something annoying without complaining",
+   "say_ko": "불평하지 않고 꾹 참는 느낌이야. 부정문으로 많이 써. 분리 불가: put up with it",
+   "pad": false,
+   "entry": 133
+  },
+  {
+   "i": 16,
+   "say_en": "complain",
+   "say_ko": "반대말. 불평하다.",
+   "pad": false,
+   "entry": 133
+  },
+  {
+   "i": 17,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. cope with, 힘든 상황을 감당함",
+   "pad": false,
+   "entry": 133
+  },
+  {
+   "i": 18,
+   "say_en": "I can't put up with this noise anymore.",
+   "say_ko": "이 소음을 더는 못 참겠어.",
+   "pad": true,
+   "entry": 133
+  },
+  {
+   "i": 19,
+   "say_en": "She puts up with a lot at work.",
+   "say_ko": "그녀는 직장에서 많은 걸 참아.",
+   "pad": true,
+   "entry": 133
+  },
+  {
+   "i": 20,
+   "say_en": "get over",
+   "say_ko": "높은 장애물을 넘어서 반대편에 도달함, (슬픔·병·이별을) 털어내다, 극복하다",
+   "pad": false,
+   "entry": 134
+  },
+  {
+   "i": 21,
+   "say_en": "get. to move to a place or state. over. across the top of.",
+   "say_ko": "단어를 나눠 볼게. get. 도달하다, ~한 상태가 되다. over. 위를 넘어서.",
+   "pad": false,
+   "entry": 134
+  },
+  {
+   "i": 22,
+   "say_en": "to feel better after something bad or sad (also recover from)",
+   "say_ko": "'극복'이라고만 외우면 거창해. 실제로는 '이제 괜찮아졌어' 정도의 가벼운 말이야. 분리 불가: get over it",
+   "pad": false,
+   "entry": 134
+  },
+  {
+   "i": 23,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. go through, 겪는 중. get over, 겪고 넘어섬",
+   "pad": false,
+   "entry": 134
+  },
+  {
+   "i": 24,
+   "say_en": "It took him months to get over the flu.",
+   "say_ko": "그가 독감을 털어내는 데 몇 달 걸렸어.",
+   "pad": true,
+   "entry": 134
+  },
+  {
+   "i": 25,
+   "say_en": "I can't get over how beautiful this place is!",
+   "say_ko": "이곳이 얼마나 예쁜지 놀라워서 말이 안 나와!",
+   "pad": true,
+   "entry": 134
+  },
+  {
+   "i": 26,
+   "say_en": "go through",
+   "say_ko": "어두운 터널을 처음부터 끝까지 몸으로 통과함, 겪다, 꼼꼼히 살펴보다",
+   "pad": false,
+   "entry": 135
+  },
+  {
+   "i": 27,
+   "say_en": "go. to move away from here. through. from one end to the other.",
+   "say_ko": "단어를 나눠 볼게. go. 가다. through. 한쪽 끝에서 반대쪽 끝까지 관통해.",
+   "pad": false,
+   "entry": 135
+  },
+  {
+   "i": 28,
+   "say_en": "to have a difficult experience. to check something carefully",
+   "say_ko": "힘든 시기를 겪는 중일 때 쓰고, 서류를 샅샅이 볼 때도 써. 분리 불가",
+   "pad": false,
+   "entry": 135
+  },
+  {
+   "i": 29,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get over, 겪고 난 뒤 털어냄",
+   "pad": false,
+   "entry": 135
+  },
+  {
+   "i": 30,
+   "say_en": "Everyone goes through hard times in life.",
+   "say_ko": "누구나 인생에서 힘든 시기를 겪어.",
+   "pad": true,
+   "entry": 135
+  },
+  {
+   "i": 31,
+   "say_en": "Let's go through the list.",
+   "say_ko": "목록을 꼼꼼히 살펴보자.",
+   "pad": true,
+   "entry": 135
+  },
+  {
+   "i": 32,
+   "say_en": "fall apart",
+   "say_ko": "꽉 맞물려 있던 것이 힘을 잃고 조각나 무너짐, 산산이 부서지다, 무너지다",
+   "pad": false,
+   "entry": 136
+  },
+  {
+   "i": 33,
+   "say_en": "fall. to drop down. apart. in separate pieces.",
+   "say_ko": "단어를 나눠 볼게. fall. 떨어지다. apart. 서로 떨어져 조각으로.",
+   "pad": false,
+   "entry": 136
+  },
+  {
+   "i": 34,
+   "say_en": "to break into pieces. for a plan or a person to stop working well",
+   "say_ko": "물건뿐 아니라 계획·마음에도 써. 분리 불가",
+   "pad": false,
+   "entry": 136
+  },
+  {
+   "i": 35,
+   "say_en": "come together",
+   "say_ko": "반대말. 하나로 모이다.",
+   "pad": false,
+   "entry": 136
+  },
+  {
+   "i": 36,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. take apart, 사람이 분해함. fall apart, 저절로 무너짐",
+   "pad": false,
+   "entry": 136
+  },
+  {
+   "i": 37,
+   "say_en": "My old shoes are falling apart.",
+   "say_ko": "내 낡은 신발이 다 뜯어지고 있어.",
+   "pad": true,
+   "entry": 136
+  },
+  {
+   "i": 38,
+   "say_en": "The plan fell apart.",
+   "say_ko": "그 계획은 무산됐어.",
+   "pad": true,
+   "entry": 136
+  },
+  {
+   "i": 39,
+   "say_en": "turn into",
+   "say_ko": "껍질을 깨고 완전히 다른 형태 안으로 탈바꿈함, ~로 변하다",
+   "pad": false,
+   "entry": 137
+  },
+  {
+   "i": 40,
+   "say_en": "turn. to change. into. inside a new form.",
+   "say_ko": "단어를 나눠 볼게. turn. 변하다. into. 완전히 다른 형태 안으로.",
+   "pad": false,
+   "entry": 137
+  },
+  {
+   "i": 41,
+   "say_en": "to change and become something different",
+   "say_ko": "turn A into B = A를 B로 바꾸다. 분리 불가",
+   "pad": false,
+   "entry": 137
+  },
+  {
+   "i": 42,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. turn out, 결과가 ~로 드러남",
+   "pad": false,
+   "entry": 137
+  },
+  {
+   "i": 43,
+   "say_en": "The caterpillar turned into a butterfly.",
+   "say_ko": "애벌레가 나비로 변했어.",
+   "pad": true,
+   "entry": 137
+  },
+  {
+   "i": 44,
+   "say_en": "The rain turned into snow.",
+   "say_ko": "비가 눈으로 바뀌었어.",
+   "pad": true,
+   "entry": 137
+  },
+  {
+   "i": 45,
+   "say_en": "end up",
+   "say_ko": "이리저리 흘러 흘러 결국 그 자리에서 멈춤, 결국 ~하게 되다",
+   "pad": false,
+   "entry": 138
+  },
+  {
+   "i": 46,
+   "say_en": "end. the last point. up. completely stopped.",
+   "say_ko": "단어를 나눠 볼게. end. 끝. up. 완전히 멈춰.",
+   "pad": false,
+   "entry": 138
+  },
+  {
+   "i": 47,
+   "say_en": "to be in a place or situation at last, without planning it",
+   "say_ko": "계획과 다르게 흘러간 결과에 써. end up with + 물건. 분리 불가: end up with",
+   "pad": false,
+   "entry": 138
+  },
+  {
+   "i": 48,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. turn out, 결과가 드러남. end up, 결국 ~에 도달함",
+   "pad": false,
+   "entry": 138
+  },
+  {
+   "i": 49,
+   "say_en": "We ended up taking a taxi home.",
+   "say_ko": "우리는 결국 택시를 타고 집에 갔어.",
+   "pad": true,
+   "entry": 138
+  },
+  {
+   "i": 50,
+   "say_en": "We wanted a small dog, but ended up with two big ones.",
+   "say_ko": "작은 강아지를 원했는데 결국 큰 개 두 마리를 키우게 됐어.",
+   "pad": true,
+   "entry": 138
+  },
+  {
+   "i": 51,
+   "say_en": "turn out",
+   "say_ko": "닫힌 상자를 뒤집으니 내용물이 밖으로 드러남, 결국 ~로 밝혀지다, 결과가 ~로 되다",
+   "pad": false,
+   "entry": 139
+  },
+  {
+   "i": 52,
+   "say_en": "turn. to turn over. out. revealed outside.",
+   "say_ko": "단어를 나눠 볼게. turn. 뒤집다. out. 밖으로 드러나.",
+   "pad": false,
+   "entry": 139
+  },
+  {
+   "i": 53,
+   "say_en": "to become known as the final result. to happen in the end",
+   "say_ko": "It turned out that ~ = 알고 보니 ~였어. 분리 불가",
+   "pad": false,
+   "entry": 139
+  },
+  {
+   "i": 54,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. end up, 결국 도달함",
+   "pad": false,
+   "entry": 139
+  },
+  {
+   "i": 55,
+   "say_en": "Everything turned out fine in the end.",
+   "say_ko": "결국 모든 게 잘 풀렸어.",
+   "pad": true,
+   "entry": 139
+  },
+  {
+   "i": 56,
+   "say_en": "It turned out that he was right.",
+   "say_ko": "알고 보니 그가 옳았어.",
+   "pad": true,
+   "entry": 139
+  },
+  {
+   "i": 57,
+   "say_en": "get by",
+   "say_ko": "부족하지만 간신히 옆을 스쳐 지나감, 그럭저럭 버티다, 겨우 해 나가다",
+   "pad": false,
+   "entry": 140
+  },
+  {
+   "i": 58,
+   "say_en": "get. to move to a place or state. by. past, barely.",
+   "say_ko": "단어를 나눠 볼게. get. 지나가다, 해 나가다. by. 간신히 옆을 스쳐.",
+   "pad": false,
+   "entry": 140
+  },
+  {
+   "i": 59,
+   "say_en": "to manage to live or do something with just enough money, skill, or help",
+   "say_ko": "넉넉하진 않아도 '일상은 해결된다'는 느낌이야. 분리 불가",
+   "pad": false,
+   "entry": 140
+  },
+  {
+   "i": 60,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. cope with, 힘든 상황 감당",
+   "pad": false,
+   "entry": 140
+  },
+  {
+   "i": 61,
+   "say_en": "My English isn't great, but I can get by.",
+   "say_ko": "영어가 유창하진 않지만 그럭저럭 해.",
+   "pad": true,
+   "entry": 140
+  },
+  {
+   "i": 62,
+   "say_en": "How do you get by on that salary?",
+   "say_ko": "그 월급으로 어떻게 버텨?",
+   "pad": true,
+   "entry": 140
+  }
+ ],
+ "d15": [
+  {
+   "i": 0,
+   "say_en": "look into",
+   "say_ko": "겉만 보지 않고 안쪽 깊숙이 들여다봄, 자세히 조사하다",
+   "pad": false,
+   "entry": 141
+  },
+  {
+   "i": 1,
+   "say_en": "look. to turn your eyes toward something. into. deep inside.",
+   "say_ko": "단어를 나눠 볼게. look. 보다. into. 깊숙한 안쪽으로.",
+   "pad": false,
+   "entry": 141
+  },
+  {
+   "i": 2,
+   "say_en": "to find out the facts about a problem (also investigate)",
+   "say_ko": "문제의 원인을 알아볼 때 써. 분리 불가: look into it",
+   "pad": false,
+   "entry": 141
+  },
+  {
+   "i": 3,
+   "say_en": "ignore",
+   "say_ko": "반대말. 무시하다.",
+   "pad": false,
+   "entry": 141
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. look up, 정보 검색",
+   "pad": false,
+   "entry": 141
+  },
+  {
+   "i": 5,
+   "say_en": "The manager promised to look into the issue.",
+   "say_ko": "매니저가 그 문제를 조사해 보겠다고 약속했어.",
+   "pad": true,
+   "entry": 141
+  },
+  {
+   "i": 6,
+   "say_en": "We're looking into the cause.",
+   "say_ko": "우리는 원인을 조사 중이야.",
+   "pad": true,
+   "entry": 141
+  },
+  {
+   "i": 7,
+   "say_en": "rule out",
+   "say_ko": "자로 선을 긋듯 가능성 없는 선택지를 바깥으로 지움, 배제하다",
+   "pad": false,
+   "entry": 142
+  },
+  {
+   "i": 8,
+   "say_en": "rule. to draw a line. out. outside the list.",
+   "say_ko": "단어를 나눠 볼게. rule. 선을 긋다. out. 목록 바깥으로.",
+   "pad": false,
+   "entry": 142
+  },
+  {
+   "i": 9,
+   "say_en": "to decide that something is not possible or not true",
+   "say_ko": "can't rule out = 가능성을 배제할 수 없다. 분리 가능: rule it out",
+   "pad": false,
+   "entry": 142
+  },
+  {
+   "i": 10,
+   "say_en": "consider",
+   "say_ko": "반대말. 고려하다.",
+   "pad": false,
+   "entry": 142
+  },
+  {
+   "i": 11,
+   "say_en": "We can't rule out rain tomorrow.",
+   "say_ko": "내일 비가 올 가능성을 배제할 수 없어.",
+   "pad": true,
+   "entry": 142
+  },
+  {
+   "i": 12,
+   "say_en": "The police ruled out a robbery.",
+   "say_ko": "경찰은 강도 가능성을 배제했어.",
+   "pad": true,
+   "entry": 142
+  },
+  {
+   "i": 13,
+   "say_en": "make out",
+   "say_ko": "흐릿한 것에서 형태를 끄집어냄, 간신히 알아보다, 알아듣다",
+   "pad": false,
+   "entry": 143
+  },
+  {
+   "i": 14,
+   "say_en": "make. to create. out. out from something unclear.",
+   "say_ko": "단어를 나눠 볼게. make. 만들어내다. out. 흐릿한 것에서 밖으로.",
+   "pad": false,
+   "entry": 143
+  },
+  {
+   "i": 15,
+   "say_en": "to see, hear, or understand something with difficulty",
+   "say_ko": "주의: make out은 '키스하며 애정 행각을 하다'라는 뜻도 있어. 분리 가능: make it out",
+   "pad": false,
+   "entry": 143
+  },
+  {
+   "i": 16,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. make up, 지어내다. make out, 간신히 알아봄",
+   "pad": false,
+   "entry": 143
+  },
+  {
+   "i": 17,
+   "say_en": "It was too dark to make out the road signs.",
+   "say_ko": "너무 어두워서 표지판을 알아볼 수 없었어.",
+   "pad": true,
+   "entry": 143
+  },
+  {
+   "i": 18,
+   "say_en": "I can't make out what he's saying.",
+   "say_ko": "그가 뭐라는지 알아듣겠어.",
+   "pad": true,
+   "entry": 143
+  },
+  {
+   "i": 19,
+   "say_en": "pick out",
+   "say_ko": "여럿 중에서 하나를 콕 집어 골라냄, 골라내다",
+   "pad": false,
+   "entry": 144
+  },
+  {
+   "i": 20,
+   "say_en": "pick. to choose. out. from many.",
+   "say_ko": "단어를 나눠 볼게. pick. 고르다. out. 여럿 중에서 밖으로.",
+   "pad": false,
+   "entry": 144
+  },
+  {
+   "i": 21,
+   "say_en": "to choose one from a group",
+   "say_ko": "선물·옷을 고를 때 자주 써. 분리 가능: pick it out",
+   "pad": false,
+   "entry": 144
+  },
+  {
+   "i": 22,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. point out, 지적함",
+   "pad": false,
+   "entry": 144
+  },
+  {
+   "i": 23,
+   "say_en": "Help me pick out a gift for my niece.",
+   "say_ko": "조카에게 줄 선물 고르는 것 좀 도와줘.",
+   "pad": true,
+   "entry": 144
+  },
+  {
+   "i": 24,
+   "say_en": "She picked him out of the crowd.",
+   "say_ko": "그녀는 군중 속에서 그를 알아봤어.",
+   "pad": true,
+   "entry": 144
+  },
+  {
+   "i": 25,
+   "say_en": "catch on",
+   "say_ko": "날아가는 흐름이나 원리를 딱 잡아챔, 감 잡다, 이해하다, 유행하다",
+   "pad": false,
+   "entry": 145
+  },
+  {
+   "i": 26,
+   "say_en": "catch. to get hold of. on. onto the idea.",
+   "say_ko": "단어를 나눠 볼게. catch. 잡다. on. 흐름 위에 올라타.",
+   "pad": false,
+   "entry": 145
+  },
+  {
+   "i": 27,
+   "say_en": "to understand something. to become popular",
+   "say_ko": "이해하는 속도가 빠를 때 catch on quickly. 분리 불가",
+   "pad": false,
+   "entry": 145
+  },
+  {
+   "i": 28,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. catch up, 따라잡음",
+   "pad": false,
+   "entry": 145
+  },
+  {
+   "i": 29,
+   "say_en": "He's a fast learner. He'll catch on quickly.",
+   "say_ko": "걔는 습득이 빨라서 금방 감 잡을 거야.",
+   "pad": true,
+   "entry": 145
+  },
+  {
+   "i": 30,
+   "say_en": "The idea didn't catch on.",
+   "say_ko": "그 아이디어는 유행하지 않았어.",
+   "pad": true,
+   "entry": 145
+  },
+  {
+   "i": 31,
+   "say_en": "take in",
+   "say_ko": "새 정보나 풍경을 내 안으로 빨아들임, 이해하고 받아들이다, (사람을) 재워 주다",
+   "pad": false,
+   "entry": 146
+  },
+  {
+   "i": 32,
+   "say_en": "take. to receive. in. into your mind or body.",
+   "say_ko": "단어를 나눠 볼게. take. 받아들이다. in. 머릿속·몸 안으로.",
+   "pad": false,
+   "entry": 146
+  },
+  {
+   "i": 33,
+   "say_en": "to understand and remember new information. to let someone stay with you",
+   "say_ko": "정보가 너무 많아 소화하기 힘들 때: too much to take in. 분리 가능: take it in",
+   "pad": false,
+   "entry": 146
+  },
+  {
+   "i": 34,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. take out, 밖으로 꺼냄. take in, 안으로 받아들임",
+   "pad": false,
+   "entry": 146
+  },
+  {
+   "i": 35,
+   "say_en": "It was a lot of information to take in.",
+   "say_ko": "한 번에 받아들이기엔 정보가 너무 많았어.",
+   "pad": true,
+   "entry": 146
+  },
+  {
+   "i": 36,
+   "say_en": "They took in a stray dog.",
+   "say_ko": "그들은 길 잃은 개를 데려다 돌봤어.",
+   "pad": true,
+   "entry": 146
+  },
+  {
+   "i": 37,
+   "say_en": "come across",
+   "say_ko": "길을 가로질러 가다가 우연히 마주침, 우연히 발견하다",
+   "pad": false,
+   "entry": 147
+  },
+  {
+   "i": 38,
+   "say_en": "come. to move toward. across. from one side to the other.",
+   "say_ko": "단어를 나눠 볼게. come. 오다. across. 가로질러.",
+   "pad": false,
+   "entry": 147
+  },
+  {
+   "i": 39,
+   "say_en": "to find or meet something or someone by chance",
+   "say_ko": "사람은 run into, 물건·정보는 come across가 더 자연스러워. 분리 불가",
+   "pad": false,
+   "entry": 147
+  },
+  {
+   "i": 40,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. run into, 사람과 우연히 만남",
+   "pad": false,
+   "entry": 147
+  },
+  {
+   "i": 41,
+   "say_en": "I came across an old photo while cleaning.",
+   "say_ko": "청소하다가 옛날 사진을 우연히 발견했어.",
+   "pad": true,
+   "entry": 147
+  },
+  {
+   "i": 42,
+   "say_en": "Did you come across any problems?",
+   "say_ko": "혹시 문제를 마주쳤어?",
+   "pad": true,
+   "entry": 147
+  },
+  {
+   "i": 43,
+   "say_en": "write down",
+   "say_ko": "잊지 않게 종이 바닥에 눌러 적음, 적어 두다",
+   "pad": false,
+   "entry": 148
+  },
+  {
+   "i": 44,
+   "say_en": "write. to put words on paper. down. onto paper.",
+   "say_ko": "단어를 나눠 볼게. write. 쓰다. down. 종이 위에.",
+   "pad": false,
+   "entry": 148
+  },
+  {
+   "i": 45,
+   "say_en": "to put words on paper so that you do not forget them",
+   "say_ko": "jot down = 급히 간단히 적다. 분리 가능: write it down",
+   "pad": false,
+   "entry": 148
+  },
+  {
+   "i": 46,
+   "say_en": "erase",
+   "say_ko": "반대말. 지우다.",
+   "pad": false,
+   "entry": 148
+  },
+  {
+   "i": 47,
+   "say_en": "Let me write down your number.",
+   "say_ko": "네 번호를 적어 둘게.",
+   "pad": true,
+   "entry": 148
+  },
+  {
+   "i": 48,
+   "say_en": "Write it down before you forget.",
+   "say_ko": "잊기 전에 적어 둬.",
+   "pad": true,
+   "entry": 148
+  },
+  {
+   "i": 49,
+   "say_en": "go over",
+   "say_ko": "서류를 처음부터 끝까지 훑어봄, 검토하다, 다시 살펴보다",
+   "pad": false,
+   "entry": 149
+  },
+  {
+   "i": 50,
+   "say_en": "go. to move. over. from top to bottom.",
+   "say_ko": "단어를 나눠 볼게. go. 가다. over. 처음부터 끝까지 훑어.",
+   "pad": false,
+   "entry": 149
+  },
+  {
+   "i": 51,
+   "say_en": "to check something carefully from start to end (also review)",
+   "say_ko": "시험 전 복습이나 서류 점검에 많이 써. 분리 불가: go over it",
+   "pad": false,
+   "entry": 149
+  },
+  {
+   "i": 52,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. go through, 꼼꼼히 살펴봄 (거의 같음)",
+   "pad": false,
+   "entry": 149
+  },
+  {
+   "i": 53,
+   "say_en": "Let's go over the checklist together.",
+   "say_ko": "점검표를 같이 훑어보자.",
+   "pad": true,
+   "entry": 149
+  },
+  {
+   "i": 54,
+   "say_en": "I went over my notes before the test.",
+   "say_ko": "시험 전에 노트를 복습했어.",
+   "pad": true,
+   "entry": 149
+  },
+  {
+   "i": 55,
+   "say_en": "look back (on)",
+   "say_ko": "걸어온 길을 뒤돌아봄, 과거를 돌아보다, 회상하다",
+   "pad": false,
+   "entry": 150
+  },
+  {
+   "i": 56,
+   "say_en": "look. to turn your eyes toward something. back. to the past.",
+   "say_ko": "단어를 나눠 볼게. look. 보다. back. 지나온 뒤쪽.",
+   "pad": false,
+   "entry": 150
+  },
+  {
+   "i": 57,
+   "say_en": "to think about the past",
+   "say_ko": "look back on + 과거의 일. 분리 불가: look back on it",
+   "pad": false,
+   "entry": 150
+  },
+  {
+   "i": 58,
+   "say_en": "look forward to",
+   "say_ko": "반대말. 기대하다.",
+   "pad": false,
+   "entry": 150
+  },
+  {
+   "i": 59,
+   "say_en": "We'll look back on this and laugh someday.",
+   "say_ko": "언젠가 이걸 돌아보며 웃을 날이 올 거야.",
+   "pad": true,
+   "entry": 150
+  },
+  {
+   "i": 60,
+   "say_en": "When I look back, I was lucky.",
+   "say_ko": "돌아보면 난 운이 좋았어.",
+   "pad": true,
+   "entry": 150
+  }
+ ],
+ "d16": [
+  {
+   "i": 0,
+   "say_en": "take over",
+   "say_ko": "다른 사람 자리를 건너받아 이어받음, 인수하다, 이어받다",
+   "pad": false,
+   "entry": 151
+  },
+  {
+   "i": 1,
+   "say_en": "take. to get hold of. over. to the other side.",
+   "say_ko": "단어를 나눠 볼게. take. 잡아 가져가다. over. 건너편으로.",
+   "pad": false,
+   "entry": 151
+  },
+  {
+   "i": 2,
+   "say_en": "to start being in charge of something that someone else did",
+   "say_ko": "일·운전·회사를 넘겨받을 때 써. 분리 가능: take it over",
+   "pad": false,
+   "entry": 151
+  },
+  {
+   "i": 3,
+   "say_en": "hand over",
+   "say_ko": "반대말. 넘겨주다.",
+   "pad": false,
+   "entry": 151
+  },
+  {
+   "i": 4,
+   "say_en": "Who will take over when the boss retires?",
+   "say_ko": "사장님이 은퇴하시면 누가 이어받아?",
+   "pad": true,
+   "entry": 151
+  },
+  {
+   "i": 5,
+   "say_en": "I'll take over the driving.",
+   "say_ko": "내가 운전을 이어받을게.",
+   "pad": true,
+   "entry": 151
+  },
+  {
+   "i": 6,
+   "say_en": "step up",
+   "say_ko": "책임을 지고 한 계단 위로 올라섬, 나서서 맡다",
+   "pad": false,
+   "entry": 152
+  },
+  {
+   "i": 7,
+   "say_en": "step. to move one foot. up. higher.",
+   "say_ko": "단어를 나눠 볼게. step. 발을 내딛다. up. 한 단계 위로.",
+   "pad": false,
+   "entry": 152
+  },
+  {
+   "i": 8,
+   "say_en": "to take more responsibility when it is needed",
+   "say_ko": "필요할 때 나서서 앞장서는 좋은 의미야. 분리 불가",
+   "pad": false,
+   "entry": 152
+  },
+  {
+   "i": 9,
+   "say_en": "step down",
+   "say_ko": "반대말. 물러나다.",
+   "pad": false,
+   "entry": 152
+  },
+  {
+   "i": 10,
+   "say_en": "Someone needs to step up and lead the team.",
+   "say_ko": "누군가 나서서 팀을 이끌어야 해.",
+   "pad": true,
+   "entry": 152
+  },
+  {
+   "i": 11,
+   "say_en": "She stepped up when the team needed her.",
+   "say_ko": "팀이 필요로 할 때 그녀가 나섰어.",
+   "pad": true,
+   "entry": 152
+  },
+  {
+   "i": 12,
+   "say_en": "step down",
+   "say_ko": "높은 자리에서 아래로 내려옴, (직책에서) 물러나다",
+   "pad": false,
+   "entry": 153
+  },
+  {
+   "i": 13,
+   "say_en": "step. to move one foot. down. lower.",
+   "say_ko": "단어를 나눠 볼게. step. 발을 내딛다. down. 아래로.",
+   "pad": false,
+   "entry": 153
+  },
+  {
+   "i": 14,
+   "say_en": "to leave an important job or position",
+   "say_ko": "스스로 자리에서 물러날 때 써. 분리 불가",
+   "pad": false,
+   "entry": 153
+  },
+  {
+   "i": 15,
+   "say_en": "step up",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 153
+  },
+  {
+   "i": 16,
+   "say_en": "The CEO will step down next month.",
+   "say_ko": "CEO가 다음 달에 물러날 거야.",
+   "pad": true,
+   "entry": 153
+  },
+  {
+   "i": 17,
+   "say_en": "He stepped down after the scandal.",
+   "say_ko": "그는 스캔들 후에 물러났어.",
+   "pad": true,
+   "entry": 153
+  },
+  {
+   "i": 18,
+   "say_en": "fill in (for)",
+   "say_ko": "비어 있는 자리 안으로 들어가 메움, 대신 일하다, (정보를) 알려 주다",
+   "pad": false,
+   "entry": 154
+  },
+  {
+   "i": 19,
+   "say_en": "fill. to make full. in. into an empty place.",
+   "say_ko": "단어를 나눠 볼게. fill. 채우다. in. 빈자리 안으로.",
+   "pad": false,
+   "entry": 154
+  },
+  {
+   "i": 20,
+   "say_en": "to do someone's job for a short time. to give someone the information they missed",
+   "say_ko": "fill me in = 내가 놓친 내용 좀 알려 줘. 분리 가능: fill in for me / fill me in",
+   "pad": false,
+   "entry": 154
+  },
+  {
+   "i": 21,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. fill out, 서류를 씀. fill up, 가득 채움",
+   "pad": false,
+   "entry": 154
+  },
+  {
+   "i": 22,
+   "say_en": "Can you fill in for me tomorrow?",
+   "say_ko": "내일 내 대신 좀 맡아 줄래?",
+   "pad": true,
+   "entry": 154
+  },
+  {
+   "i": 23,
+   "say_en": "Fill me in on what happened.",
+   "say_ko": "무슨 일이었는지 알려 줘.",
+   "pad": true,
+   "entry": 154
+  },
+  {
+   "i": 24,
+   "say_en": "hand over",
+   "say_ko": "내가 쥐고 있던 것을 경계를 넘어 상대 쪽으로 넘겨줌, 넘겨주다, 인계하다",
+   "pad": false,
+   "entry": 155
+  },
+  {
+   "i": 25,
+   "say_en": "hand. to give with your hand. over. across to someone.",
+   "say_ko": "단어를 나눠 볼게. hand. 손으로 건네다. over. 상대 쪽으로 넘겨서.",
+   "pad": false,
+   "entry": 155
+  },
+  {
+   "i": 26,
+   "say_en": "to give something or responsibility to another person",
+   "say_ko": "권한·책임을 넘길 때도 써. 분리 가능: hand it over",
+   "pad": false,
+   "entry": 155
+  },
+  {
+   "i": 27,
+   "say_en": "take over",
+   "say_ko": "반대말. 넘겨받다.",
+   "pad": false,
+   "entry": 155
+  },
+  {
+   "i": 28,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. hand in, 제출",
+   "pad": false,
+   "entry": 155
+  },
+  {
+   "i": 29,
+   "say_en": "Please hand over the keys when you leave.",
+   "say_ko": "떠나실 때 열쇠를 인계해 주세요.",
+   "pad": true,
+   "entry": 155
+  },
+  {
+   "i": 30,
+   "say_en": "He handed over the project to me.",
+   "say_ko": "그가 그 프로젝트를 나에게 넘겼어.",
+   "pad": true,
+   "entry": 155
+  },
+  {
+   "i": 31,
+   "say_en": "bring in",
+   "say_ko": "외부의 사람·수익을 안으로 끌어들임, 영입하다, (수입을) 벌어들이다",
+   "pad": false,
+   "entry": 156
+  },
+  {
+   "i": 32,
+   "say_en": "bring. to carry something to a place. in. into a place or group.",
+   "say_ko": "단어를 나눠 볼게. bring. 가져오다. in. 조직 안으로.",
+   "pad": false,
+   "entry": 156
+  },
+  {
+   "i": 33,
+   "say_en": "to bring someone into a group. to earn money",
+   "say_ko": "bring in a consultant = 컨설턴트를 영입하다. 분리 가능: bring them in",
+   "pad": false,
+   "entry": 156
+  },
+  {
+   "i": 34,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. bring out, 밖으로 꺼내 보임. bring in, 안으로 들임",
+   "pad": false,
+   "entry": 156
+  },
+  {
+   "i": 35,
+   "say_en": "We brought in an outside expert.",
+   "say_ko": "우리는 외부 전문가를 영입했어.",
+   "pad": true,
+   "entry": 156
+  },
+  {
+   "i": 36,
+   "say_en": "The shop brings in $500 a day.",
+   "say_ko": "그 가게는 하루에 500달러를 벌어.",
+   "pad": true,
+   "entry": 156
+  },
+  {
+   "i": 37,
+   "say_en": "take on",
+   "say_ko": "새로운 일을 내 어깨 위에 얹어 맡음, (일·책임을) 맡다, 고용하다",
+   "pad": false,
+   "entry": 157
+  },
+  {
+   "i": 38,
+   "say_en": "take. to accept. on. onto yourself.",
+   "say_ko": "단어를 나눠 볼게. take. 받아들이다. on. 내 어깨 위로.",
+   "pad": false,
+   "entry": 157
+  },
+  {
+   "i": 39,
+   "say_en": "to accept a job or responsibility. to hire someone",
+   "say_ko": "I can't take on any more work. = 더는 일을 못 맡아. 분리 가능: take it on",
+   "pad": false,
+   "entry": 157
+  },
+  {
+   "i": 40,
+   "say_en": "turn down",
+   "say_ko": "반대말. 거절하다.",
+   "pad": false,
+   "entry": 157
+  },
+  {
+   "i": 41,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. take over, 이어받음. take on, 새로 맡음",
+   "pad": false,
+   "entry": 157
+  },
+  {
+   "i": 42,
+   "say_en": "She took on a new project.",
+   "say_ko": "그녀는 새 프로젝트를 맡았어.",
+   "pad": true,
+   "entry": 157
+  },
+  {
+   "i": 43,
+   "say_en": "I can't take on any more work.",
+   "say_ko": "더는 일을 맡을 수 없어.",
+   "pad": true,
+   "entry": 157
+  },
+  {
+   "i": 44,
+   "say_en": "take up",
+   "say_ko": "새로운 것을 집어 들어 시작함, (취미를) 시작하다, (공간·시간을) 차지하다",
+   "pad": false,
+   "entry": 158
+  },
+  {
+   "i": 45,
+   "say_en": "take. to get hold of. up. to begin.",
+   "say_ko": "단어를 나눠 볼게. take. 잡다. up. 시작해 위로.",
+   "pad": false,
+   "entry": 158
+  },
+  {
+   "i": 46,
+   "say_en": "to start doing a hobby or activity. to use space or time",
+   "say_ko": "take up a hobby = 취미를 시작하다. 분리 가능: take it up",
+   "pad": false,
+   "entry": 158
+  },
+  {
+   "i": 47,
+   "say_en": "give up",
+   "say_ko": "반대말. 그만두다.",
+   "pad": false,
+   "entry": 158
+  },
+  {
+   "i": 48,
+   "say_en": "I took up golf last year.",
+   "say_ko": "작년에 골프를 시작했어.",
+   "pad": true,
+   "entry": 158
+  },
+  {
+   "i": 49,
+   "say_en": "This sofa takes up too much space.",
+   "say_ko": "이 소파는 공간을 너무 많이 차지해.",
+   "pad": true,
+   "entry": 158
+  },
+  {
+   "i": 50,
+   "say_en": "take part in",
+   "say_ko": "전체의 한 조각을 맡아 그 안에 들어감, 참가하다",
+   "pad": false,
+   "entry": 159
+  },
+  {
+   "i": 51,
+   "say_en": "take. to get hold of. part. a piece. in. inside.",
+   "say_ko": "단어를 나눠 볼게. take. 잡다. part. 한 조각. in. ~ 안에서.",
+   "pad": false,
+   "entry": 159
+  },
+  {
+   "i": 52,
+   "say_en": "to join an activity or event with others",
+   "say_ko": "join과 비슷하지만 '한몫 거든다'는 느낌이야. 분리 불가",
+   "pad": false,
+   "entry": 159
+  },
+  {
+   "i": 53,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. join, 가입하거나 합류",
+   "pad": false,
+   "entry": 159
+  },
+  {
+   "i": 54,
+   "say_en": "Everyone can take part in the game.",
+   "say_ko": "누구나 게임에 참여할 수 있어.",
+   "pad": true,
+   "entry": 159
+  },
+  {
+   "i": 55,
+   "say_en": "I took part in the meeting.",
+   "say_ko": "나는 회의에 참석했어.",
+   "pad": true,
+   "entry": 159
+  },
+  {
+   "i": 56,
+   "say_en": "work on",
+   "say_ko": "어떤 일에 계속 손을 대고 노력함, ~에 공들이다, ~을 작업하다",
+   "pad": false,
+   "entry": 160
+  },
+  {
+   "i": 57,
+   "say_en": "work. to do something with effort. on. continuing on top of something.",
+   "say_ko": "단어를 나눠 볼게. work. 애써서 하다. on. ~ 위에서 계속.",
+   "pad": false,
+   "entry": 160
+  },
+  {
+   "i": 58,
+   "say_en": "to spend time trying to make something better or finish it",
+   "say_ko": "I'm working on it. = 지금 하는 중이야. 분리 불가: work on it",
+   "pad": false,
+   "entry": 160
+  },
+  {
+   "i": 59,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. work out, 해결하다",
+   "pad": false,
+   "entry": 160
+  },
+  {
+   "i": 60,
+   "say_en": "I'm working on my English.",
+   "say_ko": "나는 영어를 열심히 공부하고 있어.",
+   "pad": true,
+   "entry": 160
+  },
+  {
+   "i": 61,
+   "say_en": "She's working on a new project.",
+   "say_ko": "그녀는 새 프로젝트를 작업 중이야.",
+   "pad": true,
+   "entry": 160
+  }
+ ],
+ "d17": [
+  {
+   "i": 0,
+   "say_en": "go on",
+   "say_ko": "멈춤 없이 트랙 위를 계속 감, 계속하다, (일이) 벌어지다",
+   "pad": false,
+   "entry": 161
+  },
+  {
+   "i": 1,
+   "say_en": "go. to move. on. continuing.",
+   "say_ko": "단어를 나눠 볼게. go. 가다. on. 끊기지 않고 계속.",
+   "pad": false,
+   "entry": 161
+  },
+  {
+   "i": 2,
+   "say_en": "to continue. to happen",
+   "say_ko": "What's going on? = 무슨 일이야? 분리 불가",
+   "pad": false,
+   "entry": 161
+  },
+  {
+   "i": 3,
+   "say_en": "stop",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 161
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. carry on, 이어서 계속",
+   "pad": false,
+   "entry": 161
+  },
+  {
+   "i": 5,
+   "say_en": "Please go on. I'm listening.",
+   "say_ko": "계속 말씀하세요. 듣고 있어요.",
+   "pad": true,
+   "entry": 161
+  },
+  {
+   "i": 6,
+   "say_en": "What's going on?",
+   "say_ko": "무슨 일이야?",
+   "pad": true,
+   "entry": 161
+  },
+  {
+   "i": 7,
+   "say_en": "carry through",
+   "say_ko": "시작한 계획을 중간에 꺾이지 않고 끝까지 밀고 나감, 끝까지 해내다",
+   "pad": false,
+   "entry": 162
+  },
+  {
+   "i": 8,
+   "say_en": "carry. to take something with you. through. from start to end.",
+   "say_ko": "단어를 나눠 볼게. carry. 나르다. through. 끝까지 관통해.",
+   "pad": false,
+   "entry": 162
+  },
+  {
+   "i": 9,
+   "say_en": "to complete a plan or promise to the end",
+   "say_ko": "어려워도 끝까지 완수할 때 써. 분리 가능: carry it through",
+   "pad": false,
+   "entry": 162
+  },
+  {
+   "i": 10,
+   "say_en": "back out",
+   "say_ko": "반대말. 발 빼다.",
+   "pad": false,
+   "entry": 162
+  },
+  {
+   "i": 11,
+   "say_en": "It's a tough plan, but we can carry it through.",
+   "say_ko": "힘든 계획이지만 끝까지 해낼 수 있어.",
+   "pad": true,
+   "entry": 162
+  },
+  {
+   "i": 12,
+   "say_en": "She carried through her promise.",
+   "say_ko": "그녀는 약속을 끝까지 지켰어.",
+   "pad": true,
+   "entry": 162
+  },
+  {
+   "i": 13,
+   "say_en": "pull off",
+   "say_ko": "불가능해 보이던 일을 힘껏 당겨 성공함, 해내다",
+   "pad": false,
+   "entry": 163
+  },
+  {
+   "i": 14,
+   "say_en": "pull. to move something strongly toward you. off. away from the hard shell.",
+   "say_ko": "단어를 나눠 볼게. pull. 힘껏 당기다. off. 어려운 껍질에서 떼어.",
+   "pad": false,
+   "entry": 163
+  },
+  {
+   "i": 15,
+   "say_en": "to succeed in doing something difficult",
+   "say_ko": "예상 밖의 성공에 써. 분리 가능: pull it off",
+   "pad": false,
+   "entry": 163
+  },
+  {
+   "i": 16,
+   "say_en": "fail",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 163
+  },
+  {
+   "i": 17,
+   "say_en": "Nobody thought he could do it, but he pulled it off.",
+   "say_ko": "아무도 못 할 줄 알았는데 그가 해냈어.",
+   "pad": true,
+   "entry": 163
+  },
+  {
+   "i": 18,
+   "say_en": "Can you pull it off?",
+   "say_ko": "해낼 수 있겠어?",
+   "pad": true,
+   "entry": 163
+  },
+  {
+   "i": 19,
+   "say_en": "pay off",
+   "say_ko": "빚을 다 갚거나 고생이 보상으로 돌아옴, 결실을 맺다, (빚을) 다 갚다",
+   "pad": false,
+   "entry": 164
+  },
+  {
+   "i": 20,
+   "say_en": "pay. to give money. off. completely finished.",
+   "say_ko": "단어를 나눠 볼게. pay. 값을 치르다. off. 완전히 털어내.",
+   "pad": false,
+   "entry": 164
+  },
+  {
+   "i": 21,
+   "say_en": "to bring good results after hard work. to pay all the money you owe",
+   "say_ko": "hard work pays off = 노력은 결실을 맺는다. 분리 가능: pay it off",
+   "pad": false,
+   "entry": 164
+  },
+  {
+   "i": 22,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. pay for, 값을 치름. pay off, 다 갚음, 결실을 맺음",
+   "pad": false,
+   "entry": 164
+  },
+  {
+   "i": 23,
+   "say_en": "All your hard work will pay off soon.",
+   "say_ko": "네 모든 노력이 곧 결실을 맺을 거야.",
+   "pad": true,
+   "entry": 164
+  },
+  {
+   "i": 24,
+   "say_en": "I finally paid off my loan.",
+   "say_ko": "드디어 대출을 다 갚았어.",
+   "pad": true,
+   "entry": 164
+  },
+  {
+   "i": 25,
+   "say_en": "back out (of)",
+   "say_ko": "약속의 원 안에서 뒷걸음질로 슬그머니 빠짐, (약속에서) 발을 빼다",
+   "pad": false,
+   "entry": 165
+  },
+  {
+   "i": 26,
+   "say_en": "back. backward. out. outside the circle.",
+   "say_ko": "단어를 나눠 볼게. back. 뒤로. out. 원 바깥으로.",
+   "pad": false,
+   "entry": 165
+  },
+  {
+   "i": 27,
+   "say_en": "to decide not to do something you promised to do",
+   "say_ko": "뒤늦게 약속을 어길 때 써. 분리 불가",
+   "pad": false,
+   "entry": 165
+  },
+  {
+   "i": 28,
+   "say_en": "carry through",
+   "say_ko": "반대말. 끝까지 해냄.",
+   "pad": false,
+   "entry": 165
+  },
+  {
+   "i": 29,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. drop out, 중도 포기",
+   "pad": false,
+   "entry": 165
+  },
+  {
+   "i": 30,
+   "say_en": "You promised to help. Don't back out now.",
+   "say_ko": "돕기로 약속했잖아. 이제 와서 발 빼지 마.",
+   "pad": true,
+   "entry": 165
+  },
+  {
+   "i": 31,
+   "say_en": "He backed out of the deal.",
+   "say_ko": "그는 거래에서 발을 뺐어.",
+   "pad": true,
+   "entry": 165
+  },
+  {
+   "i": 32,
+   "say_en": "drop out (of)",
+   "say_ko": "달리던 트랙에서 중간에 떨어져 나옴, 중도 포기하다, 중퇴하다",
+   "pad": false,
+   "entry": 166
+  },
+  {
+   "i": 33,
+   "say_en": "drop. to fall. out. outside the group.",
+   "say_ko": "단어를 나눠 볼게. drop. 뚝 떨어지다. out. 대열 바깥으로.",
+   "pad": false,
+   "entry": 166
+  },
+  {
+   "i": 34,
+   "say_en": "to leave school, a race, or a group before you finish",
+   "say_ko": "drop out of college = 대학을 중퇴하다. 분리 불가",
+   "pad": false,
+   "entry": 166
+  },
+  {
+   "i": 35,
+   "say_en": "stay in",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 166
+  },
+  {
+   "i": 36,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. back out, 약속에서 발 뺌",
+   "pad": false,
+   "entry": 166
+  },
+  {
+   "i": 37,
+   "say_en": "He dropped out of college to start a business.",
+   "say_ko": "그는 사업을 시작하려고 대학을 중퇴했어.",
+   "pad": true,
+   "entry": 166
+  },
+  {
+   "i": 38,
+   "say_en": "She dropped out of the race.",
+   "say_ko": "그녀는 경주에서 중도 포기했어.",
+   "pad": true,
+   "entry": 166
+  },
+  {
+   "i": 39,
+   "say_en": "give in",
+   "say_ko": "버티던 벽이 압력에 안으로 무너짐, 굴복하다, 항복하다",
+   "pad": false,
+   "entry": 167
+  },
+  {
+   "i": 40,
+   "say_en": "give. to hand over. in. into the pressure.",
+   "say_ko": "단어를 나눠 볼게. give. 내주다. in. 압력 안으로.",
+   "pad": false,
+   "entry": 167
+  },
+  {
+   "i": 41,
+   "say_en": "to stop fighting and agree to what someone wants",
+   "say_ko": "유혹에 못 이길 때도 써. 분리 불가",
+   "pad": false,
+   "entry": 167
+  },
+  {
+   "i": 42,
+   "say_en": "hold out",
+   "say_ko": "반대말. 끝까지 버티다.",
+   "pad": false,
+   "entry": 167
+  },
+  {
+   "i": 43,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. give up, 포기",
+   "pad": false,
+   "entry": 167
+  },
+  {
+   "i": 44,
+   "say_en": "I finally gave in and ate the cake.",
+   "say_ko": "결국 못 참고 케이크를 먹어 버렸어.",
+   "pad": true,
+   "entry": 167
+  },
+  {
+   "i": 45,
+   "say_en": "He never gives in.",
+   "say_ko": "그는 절대 굴복하지 않아.",
+   "pad": true,
+   "entry": 167
+  },
+  {
+   "i": 46,
+   "say_en": "sum up",
+   "say_ko": "흩어진 내용을 하나의 합계로 모음, 요약하다",
+   "pad": false,
+   "entry": 168
+  },
+  {
+   "i": 47,
+   "say_en": "sum. the total. up. to the top, completely.",
+   "say_ko": "단어를 나눠 볼게. sum. 합계. up. 맨 위까지.",
+   "pad": false,
+   "entry": 168
+  },
+  {
+   "i": 48,
+   "say_en": "to say the main points in a short way",
+   "say_ko": "To sum up,... = 요약하자면,... 분리 가능: sum it up",
+   "pad": false,
+   "entry": 168
+  },
+  {
+   "i": 49,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. wrap up, 일을 마무리함",
+   "pad": false,
+   "entry": 168
+  },
+  {
+   "i": 50,
+   "say_en": "Can you sum up the story?",
+   "say_ko": "그 이야기를 요약해 줄래?",
+   "pad": true,
+   "entry": 168
+  },
+  {
+   "i": 51,
+   "say_en": "To sum up, we need more time.",
+   "say_ko": "요약하면, 우리는 시간이 더 필요해.",
+   "pad": true,
+   "entry": 168
+  },
+  {
+   "i": 52,
+   "say_en": "get through",
+   "say_ko": "어려운 구간을 끝까지 뚫고 나감, 끝내다, 견뎌 내다, (전화가) 연결되다",
+   "pad": false,
+   "entry": 169
+  },
+  {
+   "i": 53,
+   "say_en": "get. to reach. through. from one end to the other.",
+   "say_ko": "단어를 나눠 볼게. get. 도달하다. through. 한쪽 끝에서 반대쪽 끝까지.",
+   "pad": false,
+   "entry": 169
+  },
+  {
+   "i": 54,
+   "say_en": "to finish something hard. to reach someone by phone",
+   "say_ko": "I couldn't get through to him. = 그와 통화가 안 됐어. 분리 불가: get through it",
+   "pad": false,
+   "entry": 169
+  },
+  {
+   "i": 55,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. go through, 겪는 과정",
+   "pad": false,
+   "entry": 169
+  },
+  {
+   "i": 56,
+   "say_en": "I can't wait to get through this week.",
+   "say_ko": "이번 주를 빨리 끝내고 싶어.",
+   "pad": true,
+   "entry": 169
+  },
+  {
+   "i": 57,
+   "say_en": "I couldn't get through to him.",
+   "say_ko": "그와 통화가 안 됐어.",
+   "pad": true,
+   "entry": 169
+  },
+  {
+   "i": 58,
+   "say_en": "brush up (on)",
+   "say_ko": "먼지 쌓인 실력을 솔로 털어 다시 반짝이게 함, (실력을) 다시 갈고닦다",
+   "pad": false,
+   "entry": 170
+  },
+  {
+   "i": 59,
+   "say_en": "brush. to clean with a brush. up. to make bright again.",
+   "say_ko": "단어를 나눠 볼게. brush. 솔로 털다. up. 다시 반짝이게.",
+   "pad": false,
+   "entry": 170
+  },
+  {
+   "i": 60,
+   "say_en": "to practice something to make your skill better again",
+   "say_ko": "한동안 안 쓴 실력을 되살릴 때 써. 분리 불가: brush up on it",
+   "pad": false,
+   "entry": 170
+  },
+  {
+   "i": 61,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. catch up, 뒤처진 걸 따라잡음. brush up, 녹슨 실력을 되살림",
+   "pad": false,
+   "entry": 170
+  },
+  {
+   "i": 62,
+   "say_en": "I want to brush up on my Chinese before the trip.",
+   "say_ko": "여행 전에 중국어를 다시 다듬고 싶어.",
+   "pad": true,
+   "entry": 170
+  },
+  {
+   "i": 63,
+   "say_en": "She brushed up on her math.",
+   "say_ko": "그녀는 수학 실력을 다시 다졌어.",
+   "pad": true,
+   "entry": 170
+  }
+ ],
+ "d18": [
+  {
+   "i": 0,
+   "say_en": "hang up (on)",
+   "say_ko": "수화기를 전화기 고리 위에 걸어 올림, 전화를 끊다",
+   "pad": false,
+   "entry": 171
+  },
+  {
+   "i": 1,
+   "say_en": "hang. to put on a hook. up. high, on the hook.",
+   "say_ko": "단어를 나눠 볼게. hang. 걸다. up. 고리 위에.",
+   "pad": false,
+   "entry": 171
+  },
+  {
+   "i": 2,
+   "say_en": "to end a phone call",
+   "say_ko": "hang up on someone = 상대 말 도중에 일방적으로 끊다. 분리 불가: hang up on him",
+   "pad": false,
+   "entry": 171
+  },
+  {
+   "i": 3,
+   "say_en": "pick up the phone",
+   "say_ko": "반대말. 전화를 받다.",
+   "pad": false,
+   "entry": 171
+  },
+  {
+   "i": 4,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. cut off, 신호 때문에 끊김",
+   "pad": false,
+   "entry": 171
+  },
+  {
+   "i": 5,
+   "say_en": "Don't hang up on me!",
+   "say_ko": "내 말 안 끝났는데 끊지 마!",
+   "pad": true,
+   "entry": 171
+  },
+  {
+   "i": 6,
+   "say_en": "She hung up and started to cry.",
+   "say_ko": "그녀는 전화를 끊고 울기 시작했어.",
+   "pad": true,
+   "entry": 171
+  },
+  {
+   "i": 7,
+   "say_en": "call back",
+   "say_ko": "걸려 온 전화에 다시 되돌려 검, 다시 전화하다",
+   "pad": false,
+   "entry": 172
+  },
+  {
+   "i": 8,
+   "say_en": "call. to phone someone. back. in return, again.",
+   "say_ko": "단어를 나눠 볼게. call. 전화하다. back. 되돌려서.",
+   "pad": false,
+   "entry": 172
+  },
+  {
+   "i": 9,
+   "say_en": "to phone someone again, or after they called you",
+   "say_ko": "지금 통화 못 할 때 I'll call you back. 분리 가능: call me back",
+   "pad": false,
+   "entry": 172
+  },
+  {
+   "i": 10,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. hang up, 통화를 끊음",
+   "pad": false,
+   "entry": 172
+  },
+  {
+   "i": 11,
+   "say_en": "Can you call me back later?",
+   "say_ko": "나중에 다시 전화해 줄래?",
+   "pad": true,
+   "entry": 172
+  },
+  {
+   "i": 12,
+   "say_en": "I'll call you back in ten minutes.",
+   "say_ko": "10분 뒤에 다시 전화할게.",
+   "pad": true,
+   "entry": 172
+  },
+  {
+   "i": 13,
+   "say_en": "cut off",
+   "say_ko": "이어진 선을 싹둑 잘라 끊음, 끊다, 차단하다",
+   "pad": false,
+   "entry": 173
+  },
+  {
+   "i": 14,
+   "say_en": "cut. to divide with a knife. off. disconnected.",
+   "say_ko": "단어를 나눠 볼게. cut. 자르다. off. 연결선을 끊어 분리.",
+   "pad": false,
+   "entry": 173
+  },
+  {
+   "i": 15,
+   "say_en": "to stop the connection or supply of something. to stop someone from speaking",
+   "say_ko": "got cut off = 통화가 갑자기 끊겼다. 분리 가능: cut it off",
+   "pad": false,
+   "entry": 173
+  },
+  {
+   "i": 16,
+   "say_en": "connect",
+   "say_ko": "반대말. 연결하다.",
+   "pad": false,
+   "entry": 173
+  },
+  {
+   "i": 17,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. hang up, 내가 끊음. cut off, 저절로 끊김",
+   "pad": false,
+   "entry": 173
+  },
+  {
+   "i": 18,
+   "say_en": "Sorry, we got cut off because of a bad signal.",
+   "say_ko": "미안, 신호가 안 좋아서 끊겼어.",
+   "pad": true,
+   "entry": 173
+  },
+  {
+   "i": 19,
+   "say_en": "They cut off the electricity.",
+   "say_ko": "전기가 끊겼어.",
+   "pad": true,
+   "entry": 173
+  },
+  {
+   "i": 20,
+   "say_en": "put through",
+   "say_ko": "걸려 온 전화를 담당자에게까지 통과시킴, 전화를 연결해 주다",
+   "pad": false,
+   "entry": 174
+  },
+  {
+   "i": 21,
+   "say_en": "put. to place, to connect. through. from one end to the other.",
+   "say_ko": "단어를 나눠 볼게. put. 연결해 놓다. through. 전화선을 관통해.",
+   "pad": false,
+   "entry": 174
+  },
+  {
+   "i": 22,
+   "say_en": "to connect a caller to another person",
+   "say_ko": "사무실 전화에서 자주 쓰는 말이야. 분리 가능: put me through",
+   "pad": false,
+   "entry": 174
+  },
+  {
+   "i": 23,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. get through, 전화가 연결됨. put through, 남을 연결해 줌",
+   "pad": false,
+   "entry": 174
+  },
+  {
+   "i": 24,
+   "say_en": "Hold on. I'll put you through to the manager.",
+   "say_ko": "잠시만요, 매니저님께 연결해 드릴게요.",
+   "pad": true,
+   "entry": 174
+  },
+  {
+   "i": 25,
+   "say_en": "Can you put me through to Mr. Kim?",
+   "say_ko": "김 선생님 좀 연결해 주시겠어요?",
+   "pad": true,
+   "entry": 174
+  },
+  {
+   "i": 26,
+   "say_en": "log in / log out",
+   "say_ko": "기록을 남기며 계정 안으로 들어가거나(in) 나옴(out), 로그인, 로그아웃",
+   "pad": false,
+   "entry": 175
+  },
+  {
+   "i": 27,
+   "say_en": "log. a record. in / out. into, out of the system.",
+   "say_ko": "단어를 나눠 볼게. log. 기록. in / out. 시스템 안으로 / 밖으로.",
+   "pad": false,
+   "entry": 175
+  },
+  {
+   "i": 28,
+   "say_en": "to enter or leave a computer account",
+   "say_ko": "sign in / sign out과 같은 뜻이야. 분리 불가",
+   "pad": false,
+   "entry": 175
+  },
+  {
+   "i": 29,
+   "say_en": "in ↔ out",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 175
+  },
+  {
+   "i": 30,
+   "say_en": "Always log out when you use a public computer.",
+   "say_ko": "공용 컴퓨터는 꼭 로그아웃해.",
+   "pad": true,
+   "entry": 175
+  },
+  {
+   "i": 31,
+   "say_en": "I can't log in to my account.",
+   "say_ko": "내 계정에 로그인이 안 돼.",
+   "pad": true,
+   "entry": 175
+  },
+  {
+   "i": 32,
+   "say_en": "roll out",
+   "say_ko": "말려 있던 카펫을 펴서 세상에 공개함, (신제품·서비스를) 공식 출시하다",
+   "pad": false,
+   "entry": 176
+  },
+  {
+   "i": 33,
+   "say_en": "roll. to move like a wheel. out. out to the public.",
+   "say_ko": "단어를 나눠 볼게. roll. 굴리다. out. 세상 바깥으로.",
+   "pad": false,
+   "entry": 176
+  },
+  {
+   "i": 34,
+   "say_en": "to start to offer a new product or service to the public",
+   "say_ko": "조금씩 단계적으로 내놓는 느낌이야. 분리 가능: roll it out",
+   "pad": false,
+   "entry": 176
+  },
+  {
+   "i": 35,
+   "say_en": "phase out",
+   "say_ko": "반대말. 단계적으로 없애다.",
+   "pad": false,
+   "entry": 176
+  },
+  {
+   "i": 36,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. come out, 나오다",
+   "pad": false,
+   "entry": 176
+  },
+  {
+   "i": 37,
+   "say_en": "They plan to roll out the new service next spring.",
+   "say_ko": "그들은 내년 봄에 새 서비스를 출시할 계획이야.",
+   "pad": true,
+   "entry": 176
+  },
+  {
+   "i": 38,
+   "say_en": "The company rolled out a new app.",
+   "say_ko": "그 회사는 새 앱을 출시했어.",
+   "pad": true,
+   "entry": 176
+  },
+  {
+   "i": 39,
+   "say_en": "come on",
+   "say_ko": "상대를 내 쪽으로, 앞으로 밀어 부름, 어서, 제발, 힘내",
+   "pad": false,
+   "entry": 177
+  },
+  {
+   "i": 40,
+   "say_en": "come. to move toward the speaker. on. continuing, going forward.",
+   "say_ko": "단어를 나눠 볼게. come. 오다. on. 계속 앞으로.",
+   "pad": false,
+   "entry": 177
+  },
+  {
+   "i": 41,
+   "say_en": "used to say 'hurry up', 'please', or 'you can do it'",
+   "say_ko": "상황에 따라 재촉·부탁·응원 모두 돼. 억양으로 구분해. 분리 불가",
+   "pad": false,
+   "entry": 177
+  },
+  {
+   "i": 42,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. go on, 계속하다. come on, 어서, 힘내",
+   "pad": false,
+   "entry": 177
+  },
+  {
+   "i": 43,
+   "say_en": "Come on! We're going to be late.",
+   "say_ko": "어서! 우리 늦겠어.",
+   "pad": true,
+   "entry": 177
+  },
+  {
+   "i": 44,
+   "say_en": "Come on, you can do it!",
+   "say_ko": "힘내, 넌 할 수 있어!",
+   "pad": true,
+   "entry": 177
+  },
+  {
+   "i": 45,
+   "say_en": "bring out",
+   "say_ko": "안에 있던 것을 밖으로 꺼내 세상에 보여 줌, 끌어내다, 출시하다",
+   "pad": false,
+   "entry": 178
+  },
+  {
+   "i": 46,
+   "say_en": "bring. to carry something to a place. out. into view, to the outside.",
+   "say_ko": "단어를 나눠 볼게. bring. 가져오다. out. 밖으로 드러나게.",
+   "pad": false,
+   "entry": 178
+  },
+  {
+   "i": 47,
+   "say_en": "to make something show more clearly. to launch a product",
+   "say_ko": "맛·재능·특징을 '살려 주다'라는 뜻으로 자주 써. 분리 가능: bring it out",
+   "pad": false,
+   "entry": 178
+  },
+  {
+   "i": 48,
+   "say_en": "cover up",
+   "say_ko": "반대말. 감추다.",
+   "pad": false,
+   "entry": 178
+  },
+  {
+   "i": 49,
+   "say_en": "This sauce really brings out the flavor of the meat.",
+   "say_ko": "이 소스는 고기 맛을 정말 잘 살려 줘.",
+   "pad": true,
+   "entry": 178
+  },
+  {
+   "i": 50,
+   "say_en": "The band is bringing out a new album.",
+   "say_ko": "그 밴드는 새 앨범을 낼 거야.",
+   "pad": true,
+   "entry": 178
+  },
+  {
+   "i": 51,
+   "say_en": "wipe out",
+   "say_ko": "칠판 글씨를 지우개로 싹 지우듯 흔적을 없앰, 싹 쓸어 없애다, 녹초로 만들다",
+   "pad": false,
+   "entry": 179
+  },
+  {
+   "i": 52,
+   "say_en": "wipe. to clean by rubbing. out. completely gone.",
+   "say_ko": "단어를 나눠 볼게. wipe. 닦다. out. 흔적도 없이 바깥으로.",
+   "pad": false,
+   "entry": 179
+  },
+  {
+   "i": 53,
+   "say_en": "to destroy or remove something completely. to make someone very tired",
+   "say_ko": "체력이 완전히 방전됐을 때 I'm wiped out. 분리 가능: wipe it out / wipe me out",
+   "pad": false,
+   "entry": 179
+  },
+  {
+   "i": 54,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. wear out, 닳거나 지침",
+   "pad": false,
+   "entry": 179
+  },
+  {
+   "i": 55,
+   "say_en": "That 5 km run completely wiped me out.",
+   "say_ko": "5km 뛰었더니 체력이 완전히 방전됐어.",
+   "pad": true,
+   "entry": 179
+  },
+  {
+   "i": 56,
+   "say_en": "The storm wiped out the village.",
+   "say_ko": "폭풍이 마을을 쓸어 없앴어.",
+   "pad": true,
+   "entry": 179
+  },
+  {
+   "i": 57,
+   "say_en": "knock out",
+   "say_ko": "세게 쳐서 의식 밖으로 내보냄, 기절시키다, 푹 재우다",
+   "pad": false,
+   "entry": 180
+  },
+  {
+   "i": 58,
+   "say_en": "knock. to hit hard. out. out of consciousness.",
+   "say_ko": "단어를 나눠 볼게. knock. 세게 치다. out. 의식 바깥으로.",
+   "pad": false,
+   "entry": 180
+  },
+  {
+   "i": 59,
+   "say_en": "to make someone lose consciousness or fall asleep",
+   "say_ko": "약이나 피로 때문에 푹 잘 때도 써. 분리 가능: knock him out",
+   "pad": false,
+   "entry": 180
+  },
+  {
+   "i": 60,
+   "say_en": "wake up",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 180
+  },
+  {
+   "i": 61,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. pass out, 내가 스스로 기절함. knock out, 남이 기절시킴",
+   "pad": false,
+   "entry": 180
+  },
+  {
+   "i": 62,
+   "say_en": "The cold medicine knocked me out for ten hours.",
+   "say_ko": "감기약 먹었더니 10시간 동안 기절하듯 잤어.",
+   "pad": true,
+   "entry": 180
+  },
+  {
+   "i": 63,
+   "say_en": "She was knocked out by the punch.",
+   "say_ko": "그녀는 펀치에 기절했어.",
+   "pad": true,
+   "entry": 180
+  }
+ ],
+ "d19": [
+  {
+   "i": 0,
+   "say_en": "talk into / talk out of",
+   "say_ko": "말의 힘으로 상대를 행동 안으로 밀어 넣거나(into) 밖으로 끌어냄(out of), 설득해서 하게 하다, 설득해서 못 하게 하다",
+   "pad": false,
+   "entry": 181
+  },
+  {
+   "i": 1,
+   "say_en": "talk. to speak. into. inside the circle. out of. outside the circle.",
+   "say_ko": "단어를 나눠 볼게. talk. 설득하다, 말하다. into. 원 안으로. out of. 원 밖으로.",
+   "pad": false,
+   "entry": 181
+  },
+  {
+   "i": 2,
+   "say_en": "talk into, also to make someone decide to do something by talking. talk out of, also to make them decide not to",
+   "say_ko": "뒤에는 -ing: talk me into buying it. 분리 가능: talk me into it / talk me out of it",
+   "pad": false,
+   "entry": 181
+  },
+  {
+   "i": 3,
+   "say_en": "into ↔ out of",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 181
+  },
+  {
+   "i": 4,
+   "say_en": "He talked me into joining the freediving club.",
+   "say_ko": "그가 설득해서 프리다이빙 동호회에 가입하게 됐어.",
+   "pad": true,
+   "entry": 181
+  },
+  {
+   "i": 5,
+   "say_en": "Please talk me out of buying it.",
+   "say_ko": "그거 사지 말라고 나 좀 말려 줘.",
+   "pad": true,
+   "entry": 181
+  },
+  {
+   "i": 6,
+   "say_en": "speak up",
+   "say_ko": "웅얼거림의 볼륨을 위로 키움, 더 크게 말하다, 용기 내어 의견을 말하다",
+   "pad": false,
+   "entry": 182
+  },
+  {
+   "i": 7,
+   "say_en": "speak. to say words. up. louder.",
+   "say_ko": "단어를 나눠 볼게. speak. 말하다. up. 목소리를 위로.",
+   "pad": false,
+   "entry": 182
+  },
+  {
+   "i": 8,
+   "say_en": "to talk more loudly. to say what you think",
+   "say_ko": "Could you speak up? = 좀 크게 말씀해 주실래요? 분리 불가",
+   "pad": false,
+   "entry": 182
+  },
+  {
+   "i": 9,
+   "say_en": "keep quiet",
+   "say_ko": "반대말. 조용히 하다.",
+   "pad": false,
+   "entry": 182
+  },
+  {
+   "i": 10,
+   "say_en": "Could you speak up? I can't hear you clearly.",
+   "say_ko": "좀 크게 말씀해 주실래요? 잘 안 들려요.",
+   "pad": true,
+   "entry": 182
+  },
+  {
+   "i": 11,
+   "say_en": "Don't be afraid to speak up.",
+   "say_ko": "용기 내서 말해.",
+   "pad": true,
+   "entry": 182
+  },
+  {
+   "i": 12,
+   "say_en": "come down",
+   "say_ko": "높은 곳에 있던 것이 아래로 내려옴, 내려오다, (가격이) 내려가다",
+   "pad": false,
+   "entry": 183
+  },
+  {
+   "i": 13,
+   "say_en": "come. to move toward the speaker. down. from high to low.",
+   "say_ko": "단어를 나눠 볼게. come. 오다. down. 위에서 아래로.",
+   "pad": false,
+   "entry": 183
+  },
+  {
+   "i": 14,
+   "say_en": "to move from a high place to a lower place. for a price to go lower",
+   "say_ko": "come up(올라오다)의 반대. 분리 불가",
+   "pad": false,
+   "entry": 183
+  },
+  {
+   "i": 15,
+   "say_en": "go up",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 183
+  },
+  {
+   "i": 16,
+   "say_en": "The cat climbed the tree and couldn't come down.",
+   "say_ko": "고양이가 나무에 올라가서 못 내려왔어.",
+   "pad": true,
+   "entry": 183
+  },
+  {
+   "i": 17,
+   "say_en": "Prices came down last month.",
+   "say_ko": "지난달에 가격이 내려갔어.",
+   "pad": true,
+   "entry": 183
+  },
+  {
+   "i": 18,
+   "say_en": "get back",
+   "say_ko": "출발했던 곳에 다시 발을 딛고 도착함, 돌아오다, 되찾다",
+   "pad": false,
+   "entry": 184
+  },
+  {
+   "i": 19,
+   "say_en": "get. to reach, to receive. back. to the original place.",
+   "say_ko": "단어를 나눠 볼게. get. 도달하다, 얻다. back. 원래 자리로.",
+   "pad": false,
+   "entry": 184
+  },
+  {
+   "i": 20,
+   "say_en": "to return to a place. to receive something again",
+   "say_ko": "come back = 돌아옴 / get back = 돌아와서 도착함. 분리 가능: get it back",
+   "pad": false,
+   "entry": 184
+  },
+  {
+   "i": 21,
+   "say_en": "leave",
+   "say_ko": "반대말. 떠나다.",
+   "pad": false,
+   "entry": 184
+  },
+  {
+   "i": 22,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. give back, 돌려줌. get back, 돌려받음",
+   "pad": false,
+   "entry": 184
+  },
+  {
+   "i": 23,
+   "say_en": "Text me when you get back home.",
+   "say_ko": "집에 도착하면 문자해.",
+   "pad": true,
+   "entry": 184
+  },
+  {
+   "i": 24,
+   "say_en": "I finally got my money back.",
+   "say_ko": "드디어 내 돈을 돌려받았어.",
+   "pad": true,
+   "entry": 184
+  },
+  {
+   "i": 25,
+   "say_en": "keep out",
+   "say_ko": "안으로 들어오지 못하게 선 바깥에 계속 머물게 함, 들어오지 못하게 막다, 출입 금지",
+   "pad": false,
+   "entry": 185
+  },
+  {
+   "i": 26,
+   "say_en": "keep. to continue to be in a state. out. outside the line.",
+   "say_ko": "단어를 나눠 볼게. keep. 유지하다. out. 경계선 바깥에.",
+   "pad": false,
+   "entry": 185
+  },
+  {
+   "i": 27,
+   "say_en": "to not let someone or something enter",
+   "say_ko": "표지판에 Keep out = 출입 금지. 분리 가능: keep them out",
+   "pad": false,
+   "entry": 185
+  },
+  {
+   "i": 28,
+   "say_en": "let in",
+   "say_ko": "반대말. 들여보내다.",
+   "pad": false,
+   "entry": 185
+  },
+  {
+   "i": 29,
+   "say_en": "The sign on the door says 'Danger: Keep out.'",
+   "say_ko": "문 표지판에 '위험: 출입 금지'라고 적혀 있어.",
+   "pad": true,
+   "entry": 185
+  },
+  {
+   "i": 30,
+   "say_en": "Close the window to keep the cold out.",
+   "say_ko": "찬 공기가 못 들어오게 창문을 닫아.",
+   "pad": true,
+   "entry": 185
+  },
+  {
+   "i": 31,
+   "say_en": "come off",
+   "say_ko": "붙어 있던 것이 스스로 툭 떨어져 나감, (붙어 있던 게) 떨어지다, 빠지다",
+   "pad": false,
+   "entry": 186
+  },
+  {
+   "i": 32,
+   "say_en": "come. to happen, to become. off. away from what it was attached to.",
+   "say_ko": "단어를 나눠 볼게. come. 되다. off. 붙어 있던 데서 떨어져.",
+   "pad": false,
+   "entry": 186
+  },
+  {
+   "i": 33,
+   "say_en": "to become separate from something that it was attached to",
+   "say_ko": "내 의지와 상관없이 저절로 떨어질 때. 분리 불가",
+   "pad": false,
+   "entry": 186
+  },
+  {
+   "i": 34,
+   "say_en": "stick on",
+   "say_ko": "반대말. 붙어 있다.",
+   "pad": false,
+   "entry": 186
+  },
+  {
+   "i": 35,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. take off, 내가 직접 뗌",
+   "pad": false,
+   "entry": 186
+  },
+  {
+   "i": 36,
+   "say_en": "A button came off my shirt this morning.",
+   "say_ko": "오늘 아침 셔츠 단추가 떨어졌어.",
+   "pad": true,
+   "entry": 186
+  },
+  {
+   "i": 37,
+   "say_en": "The paint came off the wall.",
+   "say_ko": "벽에서 페인트가 벗겨졌어.",
+   "pad": true,
+   "entry": 186
+  },
+  {
+   "i": 38,
+   "say_en": "check on",
+   "say_ko": "대상 위에 시선을 두고 별일 없는지 들여다봄, 상태를 살펴보다",
+   "pad": false,
+   "entry": 187
+  },
+  {
+   "i": 39,
+   "say_en": "check. to look to make sure. on. on top of the subject.",
+   "say_ko": "단어를 나눠 볼게. check. 확인하다. on. 대상 위에 시선을 둠.",
+   "pad": false,
+   "entry": 187
+  },
+  {
+   "i": 40,
+   "say_en": "to look at someone or something to make sure it is okay",
+   "say_ko": "가볍게 '상태를 확인하러 간다'는 느낌이야. 분리 불가: check on it",
+   "pad": false,
+   "entry": 187
+  },
+  {
+   "i": 41,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. check out, 흥미로운 걸 구경",
+   "pad": false,
+   "entry": 187
+  },
+  {
+   "i": 42,
+   "say_en": "I'll go check on the soup on the stove.",
+   "say_ko": "가스레인지 위 수프 상태 좀 보고 올게.",
+   "pad": true,
+   "entry": 187
+  },
+  {
+   "i": 43,
+   "say_en": "Can you check on the baby?",
+   "say_ko": "아기 좀 살펴봐 줄래?",
+   "pad": true,
+   "entry": 187
+  },
+  {
+   "i": 44,
+   "say_en": "make sure",
+   "say_ko": "확실한 상태로 만들어 둠, 꼭 확인하다, 반드시 ~하게 하다",
+   "pad": false,
+   "entry": 188
+  },
+  {
+   "i": 45,
+   "say_en": "make. to cause something to be. sure. certain.",
+   "say_ko": "단어를 나눠 볼게. make. ~한 상태로 만들다. sure. 확실한.",
+   "pad": false,
+   "entry": 188
+  },
+  {
+   "i": 46,
+   "say_en": "to check and be certain about something",
+   "say_ko": "엄밀한 구동사는 아니지만 매일 쓰는 필수 표현이야. 해당 없음 (표현)",
+   "pad": false,
+   "entry": 188
+  },
+  {
+   "i": 47,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. check on, 상태를 살펴봄. make sure, 꼭 확실히 함",
+   "pad": false,
+   "entry": 188
+  },
+  {
+   "i": 48,
+   "say_en": "Make sure you lock the door when you leave.",
+   "say_ko": "나갈 때 문 잠갔는지 꼭 확인해.",
+   "pad": true,
+   "entry": 188
+  },
+  {
+   "i": 49,
+   "say_en": "I'll make sure it gets done.",
+   "say_ko": "꼭 끝내 놓을게.",
+   "pad": true,
+   "entry": 188
+  },
+  {
+   "i": 50,
+   "say_en": "turn up / turn down",
+   "say_ko": "다이얼을 돌려 세기를 높이거나(up) 낮춤(down), (소리·온도를) 높이다, 낮추다, 거절하다",
+   "pad": false,
+   "entry": 189
+  },
+  {
+   "i": 51,
+   "say_en": "turn. to move in a circle. up / down. higher, lower.",
+   "say_ko": "단어를 나눠 볼게. turn. 돌리다. up / down. 위로 / 아래로.",
+   "pad": false,
+   "entry": 189
+  },
+  {
+   "i": 52,
+   "say_en": "turn up, also to raise the volume or heat. turn down, also to lower it, or to say no to an offer",
+   "say_ko": "turn down an offer = 제안을 거절하다. turn up = 나타나다는 뜻도 있어(= show up). 분리 가능: turn it up / turn it down",
+   "pad": false,
+   "entry": 189
+  },
+  {
+   "i": 53,
+   "say_en": "up ↔ down",
+   "say_ko": "반대말.",
+   "pad": false,
+   "entry": 189
+  },
+  {
+   "i": 54,
+   "say_en": "Could you turn down the music a little bit?",
+   "say_ko": "음악 소리 좀 줄여 줄래?",
+   "pad": true,
+   "entry": 189
+  },
+  {
+   "i": 55,
+   "say_en": "He turned down the job offer.",
+   "say_ko": "그는 일자리 제안을 거절했어.",
+   "pad": true,
+   "entry": 189
+  },
+  {
+   "i": 56,
+   "say_en": "touch down",
+   "say_ko": "날던 비행기 바퀴가 땅바닥에 툭 닿음, 착륙하다",
+   "pad": false,
+   "entry": 190
+  },
+  {
+   "i": 57,
+   "say_en": "touch. to reach with your hand or body. down. onto the ground.",
+   "say_ko": "단어를 나눠 볼게. touch. 닿다. down. 아래 땅바닥에.",
+   "pad": false,
+   "entry": 190
+  },
+  {
+   "i": 58,
+   "say_en": "for a plane: to land on the ground",
+   "say_ko": "take off(이륙)의 반대로 자주 써. 분리 불가",
+   "pad": false,
+   "entry": 190
+  },
+  {
+   "i": 59,
+   "say_en": "take off",
+   "say_ko": "반대말. 이륙하다.",
+   "pad": false,
+   "entry": 190
+  },
+  {
+   "i": 60,
+   "say_en": "Our flight touched down right on time.",
+   "say_ko": "우리 비행기가 정각에 착륙했어.",
+   "pad": true,
+   "entry": 190
+  },
+  {
+   "i": 61,
+   "say_en": "The plane will touch down at six.",
+   "say_ko": "비행기는 6시에 착륙할 거야.",
+   "pad": true,
+   "entry": 190
+  }
+ ],
+ "d20": [
+  {
+   "i": 0,
+   "say_en": "lock out",
+   "say_ko": "열쇠 없이 문을 잠가 바깥으로 쫓겨남, 문이 잠겨 못 들어가다",
+   "pad": false,
+   "entry": 191
+  },
+  {
+   "i": 1,
+   "say_en": "lock. to close with a key. out. outside.",
+   "say_ko": "단어를 나눠 볼게. lock. 자물쇠로 잠그다. out. 바깥에.",
+   "pad": false,
+   "entry": 191
+  },
+  {
+   "i": 2,
+   "say_en": "to be unable to get in because the door is locked",
+   "say_ko": "lock myself out = 열쇠를 두고 나와 못 들어가게 되다. 분리 가능: lock myself out",
+   "pad": false,
+   "entry": 191
+  },
+  {
+   "i": 3,
+   "say_en": "let in",
+   "say_ko": "반대말. 들여보내다.",
+   "pad": false,
+   "entry": 191
+  },
+  {
+   "i": 4,
+   "say_en": "I forgot my keys and locked myself out.",
+   "say_ko": "열쇠를 깜빡하고 잠가서 못 들어갔어.",
+   "pad": true,
+   "entry": 191
+  },
+  {
+   "i": 5,
+   "say_en": "We got locked out of the house.",
+   "say_ko": "우리는 집에 못 들어갔어.",
+   "pad": true,
+   "entry": 191
+  },
+  {
+   "i": 6,
+   "say_en": "work off",
+   "say_ko": "땀을 흘려 몸에 쌓인 것을 떼어냄, (운동으로) 털어내다, 빼다",
+   "pad": false,
+   "entry": 192
+  },
+  {
+   "i": 7,
+   "say_en": "work. to move with effort. off. away from the body.",
+   "say_ko": "단어를 나눠 볼게. work. 몸을 움직이다. off. 몸에서 떼어내.",
+   "pad": false,
+   "entry": 192
+  },
+  {
+   "i": 8,
+   "say_en": "to get rid of calories or strong feelings by doing exercise",
+   "say_ko": "work off stress = 운동으로 스트레스를 풀다. 분리 가능: work it off",
+   "pad": false,
+   "entry": 192
+  },
+  {
+   "i": 9,
+   "say_en": "put on",
+   "say_ko": "반대말. 살이 찌다.",
+   "pad": false,
+   "entry": 192
+  },
+  {
+   "i": 10,
+   "say_en": "I need to go to the gym to work off that big lunch.",
+   "say_ko": "점심 많이 먹은 걸 빼려면 헬스장에 가야 해.",
+   "pad": true,
+   "entry": 192
+  },
+  {
+   "i": 11,
+   "say_en": "He ran to work off his anger.",
+   "say_ko": "그는 화를 풀려고 달렸어.",
+   "pad": true,
+   "entry": 192
+  },
+  {
+   "i": 12,
+   "say_en": "clear up",
+   "say_ko": "먹구름이나 오해가 완전히 걷힘, 날씨가 개다, 오해를 풀다",
+   "pad": false,
+   "entry": 193
+  },
+  {
+   "i": 13,
+   "say_en": "clear. bright, easy to see. up. completely.",
+   "say_ko": "단어를 나눠 볼게. clear. 맑은. up. 완전히.",
+   "pad": false,
+   "entry": 193
+  },
+  {
+   "i": 14,
+   "say_en": "for weather: to become clear. to explain something so that it is no longer confusing",
+   "say_ko": "clear up a misunderstanding = 오해를 풀다. 분리 가능: clear it up",
+   "pad": false,
+   "entry": 193
+  },
+  {
+   "i": 15,
+   "say_en": "cloud over",
+   "say_ko": "반대말. 흐려지다.",
+   "pad": false,
+   "entry": 193
+  },
+  {
+   "i": 16,
+   "say_en": "I hope the weather clears up by tomorrow.",
+   "say_ko": "내일까지 날씨가 개면 좋겠어.",
+   "pad": true,
+   "entry": 193
+  },
+  {
+   "i": 17,
+   "say_en": "Let's clear up the misunderstanding.",
+   "say_ko": "오해를 풀자.",
+   "pad": true,
+   "entry": 193
+  },
+  {
+   "i": 18,
+   "say_en": "mess up",
+   "say_ko": "정돈된 것을 뒤죽박죽으로 뒤집어엎음, 망치다, 어지르다",
+   "pad": false,
+   "entry": 194
+  },
+  {
+   "i": 19,
+   "say_en": "mess. an untidy state. up. completely.",
+   "say_ko": "단어를 나눠 볼게. mess. 엉망진창. up. 완전히 뒤집어.",
+   "pad": false,
+   "entry": 194
+  },
+  {
+   "i": 20,
+   "say_en": "to make a mistake. to make something untidy",
+   "say_ko": "I messed up. = 내가 망쳤어(실수했어). 분리 가능: mess it up",
+   "pad": false,
+   "entry": 194
+  },
+  {
+   "i": 21,
+   "say_en": "clean up",
+   "say_ko": "반대말. 치우다.",
+   "pad": false,
+   "entry": 194
+  },
+  {
+   "i": 22,
+   "say_en": "Sorry, I really messed up the schedule.",
+   "say_ko": "미안, 내가 일정을 완전히 꼬아 놨어.",
+   "pad": true,
+   "entry": 194
+  },
+  {
+   "i": 23,
+   "say_en": "Don't mess up my room.",
+   "say_ko": "내 방 어지르지 마.",
+   "pad": true,
+   "entry": 194
+  },
+  {
+   "i": 24,
+   "say_en": "focus on",
+   "say_ko": "흩어진 시선을 과녁 한가운데 고정함, ~에 집중하다",
+   "pad": false,
+   "entry": 195
+  },
+  {
+   "i": 25,
+   "say_en": "focus. to aim your attention. on. onto the target.",
+   "say_ko": "단어를 나눠 볼게. focus. 초점을 맞추다. on. 과녁 위에.",
+   "pad": false,
+   "entry": 195
+  },
+  {
+   "i": 26,
+   "say_en": "to give all your attention to one thing",
+   "say_ko": "동사+전치사 묶음이야. focus on + 대상. 분리 불가: focus on it",
+   "pad": false,
+   "entry": 195
+  },
+  {
+   "i": 27,
+   "say_en": "zone out",
+   "say_ko": "반대말. 멍 때리다.",
+   "pad": false,
+   "entry": 195
+  },
+  {
+   "i": 28,
+   "say_en": "I need to focus on my English speaking today.",
+   "say_ko": "오늘은 영어 말하기에 집중해야 해.",
+   "pad": true,
+   "entry": 195
+  },
+  {
+   "i": 29,
+   "say_en": "Focus on the road.",
+   "say_ko": "운전에 집중해.",
+   "pad": true,
+   "entry": 195
+  },
+  {
+   "i": 30,
+   "say_en": "live up to",
+   "say_ko": "높이 걸린 기대치 선까지 행동으로 도달함, (기대·명성에) 부응하다",
+   "pad": false,
+   "entry": 196
+  },
+  {
+   "i": 31,
+   "say_en": "live. to be alive; to act. up to. reaching a level.",
+   "say_ko": "단어를 나눠 볼게. live. 살아가다, 행동하다. up to. ~ 수준까지 도달해.",
+   "pad": false,
+   "entry": 196
+  },
+  {
+   "i": 32,
+   "say_en": "to be as good as people expected",
+   "say_ko": "주로 expectations, reputation과 함께 써. 분리 불가: live up to it",
+   "pad": false,
+   "entry": 196
+  },
+  {
+   "i": 33,
+   "say_en": "let down",
+   "say_ko": "반대말. 실망시키다.",
+   "pad": false,
+   "entry": 196
+  },
+  {
+   "i": 34,
+   "say_en": "The movie didn't live up to my expectations.",
+   "say_ko": "그 영화는 내 기대에 못 미쳤어.",
+   "pad": true,
+   "entry": 196
+  },
+  {
+   "i": 35,
+   "say_en": "He lived up to his promise.",
+   "say_ko": "그는 약속에 부응했어.",
+   "pad": true,
+   "entry": 196
+  },
+  {
+   "i": 36,
+   "say_en": "put up",
+   "say_ko": "포스터를 벽 위에 붙이거나 손님을 지붕 아래 재워 줌, 걸다, 세우다, 재워 주다",
+   "pad": false,
+   "entry": 197
+  },
+  {
+   "i": 37,
+   "say_en": "put. to place something somewhere. up. high, on a wall or over your head.",
+   "say_ko": "단어를 나눠 볼게. put. 놓다. up. 벽 위로, 지붕 아래.",
+   "pad": false,
+   "entry": 197
+  },
+  {
+   "i": 38,
+   "say_en": "to hang something on a wall. to let someone stay at your home",
+   "say_ko": "put up with(참다)와는 다른 말이야. 분리 가능: put it up / put him up",
+   "pad": false,
+   "entry": 197
+  },
+  {
+   "i": 39,
+   "say_en": "take down",
+   "say_ko": "반대말. 떼어내다.",
+   "pad": false,
+   "entry": 197
+  },
+  {
+   "i": 40,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. put up with, 참다",
+   "pad": false,
+   "entry": 197
+  },
+  {
+   "i": 41,
+   "say_en": "Thanks for putting me up for the night.",
+   "say_ko": "하룻밤 재워 줘서 고마워.",
+   "pad": true,
+   "entry": 197
+  },
+  {
+   "i": 42,
+   "say_en": "Let's put up the poster on the wall.",
+   "say_ko": "벽에 포스터를 붙이자.",
+   "pad": true,
+   "entry": 197
+  },
+  {
+   "i": 43,
+   "say_en": "pass away",
+   "say_ko": "사람이 이 세상 바깥 멀리로 지나감, (돌아가시다) 별세하다",
+   "pad": false,
+   "entry": 198
+  },
+  {
+   "i": 44,
+   "say_en": "pass. to go by. away. far from here.",
+   "say_ko": "단어를 나눠 볼게. pass. 지나가다. away. 이 세상 바깥 멀리.",
+   "pad": false,
+   "entry": 198
+  },
+  {
+   "i": 45,
+   "say_en": "a gentle way to say 'die'",
+   "say_ko": "die보다 부드럽고 예의 있는 표현이야. 분리 불가",
+   "pad": false,
+   "entry": 198
+  },
+  {
+   "i": 46,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. die, 직접적인 표현",
+   "pad": false,
+   "entry": 198
+  },
+  {
+   "i": 47,
+   "say_en": "His grandfather passed away peacefully last week.",
+   "say_ko": "그의 할아버지께서 지난주에 평안히 돌아가셨어.",
+   "pad": true,
+   "entry": 198
+  },
+  {
+   "i": 48,
+   "say_en": "She passed away in her sleep.",
+   "say_ko": "그녀는 주무시다가 돌아가셨어.",
+   "pad": true,
+   "entry": 198
+  },
+  {
+   "i": 49,
+   "say_en": "grow up",
+   "say_ko": "몸과 마음이 위쪽으로 쑥쑥 커 어른이 됨, 자라다",
+   "pad": false,
+   "entry": 199
+  },
+  {
+   "i": 50,
+   "say_en": "grow. to become bigger. up. upward.",
+   "say_ko": "단어를 나눠 볼게. grow. 자라다. up. 위쪽으로 쭉쭉.",
+   "pad": false,
+   "entry": 199
+  },
+  {
+   "i": 51,
+   "say_en": "to change from a child into an adult",
+   "say_ko": "Grow up! = 철 좀 들어라. 분리 불가",
+   "pad": false,
+   "entry": 199
+  },
+  {
+   "i": 52,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. bring up, (아이를) 키움. grow up, 자람",
+   "pad": false,
+   "entry": 199
+  },
+  {
+   "i": 53,
+   "say_en": "He grew up in a small town near Seoul.",
+   "say_ko": "그는 서울 근교의 작은 마을에서 자랐어.",
+   "pad": true,
+   "entry": 199
+  },
+  {
+   "i": 54,
+   "say_en": "Grow up! Stop acting like a child.",
+   "say_ko": "철 좀 들어! 애처럼 굴지 마.",
+   "pad": true,
+   "entry": 199
+  },
+  {
+   "i": 55,
+   "say_en": "get away",
+   "say_ko": "어떤 곳에서 몸을 빼 멀리 떠남, 벗어나다, 도망치다, 잠시 떠나다",
+   "pad": false,
+   "entry": 200
+  },
+  {
+   "i": 56,
+   "say_en": "get. to move to a place. away. far from.",
+   "say_ko": "단어를 나눠 볼게. get. 가다. away. 멀리.",
+   "pad": false,
+   "entry": 200
+  },
+  {
+   "i": 57,
+   "say_en": "to escape. to leave a place for a short trip or break",
+   "say_ko": "a quick getaway = 짧은 휴가 여행. 분리 불가",
+   "pad": false,
+   "entry": 200
+  },
+  {
+   "i": 58,
+   "say_en": "come back",
+   "say_ko": "반대말. 돌아오다.",
+   "pad": false,
+   "entry": 200
+  },
+  {
+   "i": 59,
+   "say_en": "",
+   "say_ko": "헷갈리는 짝. go away, 가 버리다",
+   "pad": false,
+   "entry": 200
+  },
+  {
+   "i": 60,
+   "say_en": "I need to get away for the weekend.",
+   "say_ko": "주말에 잠깐 어디 좀 떠나야겠어.",
+   "pad": true,
+   "entry": 200
+  },
+  {
+   "i": 61,
+   "say_en": "The thief got away.",
+   "say_ko": "도둑이 달아났어.",
+   "pad": true,
+   "entry": 200
+  }
+ ]
+}

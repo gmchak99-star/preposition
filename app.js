@@ -1,6 +1,8 @@
 (function () {
   'use strict';
   var S = window.SITE;
+  if (window.PV && !S.pvMerged) { S.pvMerged = true; S.parts.unshift(window.PV.part); S.pages = window.PV.pages.concat(S.pages); }
+  var PVA = window.PV_AUDIO || { voices: [], t: {}, pad: 8 };
   var byKey = {};
   S.pages.forEach(function (p) { byKey[p.key] = p; });
   var partById = {};
@@ -51,8 +53,16 @@
     auto: LS.get('ep_auto', true),
     compact: LS.get('ep_compact', null),
     sleepMin: 0, sleepEnd: 0,
-    viewKey: null
+    viewKey: null,
+    gap: LS.get('pv_gap', 4), voice: LS.get('pv_voice', null), src: ''
   };
+  function isPv(key) { var p = byKey[key]; return !!(p && p.pv); }
+  function voiceId() {
+    var ids = PVA.voices.map(function (v) { return v.id; });
+    if (!ids.length) return null;
+    return ids.indexOf(st.voice) >= 0 ? st.voice : ids[0];
+  }
+  function audioUrl(key, mode) { return isPv(key) ? 'audio/pv/' + key + '_' + mode + '_' + voiceId() + '.mp3' : 'audio/' + key + '_' + mode + '.mp3'; }
   if (st.compact === null) st.compact = window.innerWidth < 760;
   var audio = new Audio();
   audio.preload = 'auto';
@@ -98,7 +108,8 @@
     h += '<p class="partname">' + esc(part.title) + '</p>';
     h += '<header class="ph"><span class="no">' + esc(p.label) + ' ' + p.num + '</span><h1>' + esc(p.word) + '</h1></header>';
     if (p.sub) h += '<p class="subtitle">' + esc(p.sub) + '</p>';
-    h += '<p class="disc">💡 “왜 이런 뜻?”은 이해를 돕기 위한 이미지 해석이에요. 단어의 뜻은 영영사전과 대조했지만, 그림 설명은 외우기 쉽게 만든 비유예요.</p>';
+    h += p.pv ? '<p class="disc">🚶 걸으면서 들으세요. 영어 문장 뒤에 <b>따라 말하는 쉬는 시간</b>이 있어요. 간격과 목소리는 아래 플레이어의 설정에서 바꿔요.</p>' :
+      '<p class="disc">💡 “왜 이런 뜻?”은 이해를 돕기 위한 이미지 해석이에요. 단어의 뜻은 영영사전과 대조했지만, 그림 설명은 외우기 쉽게 만든 비유예요.</p>';
     h += '<div class="audiobar">' +
       '<button class="abtn" data-mode="ko" aria-label="한국어와 영어 음성 재생">▶ 한국어+영어 <small>한국어 → 영어</small></button>' +
       '<button class="abtn alt" data-mode="en" aria-label="영어만 음성 재생">▶ 영어만</button>' +
@@ -108,7 +119,7 @@
     h += '<p class="core"><span class="tag">핵심 그림</span>' + em(p.core) + '</p>';
     p.groups.forEach(function (g, gi) {
       h += '<article class="grp"><h3><span class="gn">' + (gi + 1) + '</span>' + esc(g.title) + '</h3>';
-      h += (g.gflag ? '<p class="gflag"><b class="star">*</b> ⚠ 확인 필요 · ' + esc(g.gflag) + '</p>' : '') + '<p class="why"><span class="tag">왜 이런 뜻?</span>' + em(g.why) + '</p>' + (g.ver ? '<p class="ver">✔ 검증 · ' + em(g.ver) + '</p>' : '') + '<ul class="ex">';
+      h += (g.gflag ? '<p class="gflag"><b class="star">*</b> ⚠ 확인 필요 · ' + esc(g.gflag) + '</p>' : '') + '<p class="why"><span class="tag">' + (p.pv ? '그림' : '왜 이런 뜻?') + '</span>' + em(g.why) + '</p>' + (g.ver ? '<p class="ver">' + (p.pv ? '✂ ' : '✔ 검증 · ') + em(g.ver) + '</p>' : '') + '<ul class="ex">';
       g.rows.forEach(function (r) {
         h += '<li data-i="' + r.i + '"' + (r.flag ? ' class="flagged"' : '') + '><span class="en">' + esc(r.en) + (r.flag ? ' <b class="star">*</b>' : '') + '</span><span class="ko">' + esc(r.ko) + '</span>' + (r.flag ? '<span class="flag">⚠ 확인 필요 · ' + esc(r.flag) + '</span>' : '') + '</li>';
       });
@@ -130,7 +141,9 @@
 
   function route() {
     var k = (location.hash || '').replace('#', '');
-    renderPage(byKey[k] ? k : (LS.get('ep_view', 'p01')));
+    var def = LS.get('ep_view', S.pages[0].key);
+    if (window.PV && !LS.get('pv_seen', false)) { LS.set('pv_seen', true); def = S.pages[0].key; }
+    renderPage(byKey[k] ? k : (byKey[def] ? def : S.pages[0].key));
   }
 
   /* ---------- units / positions ---------- */
@@ -138,8 +151,12 @@
     var p = byKey[key], out = [];
     p.groups.forEach(function (g) {
       g.rows.forEach(function (r) {
-        var t = mode === 'ko' ? r.ko_t : r.en_t;
-        if (t) out.push({ i: r.i, s: t[0], e: t[1], en: r.en, ko: r.ko });
+        var t = mode === 'ko' ? r.ko_t : r.en_t, pad = false;
+        if (p.pv) {
+          var v = voiceId(), tt = v && PVA.t[v] && PVA.t[v][key] && PVA.t[v][key][mode];
+          t = tt ? tt[r.i] : null; pad = !!r.pad;
+        }
+        if (t) out.push({ i: r.i, s: t[0], e0: t[1], e: t[1] + (pad ? Math.min(st.gap, PVA.pad || 8) : 0), pad: pad, en: r.en, ko: r.ko });
       });
     });
     return out;
@@ -220,16 +237,17 @@
   }
 
   function load(key, mode, startU, autoplay) {
-    var same = (st.key === key && st.mode === mode && audio.getAttribute('src'));
+    var url = isPv(key) && !voiceId() ? '' : audioUrl(key, mode);
+    var same = (st.key === key && st.mode === mode && audio.getAttribute('src') && st.src === url);
     st.key = key; st.mode = mode;
     st.units = buildUnits(key, mode);
-    if (!st.units.length) { toast('이 페이지에는 재생할 음성이 없어요.'); return; }
+    if (!st.units.length) { toast(isPv(key) ? '이 페이지의 음성이 아직 없어요. (음성 파일을 올린 뒤에 들을 수 있어요)' : '이 페이지에는 재생할 음성이 없어요.'); return; }
     st.u = Math.min(Math.max(0, startU || 0), st.units.length - 1);
     st.played = 0; st.wantPlay = !!autoplay;
     $('player').hidden = false;
     applyCompact();
     if (!same) {
-      audio.src = 'audio/' + key + '_' + mode + '.mp3';
+      st.src = url; audio.src = url;
       pendingStart = st.units[st.u].s;
       audio.load();
     } else {
@@ -259,9 +277,9 @@
 
   /* ---------- sleep timer ---------- */
   function sleepLabel() {
-    if (!st.sleepEnd) return '⏲ 타이머 끔';
+    if (!st.sleepEnd) return '⏲ 끔';
     var left = Math.max(0, Math.ceil((st.sleepEnd - Date.now()) / 60000));
-    return '⏲ ' + left + '분 뒤 끔';
+    return '⏲ ' + left + '분';
   }
   function setSleep(min) {
     st.sleepMin = min;
@@ -312,7 +330,22 @@
     highlight(playing);
     setMediaSession();
   }
+  function renderPvBox() {
+    var box = $('pvBox'); if (!box) return;
+    var on = st.key && isPv(st.key);
+    box.hidden = !on; if (!on) return;
+    $('gVal').textContent = st.gap + '초';
+    var h = '', cur = voiceId();
+    PVA.voices.forEach(function (v) { h += '<button class="chip vbtn" data-v="' + v.id + '" aria-pressed="' + (v.id === cur ? 'true' : 'false') + '">' + esc(v.name.replace('고품질 ', '')) + '</button>'; });
+    $('voiceBox').innerHTML = h || '<span class="lab">음성 파일 준비 전</span>';
+  }
+  function setGap(g) {
+    st.gap = Math.max(0, Math.min(PVA.pad || 8, g)); LS.set('pv_gap', st.gap);
+    st.units.forEach(function (u) { if (u.pad) u.e = u.e0 + st.gap; });
+    schedule(); updateUI();
+  }
   function updateSettingsUI() {
+    renderPvBox();
     $('rVal').textContent = st.repeat === 0 ? '∞' : st.repeat + '회';
     $('rInf').setAttribute('aria-pressed', st.repeat === 0 ? 'true' : 'false');
     $('bLoop').setAttribute('aria-pressed', st.loop ? 'true' : 'false');
@@ -402,7 +435,10 @@
     var msg = $('offMsg');
     if (!window.caches || !/^https?:$/.test(location.protocol)) { msg.textContent = '이 주소에서는 저장할 수 없어요. (https로 열어야 해요)'; return; }
     var urls = [];
-    S.pages.forEach(function (p) { ['ko', 'en'].forEach(function (m) { urls.push('audio/' + p.key + '_' + m + '.mp3'); }); });
+    S.pages.forEach(function (p) {
+      if (p.pv && !voiceId()) return;
+      ['ko', 'en'].forEach(function (m) { urls.push(audioUrl(p.key, m)); });
+    });
     var done = 0, failed = 0;
     $('offBtn').disabled = true;
     caches.open('ep-audio-v1').then(function (cache) {
@@ -489,6 +525,14 @@
   }
   $('rMinus').onclick = function () { stepRepeat(-1); };
   $('rPlus').onclick = function () { stepRepeat(1); };
+  $('gMinus').onclick = function () { setGap(st.gap - 1); };
+  $('gPlus').onclick = function () { setGap(st.gap + 1); };
+  $('voiceBox').addEventListener('click', function (e) {
+    var b = e.target.closest('.vbtn'); if (!b || !st.key) return;
+    st.voice = b.getAttribute('data-v'); LS.set('pv_voice', st.voice);
+    var was = !audio.paused, u = st.u;
+    audio.removeAttribute('src'); load(st.key, st.mode, u, was);
+  });
   $('rInf').onclick = function () { st.repeat = st.repeat === 0 ? 100 : 0; LS.set('ep_repeat2', st.repeat); st.played = 0; updateUI(); };
   $('bLoop').onclick = function () { st.loop = !st.loop; LS.set('ep_loop', st.loop); updateUI(); };
   $('bAuto').onclick = function () { st.auto = !st.auto; LS.set('ep_auto', st.auto); updateUI(); };
