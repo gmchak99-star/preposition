@@ -158,3 +158,13 @@ em { font-style: normal; font-weight: 700; background: linear-gradient(transpare
 .p-one { display: flex; gap: 3px; width: 100%; flex-wrap: nowrap; }
 .p-one .chip { flex: 1 1 auto; min-width: 0; padding: 0 5px; text-align: center; }
 @media (max-width: 360px) { .lab, .rval, .chip { font-size: 10.5px; } }
+
+/* player v6 */
+.icon { width: 32px; height: 32px; font-size: 16px; }
+.icon.big { width: 40px; height: 40px; font-size: 18px; }
+.icon.jump { width: 26px; height: 26px; font-size: 15px; border-style: dashed; }
+.icon.sm { width: 20px; height: 20px; font-size: 12px; }
+.p-ctl { gap: 3px; }
+.chip.inf { width: 22px; padding: 0; font-size: 13px; }
+.p-opts { flex-wrap: nowrap; }
+.p-grp[hidden], #voiceBox[hidden], #rUnit[hidden] { display: none; }

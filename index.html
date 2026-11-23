@@ -27,37 +27,41 @@
   </div>
   <div id="pText" class="p-text">-</div>
   <div class="p-row p-ctl">
+    <button id="bJPrev" class="icon jump" aria-label="이전 구동사" title="이전 구동사 처음으로">«</button>
     <button id="bPrev" class="icon" aria-label="이전 문장" title="이전 문장">⏮</button>
     <button id="bPlay" class="icon big" aria-label="재생" title="재생 / 일시정지">▶</button>
     <button id="bNext" class="icon" aria-label="다음 문장" title="다음 문장 (마지막이면 다음 페이지)">⏭</button>
+    <button id="bJNext" class="icon jump" aria-label="다음 구동사" title="다음 구동사 처음으로">»</button>
     <span class="p-sp"></span>
-    <button id="bFull" class="chip" title="전체 화면">⛶ 전체</button>
+    <span id="voiceBox" class="p-grp" role="group" aria-label="목소리" hidden></span>
+    <button id="bFull" class="chip" aria-label="전체 화면" title="전체 화면">⛶</button>
     <button id="bMore" class="chip" aria-expanded="true" title="속도·자동 넘김 등 설정">설정 ▾</button>
   </div>
   <div class="p-row p-opts">
     <div class="p-grp" role="group" aria-label="반복">
       <span class="lab">반복</span>
+      <button id="rUnit" class="chip" title="반복 단위: 문장 하나씩 / 구동사 통째로" hidden>문장</button>
       <button id="rMinus" class="icon sm" aria-label="반복 횟수 줄이기">−</button>
       <span id="rVal" class="rval">100회</span>
       <button id="rPlus" class="icon sm" aria-label="반복 횟수 늘리기">+</button>
-      <button id="rInf" class="chip" aria-pressed="false" title="무한 반복" hidden>∞</button>
+      <button id="rInf" class="chip inf" aria-pressed="false" aria-label="무한 반복" title="무한 반복">∞</button>
     </div>
     <div id="pvBox" class="p-grp p-pv" hidden>
       <span class="sep"></span>
-      <span class="lab">따라말하기</span>
+      <span class="lab">간격</span>
       <button id="gMinus" class="icon sm" aria-label="간격 줄이기">−</button>
       <span id="gVal" class="rval">4초</span>
       <button id="gPlus" class="icon sm" aria-label="간격 늘리기">+</button>
-      <span class="sep"></span>
-      <span id="voiceBox" class="p-grp" role="group" aria-label="목소리"></span>
     </div>
+    <span class="sep"></span>
+    <button id="pKo" class="chip" aria-pressed="false" title="한국어 번역 보이기">번역</button>
   </div>
   <div id="pMore" class="p-more">
     <div class="p-one" role="group" aria-label="재생 설정">
       <button class="chip speed" data-rate="0.75" aria-pressed="false">느림</button>
       <button class="chip speed" data-rate="1" aria-pressed="true">보통</button>
       <button class="chip speed" data-rate="1.3" aria-pressed="false">빠름</button>
-      <button id="bAuto" class="chip" aria-pressed="true" title="마지막 문장 다음에 다음 페이지로 넘어가요">다음</button>
+      <button id="bAuto" class="chip" aria-pressed="true" title="마지막 문장이 끝나면 다음 페이지(Day)로 자동으로 넘어가요">자동넘김</button>
       <button id="bLoop" class="chip" aria-pressed="false" title="끝까지 들으면 처음부터 다시">전체반복</button>
       <button id="bSleep" class="chip" title="누를 때마다 15 · 30 · 60 · 90분 · 끔">⏲ 끔</button>
       <button id="bRestart" class="chip" title="처음 문장부터">처음</button>
