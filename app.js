@@ -54,7 +54,7 @@
     compact: LS.get('ep_compact', null),
     sleepMin: 0, sleepEnd: 0,
     viewKey: null,
-    gap: LS.get('pv_gap', 4), voice: LS.get('pv_voice', null), src: ''
+    repUnit: LS.get('pv_repunit', 's'), gap: LS.get('pv_gap', 4), voice: LS.get('pv_voice', null), src: ''
   };
   function isPv(key) { var p = byKey[key]; return !!(p && p.pv); }
   function voiceId() {
@@ -149,14 +149,14 @@
   /* ---------- units / positions ---------- */
   function buildUnits(key, mode) {
     var p = byKey[key], out = [];
-    p.groups.forEach(function (g) {
+    p.groups.forEach(function (g, gi) {
       g.rows.forEach(function (r) {
         var t = mode === 'ko' ? r.ko_t : r.en_t, pad = false;
         if (p.pv) {
           var v = voiceId(), tt = v && PVA.t[v] && PVA.t[v][key] && PVA.t[v][key][mode];
           t = tt ? tt[r.i] : null; pad = !!r.pad;
         }
-        if (t) out.push({ i: r.i, s: t[0], e0: t[1], e: t[1] + (pad ? Math.min(st.gap, PVA.pad || 8) : 0), pad: pad, en: r.en, ko: r.ko });
+        if (t) out.push({ grp: gi, i: r.i, s: t[0], e0: t[1], e: t[1] + (pad ? Math.min(st.gap, PVA.pad || 8) : 0), pad: pad, en: r.en, ko: r.ko });
       });
     });
     return out;
@@ -209,16 +209,39 @@
     toast('다음 페이지로 넘어갔어요 · ' + pageTitle(nxt));
     return true;
   }
-  function advance() {
-    var target = st.repeat === 0 ? Infinity : st.repeat;
-    st.played++;
-    if (st.played < target) { seek(st.units[st.u].s); updateUI(); return; }
-    st.played = 0;
+  function groupStart(gi) { for (var k = 0; k < st.units.length; k++) if (st.units[k].grp === gi) return k; return 0; }
+  function stepOn() {
     if (st.u + 1 < st.units.length) { st.u++; seek(st.units[st.u].s); updateUI(); savePos(); return; }
     if (st.loop) { st.u = 0; seek(st.units[0].s); updateUI(); savePos(); return; }
     if (st.auto && goNextPage(true)) return;
     st.wantPlay = false; audio.pause(); st.u = 0; savePos(); seek(st.units[0].s); updateUI();
     toast('끝까지 들었어요. 다음에는 처음부터 시작해요.');
+  }
+  function advance() {
+    var target = st.repeat === 0 ? Infinity : st.repeat;
+    if (st.repUnit === 'g') {
+      var un = st.units[st.u], nx = st.units[st.u + 1];
+      if (nx && nx.grp === un.grp) { st.u++; seek(st.units[st.u].s); updateUI(); savePos(); return; }
+      st.played++;
+      if (st.played < target) { st.u = groupStart(un.grp); seek(st.units[st.u].s); updateUI(); savePos(); return; }
+      st.played = 0; stepOn(); return;
+    }
+    st.played++;
+    if (st.played < target) { seek(st.units[st.u].s); updateUI(); return; }
+    st.played = 0;
+    stepOn();
+  }
+  function jumpGroup(dir) {
+    if (!st.key) return;
+    var gi = st.units[st.u].grp, start = groupStart(gi);
+    if (dir < 0) {
+      if (st.u > start) { goUnit(start); return; }
+      var pg = null; for (var k = 0; k < st.units.length; k++) if (st.units[k].grp < gi) pg = st.units[k].grp;
+      goUnit(pg === null ? 0 : groupStart(pg));
+    } else {
+      for (var j = st.u + 1; j < st.units.length; j++) if (st.units[j].grp !== gi) { goUnit(j); return; }
+      if (st.auto) { if (!goNextPage(false)) toast('마지막 페이지예요.'); } else toast('이 페이지의 마지막 구동사예요.');
+    }
   }
   function play() {
     st.wantPlay = true;
@@ -321,6 +344,7 @@
     $('pTitle').setAttribute('href', '#' + p.key);
     $('pCount').textContent = (st.u + 1) + ' / ' + st.units.length + ' · 반복 ' + (st.played + 1) + '/' + repLabel();
     $('pText').textContent = un.en;
+    setPKo(un);
     $('bPlay').textContent = playing ? '⏸' : '▶';
     $('bPlay').setAttribute('aria-label', playing ? '일시정지' : '재생');
     $('fPlay').textContent = playing ? '⏸' : '▶';
@@ -333,7 +357,9 @@
   function renderPvBox() {
     var box = $('pvBox'); if (!box) return;
     var on = st.key && isPv(st.key);
-    box.hidden = !on; if (!on) return;
+    box.hidden = !(on && st.mode === 'ko'); $('voiceBox').hidden = !on; $('rUnit').hidden = !on;
+    if (!on) { st.repUnit = 's'; return; }
+    st.repUnit = LS.get('pv_repunit', 's'); $('rUnit').textContent = st.repUnit === 'g' ? '구동사' : '문장'; $('rUnit').setAttribute('aria-pressed', st.repUnit === 'g' ? 'true' : 'false');
     $('gVal').textContent = st.gap + '초';
     var h = '', cur = voiceId();
     PVA.voices.forEach(function (v) { h += '<button class="chip vbtn" data-v="' + v.id + '" aria-pressed="' + (v.id === cur ? 'true' : 'false') + '">' + esc(v.name.replace('고품질 ', '')) + '</button>'; });
@@ -469,9 +495,17 @@
     if (resumed) toast('멈춘 곳(' + (u + 1) + '번째 문장)부터 이어서 재생해요.', '처음부터', function () { goUnit(0); });
   }
 
+  function setPKo(un) {
+    var el = $('pKoText'); if (!el) return;
+    un = un || (st.units && st.units[st.u]);
+    var show = LS.get('ep_showko', '0') === '1' && un && un.ko;
+    el.textContent = show ? un.ko : ''; el.hidden = !show;
+  }
   function applyKo() {
+    setPKo();
     var show = LS.get('ep_showko', '0') === '1';
     document.documentElement.classList.toggle('hideko', !show);
+    var pk = $('pKo'); if (pk) pk.setAttribute('aria-pressed', show ? 'true' : 'false');
     var t = document.getElementById('koTgl');
     if (t) { t.setAttribute('aria-pressed', show ? 'true' : 'false'); t.textContent = show ? '한국번역 숨기기' : '한국번역'; t.classList.toggle('on', show); }
   }
@@ -525,6 +559,10 @@
   }
   $('rMinus').onclick = function () { stepRepeat(-1); };
   $('rPlus').onclick = function () { stepRepeat(1); };
+  $('bJPrev').onclick = function () { jumpGroup(-1); };
+  $('bJNext').onclick = function () { jumpGroup(1); };
+  $('rUnit').onclick = function () { st.repUnit = st.repUnit === 'g' ? 's' : 'g'; LS.set('pv_repunit', st.repUnit); st.played = 0; updateUI(); };
+  $('pKo').onclick = function () { LS.set('ep_showko', LS.get('ep_showko', '0') === '1' ? '0' : '1'); applyKo(); };
   $('gMinus').onclick = function () { setGap(st.gap - 1); };
   $('gPlus').onclick = function () { setGap(st.gap + 1); };
   $('voiceBox').addEventListener('click', function (e) {

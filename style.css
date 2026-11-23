@@ -168,3 +168,25 @@ em { font-style: normal; font-weight: 700; background: linear-gradient(transpare
 .chip.inf { width: 22px; padding: 0; font-size: 13px; }
 .p-opts { flex-wrap: nowrap; }
 .p-grp[hidden], #voiceBox[hidden], #rUnit[hidden] { display: none; }
+
+/* player v7: bigger text/buttons, 번역 inside settings (2 lines) */
+.p-title { font-size: 12px; }
+.p-count { font-size: 12px; }
+.p-text { font-size: 14px; margin-bottom: 10px; }
+.p-ctl { gap: 5px; }
+.icon { width: 38px; height: 38px; font-size: 18px; }
+.icon.big { width: 46px; height: 46px; font-size: 20px; }
+.icon.jump { width: 30px; height: 30px; font-size: 17px; }
+.icon.sm { width: 26px; height: 26px; font-size: 14px; }
+.chip { height: 30px; padding: 0 9px; font-size: 13px; }
+.lab { font-size: 12px; }
+.rval { min-width: 38px; font-size: 13px; }
+.chip.inf { width: 28px; font-size: 15px; }
+.p-opts { margin-top: 11px; gap: 5px; justify-content: space-between; }
+.p-grp { gap: 4px; }
+.p-one { gap: 6px; margin-bottom: 8px; }
+.p-one:last-child { margin-bottom: 0; }
+.p-one .chip { padding: 0 6px; }
+@media (max-width: 360px) { .lab, .rval, .chip { font-size: 12px; } .icon { width: 34px; height: 34px; } .icon.big { width: 42px; height: 42px; } .icon.jump { width: 27px; height: 27px; } .chip { padding: 0 7px; } }
+@media (max-width: 380px) { .p-ctl { gap: 3px; } .icon { width: 32px; height: 32px; font-size: 16px; } .icon.big { width: 40px; height: 40px; } .icon.jump { width: 25px; height: 25px; font-size: 15px; } .p-ctl .chip { padding: 0 6px; } .p-ctl .p-grp { gap: 2px; } .p-opts { gap: 3px; } .chip.inf { width: 26px; } .icon.sm { width: 24px; height: 24px; } .rval { min-width: 32px; } }
+@media (max-width: 340px) { .icon { width: 29px; height: 29px; } .icon.big { width: 36px; height: 36px; } .icon.jump { width: 22px; height: 22px; font-size: 13px; } .p-ctl .chip { padding: 0 4px; font-size: 11.5px; } .lab, .rval, .chip { font-size: 11.5px; } .icon.sm { width: 22px; height: 22px; } .rval { min-width: 28px; } .p-opts .chip { padding: 0 5px; } }
