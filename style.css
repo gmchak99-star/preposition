@@ -241,3 +241,28 @@ em { font-style: normal; font-weight: 700; background: linear-gradient(transpare
 /* 마지막 문장도 가운데로 올 수 있게 아래 여백 확보 */
 .wrap { padding-bottom: max(170px, 55vh); }
 @media (max-width: 760px) { .wrap { padding-bottom: max(170px, 55vh); } }
+
+/* 복습 표시 */
+#player .icon.mk { width: 26px; height: 26px; }
+#player .p-ctl { gap: 2px; }
+#player .p-ctl .icon.jump { width: 22px; height: 22px; }
+#player .p-ctl .icon:not(.big):not(.sm):not(.jump):not(.mk) { width: 28px; height: 28px; }
+#player .p-ctl .sep { display: none; }
+#player .icon.mk[aria-pressed="true"] { background: #e8912d; border-color: #e8912d; color: #fff; }
+#player .icon.mk[aria-pressed="true"] svg { fill: #fff; }
+.ex li.rv { box-shadow: inset 4px 0 0 #e8912d; }
+.ex li.rv .en::after { content: " 🔖"; font-size: .8em; }
+@media (max-width: 360px) {
+  #player .p-ctl .icon.big { width: 34px; height: 34px; }
+  #player .p-ctl .icon:not(.big):not(.sm):not(.jump):not(.mk) { width: 26px; height: 26px; }
+  #player .p-ctl .icon.jump { width: 20px; height: 20px; }
+  #player .icon.tg, #player .icon.mk { width: 24px; height: 24px; }
+  #player .p-ctl .icon.sm { width: 22px; height: 22px; }
+  #player .rval { min-width: 26px; font-size: 11px; }
+  #player .chip.inf { width: 22px; height: 22px; }
+}
+
+/* 복습장 */
+#player .icon.jump { display: none; }
+#player .rvb { flex: none; height: 26px; padding: 0 7px; font-size: 11.5px; }
+#player .rvb[aria-pressed="true"] { background: #e8912d; border-color: #e8912d; color: #fff; font-weight: 700; }

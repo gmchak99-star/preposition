@@ -49,7 +49,7 @@
 
   /* ---------- state ---------- */
   var st = {
-    key: null, mode: null, units: [], u: 0, played: 0, wantPlay: false,
+    rv: false, key: null, mode: null, units: [], u: 0, played: 0, wantPlay: false,
     speed: LS.get('ep_speed', 1),
     repeat: LS.get('ep_repeat2', 100),   // 0 = infinite, default 100
     loop: LS.get('ep_loop', false),
@@ -124,7 +124,7 @@
       h += (g.gflag ? '<p class="gflag"><b class="star">*</b> ⚠ 확인 필요 · ' + esc(g.gflag) + '</p>' : '') + '<p class="why"><span class="tag">' + (p.pv ? '그림' : '왜 이런 뜻?') + '</span>' + em(g.why) + '</p>' + (g.ver ? '<p class="ver">' + (p.pv ? '✂ ' : '✔ 검증 · ') + em(g.ver) + '</p>' : '') + '<ul class="ex">';
       g.rows.forEach(function (r) {
         var eoT = eoOf(p.key, r.i);
-        h += '<li data-i="' + r.i + '" class="' + (r.flag ? 'flagged ' : '') + (eoT ? 'has-eo' : '') + '"><span class="en">' + esc(r.en) + (r.flag ? ' <b class="star">*</b>' : '') + '</span><span class="ko">' + esc(r.ko) + '</span>' + (eoT ? '<span class="eo">' + esc(eoT) + '</span>' : '') + (r.flag ? '<span class="flag">⚠ 확인 필요 · ' + esc(r.flag) + '</span>' : '') + '</li>';
+        h += '<li data-i="' + r.i + '" class="' + (isRv(p.key, r.i) ? 'rv ' : '') + (r.flag ? 'flagged ' : '') + (eoT ? 'has-eo' : '') + '"><span class="en">' + esc(r.en) + (r.flag ? ' <b class="star">*</b>' : '') + '</span><span class="ko">' + esc(r.ko) + '</span>' + (eoT ? '<span class="eo">' + esc(eoT) + '</span>' : '') + (r.flag ? '<span class="flag">⚠ 확인 필요 · ' + esc(r.flag) + '</span>' : '') + '</li>';
       });
       h += '</ul></article>';
     });
@@ -155,6 +155,7 @@
     if (mode === 'ex') mode = 'en';
     p.groups.forEach(function (g, gi) {
       g.rows.forEach(function (r) {
+        if (st.rv && !isRv(key, r.i)) return;
         var t = mode === 'ko' ? r.ko_t : r.en_t, pad = false;
         if (p.pv) {
           var v = voiceId(), tt = v && PVA.t[v] && PVA.t[v][key] && PVA.t[v][key][mode];
@@ -168,7 +169,7 @@
   }
   function posMap() { return LS.get('ep_pos', {}); }
   function savePos() {
-    if (!st.key) return;
+    if (!st.key || st.rv) return;
     var m = posMap(); m[st.key + '|' + st.mode] = st.u; LS.set('ep_pos', m);
     LS.set('ep_last', { key: st.key, mode: st.mode, u: st.u });
   }
@@ -205,18 +206,22 @@
   function pageIndex() { return S.pages.indexOf(byKey[st.key]); }
   function goNextPage(fromAuto) {
     var idx = pageIndex();
-    var nxt = S.pages[idx + 1];
+    var nxt = st.rv ? rvAdj(1) : S.pages[idx + 1];
     if (!nxt) { return false; }
     var follow = (st.viewKey === st.key);
     var mode = st.mode, was = st.wantPlay || fromAuto;
     load(nxt.key, mode, 0, was);
     if (follow) { if (location.hash !== '#' + nxt.key) location.hash = '#' + nxt.key; }
-    toast('다음 페이지로 넘어갔어요 · ' + pageTitle(nxt));
+    toast((st.rv ? '복습장 · ' : '다음 페이지로 넘어갔어요 · ') + pageTitle(nxt));
     return true;
   }
   function groupStart(gi) { for (var k = 0; k < st.units.length; k++) if (st.units[k].grp === gi) return k; return 0; }
   function stepOn() {
     if (st.u + 1 < st.units.length) { st.u++; seek(st.units[st.u].s); updateUI(); savePos(); return; }
+    if (st.loop && st.rv) {
+      var pgs = rvPages();
+      if (pgs.length && pgs[0].key !== st.key) { var ok = st.key, fl = (st.viewKey === st.key); load(pgs[0].key, st.mode, 0, true); if (fl && location.hash !== '#' + pgs[0].key) location.hash = '#' + pgs[0].key; return; }
+    }
     if (st.loop) { st.u = 0; seek(st.units[0].s); updateUI(); savePos(); return; }
     if (st.auto && goNextPage(true)) return;
     st.wantPlay = false; audio.pause(); st.u = 0; savePos(); seek(st.units[0].s); updateUI();
@@ -256,11 +261,18 @@
   }
   function pause() { st.wantPlay = false; audio.pause(); savePos(); updateUI(); }
   function toggle() { if (!st.key) return; if (audio.paused) play(); else pause(); }
-  function prev() { if (!st.key) return; goUnit(Math.max(0, st.u - 1)); }
+  function prev() {
+    if (!st.key) return;
+    if (st.rv && st.u === 0) {
+      var pk = rvAdj(-1);
+      if (pk) { var fl = (st.viewKey === st.key); load(pk.key, st.mode, 99999, !audio.paused || st.wantPlay); if (fl && location.hash !== '#' + pk.key) location.hash = '#' + pk.key; toast('복습장 · ' + pageTitle(pk)); return; }
+    }
+    goUnit(Math.max(0, st.u - 1));
+  }
   function next() {
     if (!st.key) return;
     if (st.u + 1 < st.units.length) { goUnit(st.u + 1); return; }
-    if (st.auto) { if (!goNextPage(false)) toast('마지막 페이지예요.'); }
+    if (st.auto || st.rv) { if (!goNextPage(false)) toast(st.rv ? '복습장의 마지막 문장이에요.' : '마지막 페이지예요.'); }
     else toast('이 페이지의 마지막 문장이에요.');
   }
 
@@ -345,6 +357,48 @@
     }
   }
   function repLabel() { return st.repeat === 0 ? '∞' : st.repeat; }
+  function rvMap() { var m = LS.get('ep_rv', null); return (m && typeof m === 'object') ? m : {}; }
+  function isRv(key, i) { return !!rvMap()[key + '|' + i]; }
+  function curRvUnit() { return (st.key && st.units && st.units[st.u]) ? st.units[st.u] : null; }
+  function syncMark() {
+    var b = $('bMark'); if (!b) return;
+    var un = curRvUnit(); b.setAttribute('aria-pressed', (un && isRv(st.key, un.i)) ? 'true' : 'false');
+  }
+  function hasMarks(key) { var m = rvMap(), p = key + '|'; for (var k in m) if (k.indexOf(p) === 0) return true; return false; }
+  function rvUnitsOf(key, mode) { var o = st.rv; st.rv = true; var u = buildUnits(key, mode); st.rv = o; return u; }
+  function rvPages() { return S.pages.filter(function (p) { return hasMarks(p.key) && rvUnitsOf(p.key, st.mode).length; }); }
+  function rvAdj(dir) { var pg = rvPages(), i = pg.indexOf(byKey[st.key]); if (i < 0) return null; return pg[i + dir] || null; }
+  function setRvUI() { var b = $('bRv'); if (b) b.setAttribute('aria-pressed', st.rv ? 'true' : 'false'); }
+  function toggleRv() {
+    if (!st.key) return;
+    if (st.rv) {
+      var un = st.units[st.u], was = !audio.paused, nu, idx = 0;
+      st.rv = false; nu = buildUnits(st.key, st.mode);
+      for (var k = 0; k < nu.length; k++) if (un && nu[k].i === un.i) { idx = k; break; }
+      audio.removeAttribute('src'); load(st.key, st.mode, idx, was); setRvUI();
+      toast('복습장을 닫았어요. 전체 문장으로 돌아가요.');
+      return;
+    }
+    st.rv = true;
+    var pgs = rvPages();
+    if (!pgs.length) { st.rv = false; setRvUI(); toast('복습 표시한 문장이 없어요. 🔖로 먼저 표시해 주세요.'); return; }
+    var n = 0, m = rvMap(); for (var q in m) n++;
+    var tgt = pgs.indexOf(byKey[st.key]) >= 0 ? byKey[st.key] : pgs[0], fl = (st.viewKey === st.key);
+    audio.removeAttribute('src');
+    load(tgt.key, st.mode, 0, true);
+    if (fl && location.hash !== '#' + tgt.key) location.hash = '#' + tgt.key;
+    setRvUI();
+    toast('복습장 · 표시한 ' + n + '문장만 이어서 연습해요.');
+  }
+  function toggleMark() {
+    var un = curRvUnit(); if (!un) return;
+    var m = rvMap(), k = st.key + '|' + un.i, on = !m[k];
+    if (on) m[k] = 1; else delete m[k];
+    LS.set('ep_rv', m);
+    var li = $('content').querySelector('.ex li[data-i="' + un.i + '"]');
+    if (li) li.classList.toggle('rv', on);
+    syncMark();
+  }
   function updateUI() {
     updateSettingsUI();
     if (!st.key) return;
@@ -389,6 +443,7 @@
     $('rInf').setAttribute('aria-pressed', st.repeat === 0 ? 'true' : 'false');
     $('bLoop').setAttribute('aria-pressed', st.loop ? 'true' : 'false');
     $('bAuto').setAttribute('aria-pressed', st.auto ? 'true' : 'false');
+    syncMark(); setRvUI();
     $('bSleep').textContent = sleepLabel();
     var sp = document.querySelectorAll('.speed');
     for (var i = 0; i < sp.length; i++) sp[i].setAttribute('aria-pressed', parseFloat(sp[i].getAttribute('data-rate')) === st.speed ? 'true' : 'false');
@@ -499,6 +554,7 @@
 
   /* ---------- events ---------- */
   function startPage(key, mode, fromU) {
+    if (st.rv) { st.rv = false; setRvUI(); }
     var saved = posMap()[key + '|' + mode];
     var n = buildUnits(key, mode).length;
     var u = 0, resumed = false;
@@ -566,11 +622,12 @@
     if (li && st.viewKey) {
       if (!enOn()) li.classList.add('peek');
       var i = parseInt(li.getAttribute('data-i'), 10);
+      if (st.rv && st.key !== st.viewKey) { st.rv = false; setRvUI(); }
       var mode2 = (st.key === st.viewKey) ? st.mode : (LS.get('ep_mode', 'ko'));
       var units = buildUnits(st.viewKey, mode2);
       var u = -1;
       for (var k = 0; k < units.length; k++) if (units[k].i === i) { u = k; break; }
-      if (u < 0) { toast('이 문장은 음성이 없어요.'); return; }
+      if (u < 0) { toast(st.rv ? '복습장에는 🔖 표시한 문장만 있어요. 복습장을 끄면 전체를 들을 수 있어요.' : '이 문장은 음성이 없어요.'); return; }
       if (st.key === st.viewKey && st.mode === mode2) { st.wantPlay = true; goUnit(u); play(); }
       else startPage(st.viewKey, mode2, u);
     }
@@ -621,6 +678,8 @@
     audio.removeAttribute('src'); load(st.key, st.mode, u, was);
   });
   $('rInf').onclick = function () { st.repeat = st.repeat === 0 ? 100 : 0; LS.set('ep_repeat2', st.repeat); st.played = 0; updateUI(); };
+  $('bMark').onclick = toggleMark;
+  $('bRv').onclick = toggleRv;
   $('bLoop').onclick = function () { st.loop = !st.loop; LS.set('ep_loop', st.loop); updateUI(); };
   $('bAuto').onclick = function () { st.auto = !st.auto; LS.set('ep_auto', st.auto); updateUI(); };
   $('bSleep').onclick = function () {
