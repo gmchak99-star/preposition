@@ -27,6 +27,7 @@
   </div>
   <div id="pText" class="p-text">-</div>
   <div id="pKoText" class="p-text p-kotext" hidden></div>
+  <div id="pEoText" class="p-text p-eotext" hidden></div>
   <div class="p-row p-ctl">
     <button id="bJPrev" class="icon jump" aria-label="이전 구동사" title="이전 구동사 처음으로">«</button>
     <button id="bPrev" class="icon" aria-label="이전 문장" title="이전 문장">⏮</button>
@@ -61,6 +62,7 @@
       <button id="mEn" class="chip mode" data-m="en" aria-pressed="false" title="영어만 들어요">영어만</button>
       <button id="mEx" class="chip mode" data-m="ex" aria-pressed="false" title="설명은 빼고 영어 예문만 들어요" hidden>예문만</button>
       <button id="pKo" class="chip chip-ko" aria-pressed="false" title="한국어 번역 보이기">번역</button>
+      <button id="pEo" class="chip chip-ko" aria-pressed="false" title="영작 연습: 영어 어순 한국어를 보여 주고 영어는 가려요 (눌러서 확인)">영작</button>
     </div>
     <div class="p-one" role="group" aria-label="재생 설정">
       <button class="chip speed" data-rate="0.75" aria-pressed="false">느림</button>
@@ -97,6 +99,7 @@
 <script src="data.js"></script>
 <script src="pv_data.js"></script>
 <script src="pv_audio.js"></script>
+<script src="eo_data.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -198,3 +198,13 @@ em { font-style: normal; font-weight: 700; background: linear-gradient(transpare
 .p-one .chip-ko { flex: 1 1 0; }
 
 .chip[hidden] { display: none; }
+
+/* 영어 어순 한국어(eo) · 영작 모드 */
+.eo { display: none; color: var(--accent); font-size: 15px; }
+.eomode .ex li.has-eo .eo { display: block; }
+.eomode .ex li.has-eo .ko { display: none; }
+.eomode .ex li.has-eo:not(.peek) .en { filter: blur(7px); }
+.p-eotext { margin-top: -6px; margin-bottom: 10px; font-size: 13px; color: var(--accent); white-space: normal; font-weight: 500; }
+.p-eotext[hidden] { display: none; }
+.p-text.mask:not(.peek) { filter: blur(6px); cursor: pointer; }
+.fs-en.mask:not(.peek) { filter: blur(12px); cursor: pointer; }

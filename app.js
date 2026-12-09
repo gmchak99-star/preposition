@@ -21,6 +21,8 @@
   var MODE_NAME = { ko: '한국어+영어', en: '영어만', ex: '예문만' };
   var REPEATS = [1, 2, 3, 5, 10, 20, 30, 50, 100, 200, 300, 500];
   var SLEEPS = [0, 15, 30, 60, 90];
+  function eoOf(key, i) { var E = window.EO && window.EO[key]; return E && E[i] ? E[i] : ''; }
+  function eoOn() { return LS.get('ep_eo', '0') === '1'; }
   function trainPanel(key) {
     var T = window.TRAIN && window.TRAIN[key]; if (!T) return '';
     var h = '<div class="corebox"><h3>🧠 1단계 · 원형(Core) — 이 그림만 머리에 남겨요</h3><ul class="tcore">';
@@ -111,10 +113,8 @@
     h += p.pv ? '<p class="disc">🚶 걸으면서 들으세요. 영어 문장 뒤에 <b>따라 말하는 쉬는 시간</b>이 있어요. 간격과 목소리는 아래 플레이어의 설정에서 바꿔요.</p>' :
       '<p class="disc">💡 “왜 이런 뜻?”은 이해를 돕기 위한 이미지 해석이에요. 단어의 뜻은 영영사전과 대조했지만, 그림 설명은 외우기 쉽게 만든 비유예요.</p>';
     h += '<div class="audiobar">' +
-      '<button class="abtn" data-mode="ko" aria-label="한국어와 영어 음성 재생">▶ 한국어+영어 <small>한국어 → 영어</small></button>' +
-      '<button class="abtn alt" data-mode="en" aria-label="영어만 음성 재생">▶ 영어만</button>' +
-      (p.pv ? '<button class="abtn alt" data-mode="ex" aria-label="영어 예문만 음성 재생">▶ 예문만</button>' : '') +
-      '<button class="kotgl" id="koTgl" aria-pressed="false">한국번역</button></div>';
+      '<button class="abtn" data-mode="' + LS.get('ep_mode', 'ko') + '" aria-label="재생">▶ 재생</button>' +
+      (eoOf(p.key, 0) ? '<button class="kotgl" id="eoTgl" aria-pressed="false" title="영어 어순 한국어만 보고 영작 연습">✍ 영작</button>' : '') + '</div>';
     h += iconRow(p.word);
     h += trainPanel(p.key);
     h += '<p class="core"><span class="tag">핵심 그림</span>' + em(p.core) + '</p>';
@@ -122,7 +122,8 @@
       h += '<article class="grp"><h3><span class="gn">' + (gi + 1) + '</span>' + esc(g.title) + '</h3>';
       h += (g.gflag ? '<p class="gflag"><b class="star">*</b> ⚠ 확인 필요 · ' + esc(g.gflag) + '</p>' : '') + '<p class="why"><span class="tag">' + (p.pv ? '그림' : '왜 이런 뜻?') + '</span>' + em(g.why) + '</p>' + (g.ver ? '<p class="ver">' + (p.pv ? '✂ ' : '✔ 검증 · ') + em(g.ver) + '</p>' : '') + '<ul class="ex">';
       g.rows.forEach(function (r) {
-        h += '<li data-i="' + r.i + '"' + (r.flag ? ' class="flagged"' : '') + '><span class="en">' + esc(r.en) + (r.flag ? ' <b class="star">*</b>' : '') + '</span><span class="ko">' + esc(r.ko) + '</span>' + (r.flag ? '<span class="flag">⚠ 확인 필요 · ' + esc(r.flag) + '</span>' : '') + '</li>';
+        var eoT = eoOf(p.key, r.i);
+        h += '<li data-i="' + r.i + '" class="' + (r.flag ? 'flagged ' : '') + (eoT ? 'has-eo' : '') + '"><span class="en">' + esc(r.en) + (r.flag ? ' <b class="star">*</b>' : '') + '</span><span class="ko">' + esc(r.ko) + '</span>' + (eoT ? '<span class="eo">' + esc(eoT) + '</span>' : '') + (r.flag ? '<span class="flag">⚠ 확인 필요 · ' + esc(r.flag) + '</span>' : '') + '</li>';
       });
       h += '</ul></article>';
     });
@@ -136,7 +137,7 @@
     markToc();
     setToc(false);
     LS.set('ep_view', p.key);
-    setTimeout(applyKo, 0);
+    setTimeout(function () { applyKo(); applyEo(); }, 0);
     highlight();
   }
 
@@ -354,7 +355,9 @@
     $('bPlay').setAttribute('aria-label', playing ? '일시정지' : '재생');
     $('fPlay').textContent = playing ? '⏸' : '▶';
     $('fsEn').textContent = un.en;
-    $('fsKo').textContent = un.ko;
+    var eoF = (st.key && eoOn()) ? eoOf(st.key, un.i) : '';
+    $('fsKo').textContent = eoF || un.ko;
+    $('fsEn').classList.toggle('mask', !!eoF); $('fsEn').classList.remove('peek');
     $('fsMeta').textContent = pageTitle(p) + ' · ' + MODE_NAME[st.mode] + ' · ' + (st.u + 1) + '/' + st.units.length + ' · 반복 ' + (st.played + 1) + '/' + repLabel();
     highlight(playing);
     setMediaSession();
@@ -503,7 +506,10 @@
   function setPKo(un) {
     var el = $('pKoText'); if (!el) return;
     un = un || (st.units && st.units[st.u]);
-    var show = LS.get('ep_showko', '0') === '1' && un && un.ko;
+    var e = (un && st.key && eoOn()) ? eoOf(st.key, un.i) : '';
+    var eel = $('pEoText'); if (eel) { eel.textContent = e; eel.hidden = !e; }
+    var pt = $('pText'); if (pt) { pt.classList.toggle('mask', !!e); pt.classList.remove('peek'); }
+    var show = LS.get('ep_showko', '0') === '1' && un && un.ko && !e;
     el.textContent = show ? un.ko : ''; el.hidden = !show;
   }
   function applyKo() {
@@ -515,8 +521,27 @@
     if (t) { t.setAttribute('aria-pressed', show ? 'true' : 'false'); t.textContent = show ? '한국번역 숨기기' : '한국번역'; t.classList.toggle('on', show); }
   }
   applyKo();
+  function applyEo() {
+    var on = eoOn();
+    document.documentElement.classList.toggle('eomode', on);
+    var pe = $('pEo'); if (pe) pe.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var t = document.getElementById('eoTgl');
+    if (t) { t.setAttribute('aria-pressed', on ? 'true' : 'false'); t.classList.toggle('on', on); t.textContent = on ? '✍ 영작 끄기' : '✍ 영작'; }
+    var lis = document.querySelectorAll('.ex li.peek'); for (var k = 0; k < lis.length; k++) lis[k].classList.remove('peek');
+    setPKo();
+    if (st.key && st.units && st.units.length) updateUI();
+  }
+  function toggleEo() {
+    var key = st.key || st.viewKey;
+    if (!(window.EO && window.EO[key])) { toast('이 페이지는 아직 영어 어순 한국어가 없어요. (지금은 Part 1 전치사만 있어요)'); return; }
+    LS.set('ep_eo', eoOn() ? '0' : '1'); applyEo();
+  }
+  applyEo();
+  $('pEo').onclick = toggleEo;
+  $('pText').addEventListener('click', function () { if (this.classList.contains('mask')) this.classList.toggle('peek'); });
+  $('fsEn').addEventListener('click', function () { if (this.classList.contains('mask')) this.classList.toggle('peek'); });
   $('content').addEventListener('click', function (e) {
-    if (e.target.id === 'koTgl') { LS.set('ep_showko', LS.get('ep_showko', '0') === '1' ? '0' : '1'); applyKo(); return; }
+    if (e.target.id === 'eoTgl') { toggleEo(); return; }
     var b = e.target.closest('.abtn');
     if (b && st.viewKey) {
       var mode = b.getAttribute('data-mode');
@@ -531,6 +556,7 @@
     }
     var li = e.target.closest('.ex li');
     if (li && st.viewKey) {
+      if (eoOn() && li.classList.contains('has-eo')) li.classList.add('peek');
       var i = parseInt(li.getAttribute('data-i'), 10);
       var mode2 = (st.key === st.viewKey) ? st.mode : (LS.get('ep_mode', 'ko'));
       var units = buildUnits(st.viewKey, mode2);
