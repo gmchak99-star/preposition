@@ -58,11 +58,14 @@
   </div>
   <div id="pMore" class="p-more">
     <div class="p-one" role="group" aria-label="재생 모드">
-      <button id="mKo" class="chip mode" data-m="ko" aria-pressed="false" title="한국어 설명 → 영어 순서로 들어요">한국어+영어</button>
-      <button id="mEn" class="chip mode" data-m="en" aria-pressed="false" title="영어만 들어요">영어만</button>
+      <button id="mKo" class="chip mode" data-m="ko" aria-pressed="false" title="한국어 설명 → 영어 순서로 들어요">🔊 한국어+영어</button>
+      <button id="mEn" class="chip mode" data-m="en" aria-pressed="false" title="영어만 들어요">🔊 영어만</button>
       <button id="mEx" class="chip mode" data-m="ex" aria-pressed="false" title="설명은 빼고 영어 예문만 들어요" hidden>예문만</button>
-      <button id="pKo" class="chip chip-ko" aria-pressed="false" title="한국어 번역 보이기">번역</button>
-      <button id="pEo" class="chip chip-ko" aria-pressed="false" title="영작 연습: 영어 어순 한국어를 보여 주고 영어는 가려요 (눌러서 확인)">영작</button>
+    </div>
+    <div class="p-one" role="group" aria-label="화면에 보이기">
+      <button id="pEn" class="chip chip-ko" aria-pressed="true" title="영어 문장 보이기 / 가리기 (가린 문장은 탭하면 잠깐 보여요)">영어</button>
+      <button id="pKo" class="chip chip-ko" aria-pressed="false" title="한국어 번역 보이기 / 가리기">번역</button>
+      <button id="pEo" class="chip chip-ko" aria-pressed="false" title="영어 어순 한국어(영작용) 보이기 / 가리기">영작</button>
     </div>
     <div class="p-one" role="group" aria-label="재생 설정">
       <button class="chip speed" data-rate="0.75" aria-pressed="false">느림</button>

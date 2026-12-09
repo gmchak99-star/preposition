@@ -199,12 +199,12 @@ em { font-style: normal; font-weight: 700; background: linear-gradient(transpare
 
 .chip[hidden] { display: none; }
 
-/* 영어 어순 한국어(eo) · 영작 모드 */
+/* 영어 어순 한국어(eo) · 보기 토글 */
 .eo { display: none; color: var(--accent); font-size: 15px; }
-.eomode .ex li.has-eo .eo { display: block; }
-.eomode .ex li.has-eo .ko { display: none; }
-.eomode .ex li.has-eo:not(.peek) .en { filter: blur(7px); }
+.showeo .ex li.has-eo .eo { display: block; }
+.hideen .ex li:not(.peek) .en { filter: blur(7px); }
 .p-eotext { margin-top: -6px; margin-bottom: 10px; font-size: 13px; color: var(--accent); white-space: normal; font-weight: 500; }
 .p-eotext[hidden] { display: none; }
 .p-text.mask:not(.peek) { filter: blur(6px); cursor: pointer; }
 .fs-en.mask:not(.peek) { filter: blur(12px); cursor: pointer; }
+.fs-ko { white-space: pre-line; }

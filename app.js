@@ -23,6 +23,7 @@
   var SLEEPS = [0, 15, 30, 60, 90];
   function eoOf(key, i) { var E = window.EO && window.EO[key]; return E && E[i] ? E[i] : ''; }
   function eoOn() { return LS.get('ep_eo', '0') === '1'; }
+  function enOn() { return LS.get('ep_showen', '1') !== '0'; }
   function trainPanel(key) {
     var T = window.TRAIN && window.TRAIN[key]; if (!T) return '';
     var h = '<div class="corebox"><h3>🧠 1단계 · 원형(Core) — 이 그림만 머리에 남겨요</h3><ul class="tcore">';
@@ -356,8 +357,8 @@
     $('fPlay').textContent = playing ? '⏸' : '▶';
     $('fsEn').textContent = un.en;
     var eoF = (st.key && eoOn()) ? eoOf(st.key, un.i) : '';
-    $('fsKo').textContent = eoF || un.ko;
-    $('fsEn').classList.toggle('mask', !!eoF); $('fsEn').classList.remove('peek');
+    $('fsKo').textContent = un.ko + (eoF ? '\n' + eoF : '');
+    $('fsEn').classList.toggle('mask', !enOn()); $('fsEn').classList.remove('peek');
     $('fsMeta').textContent = pageTitle(p) + ' · ' + MODE_NAME[st.mode] + ' · ' + (st.u + 1) + '/' + st.units.length + ' · 반복 ' + (st.played + 1) + '/' + repLabel();
     highlight(playing);
     setMediaSession();
@@ -508,8 +509,8 @@
     un = un || (st.units && st.units[st.u]);
     var e = (un && st.key && eoOn()) ? eoOf(st.key, un.i) : '';
     var eel = $('pEoText'); if (eel) { eel.textContent = e; eel.hidden = !e; }
-    var pt = $('pText'); if (pt) { pt.classList.toggle('mask', !!e); pt.classList.remove('peek'); }
-    var show = LS.get('ep_showko', '0') === '1' && un && un.ko && !e;
+    var pt = $('pText'); if (pt) { pt.classList.toggle('mask', !enOn()); pt.classList.remove('peek'); }
+    var show = LS.get('ep_showko', '0') === '1' && un && un.ko;
     el.textContent = show ? un.ko : ''; el.hidden = !show;
   }
   function applyKo() {
@@ -523,8 +524,10 @@
   applyKo();
   function applyEo() {
     var on = eoOn();
-    document.documentElement.classList.toggle('eomode', on);
+    document.documentElement.classList.toggle('showeo', on);
+    document.documentElement.classList.toggle('hideen', !enOn());
     var pe = $('pEo'); if (pe) pe.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var pn = $('pEn'); if (pn) pn.setAttribute('aria-pressed', enOn() ? 'true' : 'false');
     var t = document.getElementById('eoTgl');
     if (t) { t.setAttribute('aria-pressed', on ? 'true' : 'false'); t.classList.toggle('on', on); t.textContent = on ? '✍ 영작 끄기' : '✍ 영작'; }
     var lis = document.querySelectorAll('.ex li.peek'); for (var k = 0; k < lis.length; k++) lis[k].classList.remove('peek');
@@ -538,6 +541,7 @@
   }
   applyEo();
   $('pEo').onclick = toggleEo;
+  $('pEn').onclick = function () { LS.set('ep_showen', enOn() ? '0' : '1'); applyEo(); };
   $('pText').addEventListener('click', function () { if (this.classList.contains('mask')) this.classList.toggle('peek'); });
   $('fsEn').addEventListener('click', function () { if (this.classList.contains('mask')) this.classList.toggle('peek'); });
   $('content').addEventListener('click', function (e) {
@@ -556,7 +560,7 @@
     }
     var li = e.target.closest('.ex li');
     if (li && st.viewKey) {
-      if (eoOn() && li.classList.contains('has-eo')) li.classList.add('peek');
+      if (!enOn()) li.classList.add('peek');
       var i = parseInt(li.getAttribute('data-i'), 10);
       var mode2 = (st.key === st.viewKey) ? st.mode : (LS.get('ep_mode', 'ko'));
       var units = buildUnits(st.viewKey, mode2);
