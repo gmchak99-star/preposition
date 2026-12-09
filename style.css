@@ -208,3 +208,32 @@ em { font-style: normal; font-weight: 700; background: linear-gradient(transpare
 .p-text.mask:not(.peek) { filter: blur(6px); cursor: pointer; }
 .fs-en.mask:not(.peek) { filter: blur(12px); cursor: pointer; }
 .fs-ko { white-space: pre-line; }
+
+/* player v9: 화면 1/3 이하로 압축 (줄 3개) */
+#player { padding: 6px 8px calc(7px + env(safe-area-inset-bottom)); }
+#player .p-top, #player .p-text { display: none !important; }
+#player .p-row { gap: 3px; }
+#player .p-ctl { flex-wrap: nowrap; align-items: center; }
+#player .p-ctl .p-sp { flex: 1; min-width: 0; }
+#player .icon { width: 30px; height: 30px; font-size: 15px; }
+#player .icon.big { width: 38px; height: 38px; font-size: 18px; }
+#player .icon.jump { width: 24px; height: 24px; font-size: 14px; }
+#player .icon.sm { width: 24px; height: 24px; font-size: 13px; }
+#player .icon.tg { width: 26px; height: 26px; }
+#player .icon.tg[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+#player .icon.fsb { width: 30px; height: 30px; flex: none; }
+#player .sep { width: 1px; height: 20px; background: var(--line); flex: none; margin: 0 1px; }
+#player .rval { min-width: 30px; font-size: 11.5px; text-align: center; }
+#player .chip.inf { width: 24px; height: 24px; }
+#player .p-grp { gap: 2px; flex-wrap: nowrap; }
+#player .p-opts { margin-top: 0; }
+#player .p-opts:has(#pvBox[hidden]) { display: none; }
+#player .p-opts #pvBox { margin-top: 4px; }
+#player .p-more, #player.compact .p-more { display: block !important; margin: 5px auto 0; padding-top: 0; border-top: 0; max-width: 1080px; }
+#player .p-one { display: flex; gap: 3px; margin: 0 0 4px; align-items: center; width: 100%; flex-wrap: nowrap; }
+#player .p-one:last-child { margin-bottom: 0; }
+#player .p-one .chip { flex: 1 1 0; height: 30px; padding: 0 2px; font-size: 12.5px; min-width: 0; text-align: center; }
+#player .p-one .chip.mode { flex: 1.5 1 0; }
+.wrap { padding-bottom: 170px; }
+.toast { bottom: 160px; }
+@media (max-width: 760px) { .wrap { padding-bottom: 170px; } .toast { bottom: 160px; } }

@@ -21,13 +21,11 @@
 <nav id="toc" class="toc" aria-label="목차" hidden></nav>
 
 <div id="player" class="player" hidden>
-  <div class="p-top">
-    <a id="pTitle" class="p-title" href="#">-</a>
-    <span id="pCount" class="p-count">0 / 0</span>
-  </div>
-  <div id="pText" class="p-text">-</div>
+  <div class="p-top" hidden><a id="pTitle" class="p-title" href="#">-</a><span id="pCount" class="p-count">0 / 0</span></div>
+  <div id="pText" class="p-text" hidden>-</div>
   <div id="pKoText" class="p-text p-kotext" hidden></div>
   <div id="pEoText" class="p-text p-eotext" hidden></div>
+  <button id="bMore" hidden></button>
   <div class="p-row p-ctl">
     <button id="bJPrev" class="icon jump" aria-label="이전 구동사" title="이전 구동사 처음으로">«</button>
     <button id="bPrev" class="icon" aria-label="이전 문장" title="이전 문장">⏮</button>
@@ -36,20 +34,19 @@
     <button id="bJNext" class="icon jump" aria-label="다음 구동사" title="다음 구동사 처음으로">»</button>
     <span class="p-sp"></span>
     <span id="voiceBox" class="p-grp" role="group" aria-label="목소리" hidden></span>
-    <button id="bFull" class="chip" aria-label="전체 화면" title="전체 화면">⛶</button>
-    <button id="bMore" class="chip" aria-expanded="true" title="속도·자동 넘김 등 설정">설정 ▾</button>
-  </div>
-  <div class="p-row p-opts">
     <div class="p-grp" role="group" aria-label="반복">
-      <span class="lab">반복</span>
       <button id="rUnit" class="chip" title="반복 단위: 문장 하나씩 / 구동사 통째로" hidden>문장</button>
       <button id="rMinus" class="icon sm" aria-label="반복 횟수 줄이기">−</button>
       <span id="rVal" class="rval">100회</span>
       <button id="rPlus" class="icon sm" aria-label="반복 횟수 늘리기">+</button>
       <button id="rInf" class="chip inf" aria-pressed="false" aria-label="무한 반복" title="무한 반복">∞</button>
     </div>
+    <span class="sep"></span>
+    <button id="bAuto" class="icon sm tg" aria-pressed="true" aria-label="자동 넘김" title="자동넘김: 마지막 문장이 끝나면 다음 페이지로 자동으로 넘어가요"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h12M12 7l5 5-5 5M20 5v14"/></svg></button>
+    <button id="bLoop" class="icon sm tg" aria-pressed="false" aria-label="전체 반복" title="전체반복: 끝까지 들으면 처음부터 다시"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/></svg></button>
+  </div>
+  <div class="p-row p-opts">
     <div id="pvBox" class="p-grp p-pv" hidden>
-      <span class="sep"></span>
       <span class="lab">간격</span>
       <button id="gMinus" class="icon sm" aria-label="간격 줄이기">−</button>
       <span id="gVal" class="rval">4초</span>
@@ -57,27 +54,22 @@
     </div>
   </div>
   <div id="pMore" class="p-more">
-    <div class="p-one" role="group" aria-label="재생 모드">
-      <button id="mKo" class="chip mode" data-m="ko" aria-pressed="false" title="한국어 설명 → 영어 순서로 들어요">🔊 한국어+영어</button>
-      <button id="mEn" class="chip mode" data-m="en" aria-pressed="false" title="영어만 들어요">🔊 영어만</button>
+    <div class="p-one" role="group" aria-label="소리와 화면">
+      <button id="mKo" class="chip mode" data-m="ko" aria-pressed="false" title="한국어 설명 → 영어 순서로 들어요">한국어+영어</button>
+      <button id="mEn" class="chip mode" data-m="en" aria-pressed="false" title="영어만 들어요">영어만</button>
       <button id="mEx" class="chip mode" data-m="ex" aria-pressed="false" title="설명은 빼고 영어 예문만 들어요" hidden>예문만</button>
-    </div>
-    <div class="p-one" role="group" aria-label="화면에 보이기">
-      <button id="pEn" class="chip chip-ko" aria-pressed="true" title="영어 문장 보이기 / 가리기 (가린 문장은 탭하면 잠깐 보여요)">영어</button>
+      <button id="pEn" class="chip chip-ko" aria-pressed="true" title="영문 보이기 / 가리기 (가린 문장은 탭하면 잠깐 보여요)">영문</button>
       <button id="pKo" class="chip chip-ko" aria-pressed="false" title="한국어 번역 보이기 / 가리기">번역</button>
       <button id="pEo" class="chip chip-ko" aria-pressed="false" title="영어 어순 한국어(영작용) 보이기 / 가리기">영작</button>
     </div>
-    <div class="p-one" role="group" aria-label="재생 설정">
+    <div class="p-one" role="group" aria-label="속도와 기타">
       <button class="chip speed" data-rate="0.75" aria-pressed="false">느림</button>
       <button class="chip speed" data-rate="1" aria-pressed="true">보통</button>
       <button class="chip speed" data-rate="1.3" aria-pressed="false">빠름</button>
-      <button id="bAuto" class="chip" aria-pressed="true" title="마지막 문장이 끝나면 다음 페이지(Day)로 자동으로 넘어가요">자동넘김</button>
-    </div>
-    <div class="p-one" role="group" aria-label="기타 설정">
-      <button id="bLoop" class="chip" aria-pressed="false" title="끝까지 들으면 처음부터 다시">전체반복</button>
       <button id="bSleep" class="chip" title="누를 때마다 15 · 30 · 60 · 90분 · 끔">⏲ 끔</button>
       <button id="bRestart" class="chip" title="처음 문장부터">처음</button>
       <button id="bClose" class="chip" title="플레이어 닫기">닫기</button>
+      <button id="bFull" class="icon sm fsb" aria-label="전체 화면" title="전체 화면"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
     </div>
   </div>
 </div>
