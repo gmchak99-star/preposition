@@ -337,7 +337,11 @@
     var li = $('content').querySelector('.ex li[data-i="' + un.i + '"]');
     if (li) {
       li.classList.add('playing');
-      if (scroll && $('fs').hidden) li.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      if (scroll && $('fs').hidden) {
+        var pl = $('player'), vh = (pl && !pl.hidden) ? pl.getBoundingClientRect().top : window.innerHeight;
+        var r = li.getBoundingClientRect();
+        window.scrollTo({ top: window.pageYOffset + r.top + r.height / 2 - vh / 2, behavior: 'smooth' });
+      }
     }
   }
   function repLabel() { return st.repeat === 0 ? '∞' : st.repeat; }

@@ -237,3 +237,7 @@ em { font-style: normal; font-weight: 700; background: linear-gradient(transpare
 .wrap { padding-bottom: 170px; }
 .toast { bottom: 160px; }
 @media (max-width: 760px) { .wrap { padding-bottom: 170px; } .toast { bottom: 160px; } }
+
+/* 마지막 문장도 가운데로 올 수 있게 아래 여백 확보 */
+.wrap { padding-bottom: max(170px, 55vh); }
+@media (max-width: 760px) { .wrap { padding-bottom: max(170px, 55vh); } }
