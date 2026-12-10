@@ -21,6 +21,17 @@
   var MODE_NAME = { ko: '한국어+영어', en: '영어만', ex: '예문만' };
   var REPEATS = [1, 2, 3, 5, 10, 20, 30, 50, 100, 200, 300, 500];
   var SLEEPS = [0, 15, 30, 60, 90];
+  function xpHtml(key, i) {
+    var x = xpOf(key, i); if (!x) return '';
+    var h = '<div class="xp"><button type="button" class="xp1"><b>💡</b><span>' + esc(x.s) + '</span><em>펼치기</em></button><div class="xpd">';
+    x.d.forEach(function (c) { h += '<div class="xr"><b>' + esc(c[0]) + '</b><span>' + esc(c[1]) + '</span></div>'; });
+    if (x.f) h += '<div class="xf">⚠ ' + esc(x.f) + '</div>';
+    if (x.k) h += '<div class="xk"><b>* 수정안</b><span class="xke">' + esc(x.k[0]) + '</span><span class="xkk">' + esc(x.k[1]) + '</span>' + (x.r ? '<i>영어가 바뀌어서 음성을 다시 녹음해야 해요</i>' : '') + '</div>';
+    if (x.ok) h += '<div class="xo">✔ ' + esc(x.ok) + '</div>';
+    return h + '</div></div>';
+  }
+  function xpOf(key, i) { var X = window.XP && window.XP[key]; return X && X[i] ? X[i] : null; }
+  function xpOn() { return LS.get('ep_xp', '0') === '1'; }
   function eoOf(key, i) { var E = window.EO && window.EO[key]; return E && E[i] ? E[i] : ''; }
   function eoOn() { return LS.get('ep_eo', '0') === '1'; }
   function enOn() { return LS.get('ep_showen', '1') !== '0'; }
@@ -115,7 +126,8 @@
       '<p class="disc">💡 “왜 이런 뜻?”은 이해를 돕기 위한 이미지 해석이에요. 단어의 뜻은 영영사전과 대조했지만, 그림 설명은 외우기 쉽게 만든 비유예요.</p>';
     h += '<div class="audiobar">' +
       '<button class="abtn" data-mode="' + LS.get('ep_mode', 'ko') + '" aria-label="재생">▶ 재생</button>' +
-      (eoOf(p.key, 0) ? '<button class="kotgl" id="eoTgl" aria-pressed="false" title="영어 어순 한국어만 보고 영작 연습">✍ 영작</button>' : '') + '</div>';
+      (eoOf(p.key, 0) ? '<button class="kotgl" id="eoTgl" aria-pressed="false" title="영어 어순 한국어만 보고 영작 연습">✍ 영작</button>' : '') +
+      (window.XP && window.XP[p.key] ? '<button class="kotgl" id="xpTgl" aria-pressed="false" title="문장마다 왜 이 단어를 썼는지 쉬운 풀이">💡 풀이</button>' : '') + '</div>';
     h += iconRow(p.word);
     h += trainPanel(p.key);
     h += '<p class="core"><span class="tag">핵심 그림</span>' + em(p.core) + '</p>';
@@ -124,7 +136,7 @@
       h += (g.gflag ? '<p class="gflag"><b class="star">*</b> ⚠ 확인 필요 · ' + esc(g.gflag) + '</p>' : '') + '<p class="why"><span class="tag">' + (p.pv ? '그림' : '왜 이런 뜻?') + '</span>' + em(g.why) + '</p>' + (g.ver ? '<p class="ver">' + (p.pv ? '✂ ' : '✔ 검증 · ') + em(g.ver) + '</p>' : '') + '<ul class="ex">';
       g.rows.forEach(function (r) {
         var eoT = eoOf(p.key, r.i);
-        h += '<li data-i="' + r.i + '" class="' + (isRv(p.key, r.i) ? 'rv ' : '') + (r.flag ? 'flagged ' : '') + (eoT ? 'has-eo' : '') + '"><span class="en">' + esc(r.en) + (r.flag ? ' <b class="star">*</b>' : '') + '</span><span class="ko">' + esc(r.ko) + '</span>' + (eoT ? '<span class="eo">' + esc(eoT) + '</span>' : '') + (r.flag ? '<span class="flag">⚠ 확인 필요 · ' + esc(r.flag) + '</span>' : '') + '</li>';
+        h += '<li data-i="' + r.i + '" class="' + (isRv(p.key, r.i) ? 'rv ' : '') + (r.flag ? 'flagged ' : '') + (eoT ? 'has-eo' : '') + '"><span class="en">' + esc(r.en) + (r.flag ? ' <b class="star">*</b>' : '') + '</span><span class="ko">' + esc(r.ko) + '</span>' + (eoT ? '<span class="eo">' + esc(eoT) + '</span>' : '') + (r.flag ? '<span class="flag">⚠ 확인 필요 · ' + esc(r.flag) + '</span>' : '') + xpHtml(p.key, r.i) + '</li>';
       });
       h += '</ul></article>';
     });
@@ -138,7 +150,7 @@
     markToc();
     setToc(false);
     LS.set('ep_view', p.key);
-    setTimeout(function () { applyKo(); applyEo(); }, 0);
+    setTimeout(function () { applyKo(); applyEo(); applyXp(); }, 0);
     highlight();
   }
 
@@ -582,6 +594,12 @@
     if (t) { t.setAttribute('aria-pressed', show ? 'true' : 'false'); t.textContent = show ? '한국번역 숨기기' : '한국번역'; t.classList.toggle('on', show); }
   }
   applyKo();
+  function applyXp() {
+    var on = xpOn();
+    document.documentElement.classList.toggle('showxp', on);
+    var t = document.getElementById('xpTgl');
+    if (t) { t.setAttribute('aria-pressed', on ? 'true' : 'false'); t.classList.toggle('on', on); t.textContent = on ? '💡 풀이 끄기' : '💡 풀이'; }
+  }
   function applyEo() {
     var on = eoOn();
     document.documentElement.classList.toggle('showeo', on);
@@ -606,6 +624,9 @@
   $('fsEn').addEventListener('click', function () { if (this.classList.contains('mask')) this.classList.toggle('peek'); });
   $('content').addEventListener('click', function (e) {
     if (e.target.id === 'eoTgl') { toggleEo(); return; }
+    if (e.target.id === 'xpTgl') { LS.set('ep_xp', xpOn() ? '0' : '1'); applyXp(); return; }
+    var x1 = e.target.closest('.xp1');
+    if (x1) { var xl = x1.closest('li'); xl.classList.toggle('xpopen'); x1.querySelector('em').textContent = xl.classList.contains('xpopen') ? '접기' : '펼치기'; return; }
     var b = e.target.closest('.abtn');
     if (b && st.viewKey) {
       var mode = b.getAttribute('data-mode');
