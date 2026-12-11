@@ -18,7 +18,7 @@
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   function em(s) { return esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>'); }
-  var MODE_NAME = { ko: '한국어+영어', en: '영어만', ex: '예문만' };
+  var MODE_NAME = { ko: '영어', en: '영어', ex: '예문만' };
   var REPEATS = [1, 2, 3, 5, 10, 20, 30, 50, 100, 200, 300, 500];
   var SLEEPS = [0, 15, 30, 60, 90];
   function xpHtml(key, i) {
@@ -130,7 +130,7 @@
     h += p.pv ? '<p class="disc">🚶 걸으면서 들으세요. 영어 문장 뒤에 <b>따라 말하는 쉬는 시간</b>이 있어요. 간격과 목소리는 아래 플레이어의 설정에서 바꿔요.</p>' :
       '<p class="disc">💡 “왜 이런 뜻?”은 이해를 돕기 위한 이미지 해석이에요. 단어의 뜻은 영영사전과 대조했지만, 그림 설명은 외우기 쉽게 만든 비유예요.</p>';
     h += '<div class="audiobar">' +
-      '<button class="abtn" data-mode="' + LS.get('ep_mode', 'ko') + '" aria-label="재생">▶ 재생</button>' +
+      '<button class="abtn" data-mode="' + nm(LS.get('ep_mode', 'en')) + '" aria-label="재생">▶ 재생</button>' +
       (eoOf(p.key, 0) ? '<button class="kotgl" id="eoTgl" aria-pressed="false" title="영어 어순 한국어만 보고 영작 연습">✍ 영작</button>' : '') +
       (window.XP && window.XP[p.key] ? '<button class="kotgl" id="xpTgl" aria-pressed="false" title="문장마다 왜 이 단어를 썼는지 쉬운 풀이">💡 풀이</button>' : '') + '</div>';
     h += iconRow(p.word);
@@ -223,7 +223,7 @@
     var idx = pageIndex();
     var nxt = st.rv ? rvAdj(1) : S.pages[idx + 1];
     if (!nxt) { return false; }
-    var follow = (st.viewKey === st.key);
+    var follow = st.follow || (st.viewKey === st.key);
     var mode = st.mode, was = st.wantPlay || fromAuto;
     load(nxt.key, mode, 0, was);
     if (follow) { if (location.hash !== '#' + nxt.key) location.hash = '#' + nxt.key; }
@@ -235,7 +235,7 @@
     if (st.u + 1 < st.units.length) { st.u++; seek(st.units[st.u].s); updateUI(); savePos(); return; }
     if (st.loop && st.rv) {
       var pgs = rvPages();
-      if (pgs.length && pgs[0].key !== st.key) { var ok = st.key, fl = (st.viewKey === st.key); load(pgs[0].key, st.mode, 0, true); if (fl && location.hash !== '#' + pgs[0].key) location.hash = '#' + pgs[0].key; return; }
+      if (pgs.length && pgs[0].key !== st.key) { var ok = st.key, fl = st.follow || (st.viewKey === st.key); load(pgs[0].key, st.mode, 0, true); if (fl && location.hash !== '#' + pgs[0].key) location.hash = '#' + pgs[0].key; return; }
     }
     if (st.loop) { st.u = 0; seek(st.units[0].s); updateUI(); savePos(); return; }
     if (st.auto && goNextPage(true)) return;
@@ -280,7 +280,7 @@
     if (!st.key) return;
     if (st.rv && st.u === 0) {
       var pk = rvAdj(-1);
-      if (pk) { var fl = (st.viewKey === st.key); load(pk.key, st.mode, 99999, !audio.paused || st.wantPlay); if (fl && location.hash !== '#' + pk.key) location.hash = '#' + pk.key; toast('복습장 · ' + pageTitle(pk)); return; }
+      if (pk) { var fl = st.follow || (st.viewKey === st.key); load(pk.key, st.mode, 99999, !audio.paused || st.wantPlay); if (fl && location.hash !== '#' + pk.key) location.hash = '#' + pk.key; toast('복습장 · ' + pageTitle(pk)); return; }
     }
     goUnit(Math.max(0, st.u - 1));
   }
@@ -291,7 +291,9 @@
     else toast('이 페이지의 마지막 문장이에요.');
   }
 
+  function nm(m) { return m === 'ex' ? 'ex' : 'en'; }
   function load(key, mode, startU, autoplay) {
+    mode = nm(mode);
     if (mode === 'ex' && !isPv(key)) mode = 'en';
     var url = !voiceId() ? '' : audioUrl(key, mode);
     var same = (st.key === key && st.mode === mode && audio.getAttribute('src') && st.src === url);
@@ -359,12 +361,13 @@
   function highlight(scroll) {
     var lis = $('content').querySelectorAll('.ex li');
     for (var i = 0; i < lis.length; i++) lis[i].classList.remove('playing');
-    if (!st.key || st.viewKey !== st.key || !st.units.length) return;
+    if (!st.key || !st.units.length) return;
+    if (st.viewKey !== st.key) { if (scroll && st.follow && location.hash !== '#' + st.key) location.hash = '#' + st.key; return; }
     var un = st.units[st.u];
     var li = $('content').querySelector('.ex li[data-i="' + un.i + '"]');
     if (li) {
       li.classList.add('playing');
-      if (scroll && $('fs').hidden) {
+      if (scroll && st.follow && $('fs').hidden) {
         var pl = $('player'), vh = (pl && !pl.hidden) ? pl.getBoundingClientRect().top : window.innerHeight;
         var r = li.getBoundingClientRect();
         window.scrollTo({ top: window.pageYOffset + r.top + r.height / 2 - vh / 2, behavior: 'smooth' });
@@ -398,7 +401,7 @@
     var pgs = rvPages();
     if (!pgs.length) { st.rv = false; setRvUI(); toast('복습 표시한 문장이 없어요. 🔖로 먼저 표시해 주세요.'); return; }
     var n = 0, m = rvMap(); for (var q in m) n++;
-    var tgt = pgs.indexOf(byKey[st.key]) >= 0 ? byKey[st.key] : pgs[0], fl = (st.viewKey === st.key);
+    var tgt = pgs.indexOf(byKey[st.key]) >= 0 ? byKey[st.key] : pgs[0], fl = st.follow || (st.viewKey === st.key);
     audio.removeAttribute('src');
     load(tgt.key, st.mode, 0, true);
     if (fl && location.hash !== '#' + tgt.key) location.hash = '#' + tgt.key;
@@ -422,7 +425,7 @@
     $('pTitle').textContent = pageTitle(p) + ' · ' + MODE_NAME[st.mode];
     $('pTitle').setAttribute('href', '#' + p.key);
     $('pCount').textContent = (st.u + 1) + ' / ' + st.units.length + ' · 반복 ' + (st.played + 1) + '/' + repLabel();
-    $('mKo').setAttribute('aria-pressed', st.mode === 'ko' ? 'true' : 'false'); $('mEn').setAttribute('aria-pressed', st.mode === 'en' ? 'true' : 'false'); $('mEx').setAttribute('aria-pressed', st.mode === 'ex' ? 'true' : 'false');
+    $('mEn').setAttribute('aria-pressed', st.mode === 'en' ? 'true' : 'false'); $('mEx').setAttribute('aria-pressed', st.mode === 'ex' ? 'true' : 'false');
     $('pText').textContent = un.en;
     setPKo(un);
     $('bPlay').textContent = playing ? '⏸' : '▶';
@@ -439,7 +442,7 @@
   function renderPvBox() {
     var box = $('pvBox'); if (!box) return;
     var on = st.key && isPv(st.key);
-    box.hidden = !(on && st.mode !== 'en'); $('mEx').hidden = !on; $('voiceBox').hidden = !st.key; $('rUnit').hidden = !on;
+    box.hidden = !on; $('mEx').hidden = !on; $('mEn').hidden = !on; $('voiceBox').hidden = !st.key; $('rUnit').hidden = !on;
     renderVoices();
     if (!on) { st.repUnit = 's'; return; }
     st.repUnit = LS.get('pv_repunit', 's'); $('rUnit').textContent = st.repUnit === 'g' ? '구동사' : '문장'; $('rUnit').setAttribute('aria-pressed', st.repUnit === 'g' ? 'true' : 'false');
@@ -572,6 +575,7 @@
 
   /* ---------- events ---------- */
   function startPage(key, mode, fromU) {
+    mode = nm(mode);
     if (st.rv) { st.rv = false; setRvUI(); }
     var saved = posMap()[key + '|' + mode];
     var n = buildUnits(key, mode).length;
@@ -650,7 +654,7 @@
       if (!enOn()) li.classList.add('peek');
       var i = parseInt(li.getAttribute('data-i'), 10);
       if (st.rv && st.key !== st.viewKey) { st.rv = false; setRvUI(); }
-      var mode2 = (st.key === st.viewKey) ? st.mode : (LS.get('ep_mode', 'ko'));
+      var mode2 = (st.key === st.viewKey) ? st.mode : (nm(LS.get('ep_mode', 'en')));
       var units = buildUnits(st.viewKey, mode2);
       var u = -1;
       for (var k = 0; k < units.length; k++) if (units[k].i === i) { u = k; break; }
@@ -692,7 +696,17 @@
     for (var k = 0; k < nu.length; k++) { if (nu[k].i >= cur.i) { idx = k; break; } idx = k; }
     audio.removeAttribute('src'); load(st.key, m, idx, was); renderPvBox();
   }
-  $('mKo').onclick = function () { switchMode('ko'); };
+  st.follow = LS.get('ep_follow', '1') === '1';
+  function setFollowUI() { $('bFollow').setAttribute('aria-pressed', st.follow ? 'true' : 'false'); }
+  setFollowUI();
+  $('bFollow').onclick = function () {
+    st.follow = !st.follow; LS.set('ep_follow', st.follow ? '1' : '0'); setFollowUI();
+    if (!st.follow) { toast('따라가기 끔 · 화면을 자유롭게 볼 수 있어요.'); return; }
+    toast('따라가기 켬 · 재생 중인 문장으로 이동해요.');
+    if (!st.key) return;
+    if (st.viewKey !== st.key) { location.hash = '#' + st.key; setTimeout(function () { highlight(true); }, 120); }
+    else highlight(true);
+  };
   $('mEn').onclick = function () { switchMode('en'); };
   $('mEx').onclick = function () { switchMode('ex'); };
   $('pKo').onclick = function () { LS.set('ep_showko', LS.get('ep_showko', '0') === '1' ? '0' : '1'); applyKo(); };
