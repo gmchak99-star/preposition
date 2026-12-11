@@ -81,7 +81,7 @@
     if (!ids.length) return null;
     return ids.indexOf(st.voice) >= 0 ? st.voice : ids[0];
   }
-  function audioUrl(key, mode) { if (mode === 'ex') mode = 'en'; return isPv(key) ? 'audio/pv/' + key + '_' + mode + '_' + voiceId() + '.mp3' : 'audio/' + key + '_' + mode + '.mp3'; }
+  function audioUrl(key, mode) { return 'voice/' + key + '_en_' + voiceId() + '.mp3'; }
   if (st.compact === null) st.compact = window.innerWidth < 760;
   var audio = new Audio();
   audio.preload = 'auto';
@@ -98,7 +98,7 @@
           (p.sub ? '<small>' + esc(p.sub) + '</small>' : '') + '</a>';
       });
     });
-    h += '<div class="offline"><div>비행기 모드나 데이터 없이 들으려면 음성을 저장해 두세요. (약 50MB)</div>' +
+    h += '<div class="offline"><div>비행기 모드나 데이터 없이 들으려면 음성을 저장해 두세요. (지금 고른 목소리, 약 60MB)</div>' +
       '<button class="chip" id="offBtn" type="button">음성 전부 오프라인 저장</button> <span id="offMsg"></span></div>';
     $('toc').innerHTML = h;
   }
@@ -174,10 +174,8 @@
       g.rows.forEach(function (r) {
         if (st.rv && !isRv(key, r.i)) return;
         var t = mode === 'ko' ? r.ko_t : r.en_t, pad = false;
-        if (p.pv) {
-          var v = voiceId(), tt = v && PVA.t[v] && PVA.t[v][key] && PVA.t[v][key][mode];
-          t = tt ? tt[r.i] : null; pad = !!r.pad;
-        }
+        var v = voiceId(), tt = v && PVA.t[v] && PVA.t[v][key] && PVA.t[v][key].en;
+        t = tt ? tt[r.i] : null; pad = !!(p.pv && r.pad);
         if (exOnly && !pad) t = null;
         if (t) out.push({ grp: gi, i: r.i, s: t[0], e0: t[1], e: t[1] + (pad ? Math.min(st.gap, PVA.pad || 8) : 0), pad: pad, en: r.en, ko: r.ko });
       });
@@ -295,11 +293,11 @@
 
   function load(key, mode, startU, autoplay) {
     if (mode === 'ex' && !isPv(key)) mode = 'en';
-    var url = isPv(key) && !voiceId() ? '' : audioUrl(key, mode);
+    var url = !voiceId() ? '' : audioUrl(key, mode);
     var same = (st.key === key && st.mode === mode && audio.getAttribute('src') && st.src === url);
     st.key = key; st.mode = mode;
     st.units = buildUnits(key, mode);
-    if (!st.units.length) { toast(isPv(key) ? '이 페이지의 음성이 아직 없어요. (음성 파일을 올린 뒤에 들을 수 있어요)' : '이 페이지에는 재생할 음성이 없어요.'); return; }
+    if (!st.units.length) { toast('이 페이지의 음성이 아직 없어요. (음성 파일을 올린 뒤에 들을 수 있어요)'); return; }
     st.u = Math.min(Math.max(0, startU || 0), st.units.length - 1);
     st.played = 0; st.wantPlay = !!autoplay;
     $('player').hidden = false;
@@ -441,10 +439,13 @@
   function renderPvBox() {
     var box = $('pvBox'); if (!box) return;
     var on = st.key && isPv(st.key);
-    box.hidden = !(on && st.mode !== 'en'); $('mEx').hidden = !on; $('voiceBox').hidden = !on; $('rUnit').hidden = !on;
+    box.hidden = !(on && st.mode !== 'en'); $('mEx').hidden = !on; $('voiceBox').hidden = !st.key; $('rUnit').hidden = !on;
+    renderVoices();
     if (!on) { st.repUnit = 's'; return; }
     st.repUnit = LS.get('pv_repunit', 's'); $('rUnit').textContent = st.repUnit === 'g' ? '구동사' : '문장'; $('rUnit').setAttribute('aria-pressed', st.repUnit === 'g' ? 'true' : 'false');
     $('gVal').textContent = st.gap + '초';
+  }
+  function renderVoices() {
     var h = '', cur = voiceId();
     PVA.voices.forEach(function (v) { h += '<button class="chip vbtn" data-v="' + v.id + '" aria-pressed="' + (v.id === cur ? 'true' : 'false') + '">' + esc(v.name.replace('고품질 ', '')) + '</button>'; });
     $('voiceBox').innerHTML = h || '<span class="lab">음성 파일 준비 전</span>';
@@ -547,12 +548,12 @@
     if (!window.caches || !/^https?:$/.test(location.protocol)) { msg.textContent = '이 주소에서는 저장할 수 없어요. (https로 열어야 해요)'; return; }
     var urls = [];
     S.pages.forEach(function (p) {
-      if (p.pv && !voiceId()) return;
-      ['ko', 'en'].forEach(function (m) { urls.push(audioUrl(p.key, m)); });
+      if (!voiceId()) return;
+      urls.push(audioUrl(p.key, 'en'));
     });
     var done = 0, failed = 0;
     $('offBtn').disabled = true;
-    caches.open('ep-audio-v1').then(function (cache) {
+    caches.open('ep-audio-v2').then(function (cache) {
       var i = 0;
       function step() {
         if (i >= urls.length) {

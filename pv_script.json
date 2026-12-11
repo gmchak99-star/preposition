@@ -1702,7 +1702,7 @@
   },
   {
    "i": 49,
-   "say_en": "I need to catch up with my homework.",
+   "say_en": "I need to catch up on my homework.",
    "say_ko": "밀린 숙제를 따라잡아야 해.",
    "pad": true,
    "entry": 38
@@ -5324,7 +5324,7 @@
   {
    "i": 49,
    "say_en": "He blends in easily.",
-   "say_ko": "그는 쉽게 어울려 섞여.",
+   "say_ko": "그는 어디서든 잘 섞여.",
    "pad": true,
    "entry": 118
   },
@@ -6464,7 +6464,7 @@
   {
    "i": 18,
    "say_en": "I can't make out what he's saying.",
-   "say_ko": "그가 뭐라는지 알아듣겠어.",
+   "say_ko": "그가 뭐라는지 못 알아듣겠어.",
    "pad": true,
    "entry": 143
   },
@@ -8784,7 +8784,7 @@
   {
    "i": 35,
    "say_en": "He lived up to his promise.",
-   "say_ko": "그는 약속에 부응했어.",
+   "say_ko": "그는 약속을 지켰어.",
    "pad": true,
    "entry": 196
   },

@@ -1,6 +1,6 @@
 /* 오프라인 재생용 서비스 워커: 화면 파일은 최신 우선, 음성은 저장해 둔 것을 우선 사용 */
-var SHELL = 'ep-shell-v16';
-var AUDIO = 'ep-audio-v1';
+var SHELL = 'ep-shell-v17';
+var AUDIO = 'ep-audio-v2';
 var SHELL_FILES = ['./', 'index.html', 'style.css', 'app.js', 'data.js', 'pv_data.js', 'pv_audio.js', 'icons.js', 'train.js', 'eo_data.js', 'xp_data.js', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
@@ -9,7 +9,7 @@ self.addEventListener('install', function (e) {
 
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k.indexOf('ep-shell') === 0 && k !== SHELL; }).map(function (k) { return caches.delete(k); }));
+    return Promise.all(keys.filter(function (k) { return (k.indexOf('ep-shell') === 0 && k !== SHELL) || (k.indexOf('ep-audio') === 0 && k !== AUDIO); }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
 
