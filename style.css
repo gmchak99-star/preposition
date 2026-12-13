@@ -290,3 +290,24 @@ em { font-style: normal; font-weight: 700; background: linear-gradient(transpare
 
 .xm { margin: 6px 0 2px; }
 .xm .xf { margin-top: 0; }
+
+.xko { display: none; font-style: normal; opacity: .65; font-size: 12.5px; }
+.ex li.xkopen .xko { display: block; }
+.xkb { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 8px; padding: 3px 10px; font-size: 12px; margin-top: 4px; }
+.speaking #content > .grp, .speaking #content > .core, .speaking #content > .disc, .speaking #content > .corebox, .speaking #content > .note,
+.speaking .audiobar > :not(#spTgl) { display: none; }
+#spk { display: none; }
+.speaking #spk { display: block; }
+.spc { border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin: 0 0 14px; }
+.spc.miss { border-color: #d9822b; border-width: 2px; }
+.spn { font-size: 12px; color: var(--muted); }
+.sps { font-size: 17px; margin: 6px 0; }
+.spt { background: var(--warm); color: var(--warm-ink); border-radius: 10px; padding: 8px 12px; margin: 6px 0; font-size: 15px; }
+.spq { font-size: 20px; font-weight: 600; margin: 10px 0; line-height: 1.6; }
+.spq mark { background: #ffe08a; color: #222; border-radius: 4px; padding: 0 3px; }
+.spw { color: var(--muted); font-size: 14px; margin: 6px 0; }
+.spc button, .spbar button { font: inherit; font-size: 14px; border: 1px solid var(--line); background: none; color: inherit; border-radius: 9px; padding: 9px 13px; cursor: pointer; }
+.spc button[hidden] { display: none; }
+.spr, .spbar { display: flex; gap: 8px; margin: 10px 0; }
+.spr button { flex: 1; }
+.spc button.sel, .spbar button.sel { background: #1f6f5c; color: #fff; border-color: #1f6f5c; }

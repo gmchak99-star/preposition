@@ -23,8 +23,9 @@
   var SLEEPS = [0, 15, 30, 60, 90];
   function xpHtml(key, i) {
     var x = xpOf(key, i); if (!x) return '';
-    var h = '<div class="xp"><button type="button" class="xp1"><b>💡</b><span>' + esc(x.s) + '</span><em>펼치기</em></button><div class="xpd">';
-    x.d.forEach(function (c) { h += '<div class="xr"><b>' + esc(c[0]) + '</b><span>' + esc(c[1]) + '</span></div>'; });
+    var h = '<div class="xp"><button type="button" class="xp1"><b>💡</b><span>' + esc(x.e || x.s) + '</span><em>펼치기</em></button><div class="xpd">';
+    x.d.forEach(function (c) { h += '<div class="xr"><b>' + esc(c[0]) + '</b><span>' + (x.e ? esc(c[2] || '') + '<i class="xko">' + esc(c[1]) + '</i>' : esc(c[1])) + '</span></div>'; });
+    if (x.e) h += '<div class="xko">' + esc(x.s) + '</div><button type="button" class="xkb">한글 뜻 확인</button>';
     return h + '</div></div>';
   }
   function xpMark(key, i) {
@@ -635,6 +636,8 @@
   $('content').addEventListener('click', function (e) {
     if (e.target.id === 'eoTgl') { toggleEo(); return; }
     if (e.target.id === 'xpTgl') { LS.set('ep_xp', xpOn() ? '0' : '1'); applyXp(); return; }
+    var kb = e.target.closest('.xkb');
+    if (kb) { var kl = kb.closest('li'); kl.classList.toggle('xkopen'); kb.textContent = kl.classList.contains('xkopen') ? '한글 뜻 숨기기' : '한글 뜻 확인'; return; }
     var x1 = e.target.closest('.xp1');
     if (x1) { var xl = x1.closest('li'); xl.classList.toggle('xpopen'); x1.querySelector('em').textContent = xl.classList.contains('xpopen') ? '접기' : '펼치기'; return; }
     var b = e.target.closest('.abtn');
