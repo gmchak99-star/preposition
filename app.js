@@ -557,7 +557,7 @@
     });
     var done = 0, failed = 0;
     $('offBtn').disabled = true;
-    caches.open('ep-audio-v2').then(function (cache) {
+    caches.open('ep-audio-v4').then(function (cache) {
       var i = 0;
       function step() {
         if (i >= urls.length) {
