@@ -21,11 +21,11 @@
     var parts = c.q.split('______');
     return '<div class="spc' + (res[c.i] === 0 ? ' miss' : '') + '" data-i="' + c.i + '">' +
       '<div class="spn">' + n + ' / ' + total + '</div>' +
-      '<p class="sps">' + esc(c.scene) + '</p><p class="spt">' + esc(c.say) + '</p>' +
+      '<p class="sps">' + esc(c.scene) + '</p>' + (c.say ? '<p class="spt">' + esc(c.say) + '</p>' : '') +
       '<p class="spq">' + esc(parts[0]) + '<span class="blank">______</span>' + esc(parts[1]) + '</p>' +
       '<button type="button" class="sph">힌트</button> <button type="button" class="spo">입으로 말한 뒤 → 정답</button>' +
       '<div class="spa" hidden><p class="spq">' + esc(parts[0]) + '<mark>' + esc(c.target) + '</mark>' + esc(parts[1]) + '</p>' +
-      '<p class="spw">' + esc(c.how) + '</p>' +
+      (c.how ? '<p class="spw">' + esc(c.how) + '</p>' : '') +
       '<button type="button" class="spl">🔊 듣고 따라 말하기</button> <button type="button" class="spk">한국어 확인</button>' +
       '<p class="spko" hidden>' + esc(c.ko) + '</p>' +
       '<div class="spr"><button type="button" data-r="1"' + (res[c.i] === 1 ? ' class="sel"' : '') + '>⭕ 말했어</button><button type="button" data-r="0"' + (res[c.i] === 0 ? ' class="sel"' : '') + '>❌ 못 했어</button></div></div></div>';

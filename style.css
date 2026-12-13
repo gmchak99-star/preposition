@@ -311,3 +311,5 @@ em { font-style: normal; font-weight: 700; background: linear-gradient(transpare
 .spr, .spbar { display: flex; gap: 8px; margin: 10px 0; }
 .spr button { flex: 1; }
 .spc button.sel, .spbar button.sel { background: #1f6f5c; color: #fff; border-color: #1f6f5c; }
+.xr.xonly { display: none; }
+.ex li.xkopen .xr.xonly { display: flex; }
